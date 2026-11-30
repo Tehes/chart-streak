@@ -25,13 +25,15 @@ const deezerTrackProxyUrl = "https://chart-streak.tehes.deno.net/deezer-track/";
 const deezerReadableCache = new Map();
 let isAddLocked = false;
 let isSongLoading = false;
+const highscoreKey = "chart-streak-highscore";
+let highscore = 0;
 
 const main = document.querySelector("main");
 const shuffleButton = document.querySelector("#shuffle .button");
 let shuffleCounter;
 const shuffleCounterElement = document.querySelector("#shuffle p");
 let score;
-const scoreElement = document.querySelector("#score p");
+const highscoreElement = document.querySelector("#score p");
 let strikes;
 const strikesElement = document.querySelectorAll("#strikes img");
 const sidebar = document.querySelector("#sidebar");
@@ -108,7 +110,7 @@ async function loadNextCurrentSong() {
 	try {
 		currentSong = await getNextReadableSong();
 		if (!currentSong) {
-			showNoSongAvailable();
+			showGameOver(true);
 			return false;
 		}
 
@@ -261,10 +263,9 @@ async function clickButton(event) {
 		return;
 	}
 
-	// If all checks pass, call insertSong as usual
-	await insertSong(button);
+	// Count the placement before loading the next song can end the game.
 	score++;
-	scoreElement.textContent = score;
+	await insertSong(button);
 }
 
 async function clickShuffleButton() {
@@ -336,21 +337,8 @@ async function applyStrike() {
 	if (strikes < 3) {
 		randomChartEntries.push(currentSong);
 		await loadNextCurrentSong();
-	} //end game if strikes === 3
-	else {
-		const iframeContainer = document.querySelector("#deezer-player");
-		iframeContainer.innerHTML = "<h3>Das Spiel ist vorbei</h3>";
-
-		const restartButton = document.createElement("div");
-		restartButton.id = "restart";
-		restartButton.classList.add("button");
-		restartButton.textContent = "Neu starten";
-		restartButton.addEventListener("click", resetGame);
-		iframeContainer.appendChild(restartButton);
-
-		const plusButtons = document.querySelectorAll(".add");
-		plusButtons.forEach((button) => button.remove());
-		main.classList.add("game-over");
+	} else {
+		showGameOver();
 		centerTimelineSong(
 			lastActiveSong || document.querySelector(".song.active") ||
 				document.querySelector(".song"),
@@ -361,9 +349,33 @@ async function applyStrike() {
 	}
 }
 
-function showNoSongAvailable() {
+function syncHighscore(finalScore = null) {
+	highscore = Math.max(highscore, finalScore ?? 0);
+	try {
+		const storedHighscore = localStorage.getItem(highscoreKey);
+		const storedScore = Number(storedHighscore);
+		if (Number.isSafeInteger(storedScore)) {
+			highscore = Math.max(highscore, storedScore);
+		}
+		if (finalScore !== null && storedHighscore !== String(highscore)) {
+			localStorage.setItem(highscoreKey, String(highscore));
+		}
+	} catch (error) {
+		console.warn("Could not access the stored highscore:", error);
+	}
+	highscoreElement.textContent = highscore;
+}
+
+function showGameOver(noSongAvailable = false) {
+	syncHighscore(score);
+
 	const iframeContainer = document.querySelector("#deezer-player");
-	iframeContainer.innerHTML = "<h3>Kein weiterer Song verfügbar</h3>";
+	const template = document.querySelector("#game-over-template");
+	const clone = template.content.cloneNode(true);
+	clone.querySelector(".score-summary").textContent = `Score: ${score} · Highscore: ${highscore}`;
+	clone.querySelector(".no-songs").hidden = !noSongAvailable;
+	clone.querySelector("#restart").addEventListener("click", resetGame);
+	iframeContainer.replaceChildren(clone);
 
 	const plusButtons = document.querySelectorAll(".add");
 	plusButtons.forEach((button) => button.remove());
@@ -405,7 +417,7 @@ async function resetGame() {
 	randomChartEntries = getRandomChartEntries(charts);
 	currentSong = null;
 	score = 0;
-	scoreElement.textContent = score;
+	syncHighscore();
 	shuffleCounter = 3;
 	shuffleCounterElement.textContent = shuffleCounter;
 	strikes = 0;

@@ -332,15 +332,26 @@ hr {
 	box-shadow: var(--shadow);
 }
 
-#deezer-player #restart {
-	margin-top: 1dvh;
+main.game-over + #control-panel #deezer-player {
 	padding: 1dvh;
+	font-size: min(1rem, 3dvh);
+	line-height: 1.2;
+	text-align: center;
+}
+
+#deezer-player h3 {
+	margin: 0;
+}
+
+#deezer-player #restart {
+	margin-top: 3dvh;
+	padding: 1dvh 2dvh;
 	background-color: var(--overlay-bg);
 	border-radius: 25px;
 	box-shadow: var(--shadow);
 	width: initial;
 	height: initial;
-	font-size: initial;
+	font-size: inherit;
 	font-weight: 600;
 }
 

@@ -490,6 +490,12 @@ footer {
 	font-size: 0.9rem;
 }
 
+@media (display-mode: standalone) {
+	footer {
+		padding-block-end: max(16px, calc(env(safe-area-inset-bottom, 0px) + 8px));
+	}
+}
+
 footer .social {
 	display: flex;
 	gap: 0.5rem;

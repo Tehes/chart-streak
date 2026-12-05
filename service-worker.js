@@ -1,59 +1,108 @@
-const CACHE_NAME = "--chart-streak-cache-v1"; // Name of the dynamic cache
+/* --------------------------------------------------------------------------------------------------
+ * Generic Service Worker template
+ * - Per project cache namespace based on PROJECT_SLUG
+ * - Cleans up only this project's SW caches
+ -------------------------------------------------------------------------------------------------- */
 
-// Install event
+/**
+ * slug must follow the exact same logic used on the client:
+ * - GitHub Pages (user.github.io/project/...) -> slug = the first path segment (the project folder name)
+ * - All other hosts (localhost, custom domains, etc.): slug = hostname
+ */
+function getProjectSlugFromSW() {
+	const scopeUrl = new URL(self.registration.scope);
+	const hostname = scopeUrl.hostname;
+	const pathParts = scopeUrl.pathname.split("/").filter(Boolean);
+
+	const isGitHubPages = hostname.endsWith("github.io");
+
+	if (isGitHubPages && pathParts.length > 0) {
+		return pathParts[0].toLowerCase();
+	}
+
+	return hostname.replace(/[^\w-]/g, "_").toLowerCase();
+}
+
+const PROJECT_SLUG = getProjectSlugFromSW();
+const VERSION = new URL(self.location).searchParams.get("v") || "default";
+const CACHE_PREFIX = `${PROJECT_SLUG}-cache-`;
+const CACHE_NAME = `${CACHE_PREFIX}${VERSION}`;
+
+// Define allowed origins for caching
+const ALLOWED_ORIGINS = new Set([
+	self.location.origin,
+	"https://fonts.googleapis.com",
+	"https://fonts.gstatic.com",
+	// add more if needed
+]);
+
 self.addEventListener("install", () => {
-    // Skip waiting to activate the service worker immediately
-    self.skipWaiting();
+	self.skipWaiting();
 });
 
-// Fetch event
-self.addEventListener("fetch", event => {
-    // Only handle GET requests
-    if (event.request.method === "GET") {
-        // Respond with cache-first strategy and stale-while-revalidate
-        event.respondWith(
-            caches.match(event.request).then(cachedResponse => {
-                if (cachedResponse) {
-                    // Return cached response immediately and update in the background
-                    event.waitUntil(
-                        fetch(event.request).then(networkResponse => {
-                            // Open the cache and update the requested resource
-                            caches.open(CACHE_NAME).then(cache => {
-                                cache.put(event.request, networkResponse.clone());
-                            });
-                        })
-                    );
-                    return cachedResponse; // Return stale (cached) response
-                } else {
-                    // If not in cache, fetch from network and cache dynamically
-                    return fetch(event.request).then(networkResponse => caches.open(CACHE_NAME).then(cache => {
-                        // Cache the new network response dynamically
-                        cache.put(event.request, networkResponse.clone());
-                        return networkResponse; // Return the fresh network response
-                    })).catch(() => {
-                        // Optionally handle offline scenario for dynamic requests
-                    });
-                }
-            })
-        );
-    } else {
-        // For non-GET requests, just fetch from the network
-        event.respondWith(fetch(event.request));
-    }
+self.addEventListener("message", (event) => {
+	if (event?.data?.type === "SKIP_WAITING") {
+		self.skipWaiting();
+	}
 });
 
-// Activate event to clear old caches
-self.addEventListener("activate", event => {
-    const cacheWhitelist = [CACHE_NAME]; // Only keep the current cache
-    event.waitUntil(
-        caches.keys().then(cacheNames => Promise.all(
-            cacheNames.map(cacheName => {
-                if (!cacheWhitelist.includes(cacheName)) {
-                    // Delete old caches
-                    return caches.delete(cacheName);
-                }
-            })
-        ))
-    );
-    self.clients.claim(); // Ensure service worker takes control of the page immediately
+// Example: cache-first / stale-while-revalidate for GET requests
+self.addEventListener("fetch", (event) => {
+	if (event.request.method !== "GET") return;
+
+	const requestUrl = new URL(event.request.url);
+
+	if (!ALLOWED_ORIGINS.has(requestUrl.origin)) {
+		return;
+	}
+
+	event.respondWith(
+		caches.open(CACHE_NAME).then(async (cache) => {
+			const cached = await cache.match(event.request);
+
+			const fetchPromise = fetch(event.request)
+				.then((networkResponse) => {
+					if (!networkResponse) {
+						return networkResponse;
+					}
+
+					const isOk = networkResponse.ok;
+					const isOpaque = networkResponse.type === "opaque";
+
+					// Cache normal 200 OK responses and opaque cross origin responses (e.g. Google Fonts)
+					if (isOk || isOpaque) {
+						cache.put(event.request, networkResponse.clone());
+					}
+
+					return networkResponse;
+				})
+				.catch(() => cached || Promise.reject());
+
+			return cached || fetchPromise;
+		}),
+	);
+});
+
+// Clean up old caches for this project only
+self.addEventListener("activate", (event) => {
+	event.waitUntil(
+		caches
+			.keys()
+			.then((names) =>
+				Promise.all(
+					names
+						.filter((name) => {
+							// only caches of this project
+							if (!name.startsWith(CACHE_PREFIX)) return false;
+							// keep current cache
+							if (name === CACHE_NAME) return false;
+							// never touch data caches like "<slug>-data-cache"
+							if (name.includes("-data-cache")) return false;
+							return true;
+						})
+						.map((name) => caches.delete(name)),
+				)
+			),
+	);
+	self.clients.claim();
 });

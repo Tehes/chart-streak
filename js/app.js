@@ -1,6 +1,8 @@
 /* --------------------------------------------------------------------------------------------------
 Imports
 ---------------------------------------------------------------------------------------------------*/
+import { initServiceWorker } from "./service-worker-registration.js";
+
 async function fetchData(filePath) {
 	try {
 		const response = await fetch(filePath);
@@ -15,7 +17,11 @@ async function fetchData(filePath) {
 /* --------------------------------------------------------------------------------------------------
 Variables
 ---------------------------------------------------------------------------------------------------*/
-const charts = await fetchData("data/merged-charts.json");
+const USE_SERVICE_WORKER = false; // enable or disable SW for this project
+const SERVICE_WORKER_VERSION = "2026-03-12-v1"; // bump to force new SW and new cache
+const AUTO_RELOAD_ON_SW_UPDATE = true; // reload page once after an update
+
+let charts;
 let randomChartEntries;
 let currentSong;
 let scrollTimeout;
@@ -36,8 +42,9 @@ let score;
 const highscoreElement = document.querySelector("#score p");
 let strikes;
 const strikesElement = document.querySelectorAll("#strikes img");
-const sidebar = document.querySelector("#sidebar");
 const helpButton = document.querySelector("#help");
+const helpDialog = document.querySelector("#helpDialog");
+const helpBackdrop = document.querySelector("#helpBackdrop");
 
 /* --------------------------------------------------------------------------------------------------
 functions
@@ -389,10 +396,6 @@ function showMessage(text) {
 	setTimeout(() => message.classList.remove("visible"), 4300);
 }
 
-function toggleSidebar() {
-	sidebar.classList.toggle("visible");
-}
-
 function centerSong(ev) {
 	centerTimelineSong(ev.currentTarget);
 }
@@ -440,12 +443,23 @@ async function resetGame() {
 	}
 }
 
-function init() {
+async function init() {
+	initServiceWorker({
+		useServiceWorker: USE_SERVICE_WORKER,
+		serviceWorkerVersion: SERVICE_WORKER_VERSION,
+		autoReloadOnSwUpdate: AUTO_RELOAD_ON_SW_UPDATE,
+	});
+	charts = await fetchData("data/merged-charts.json");
+
 	document.addEventListener("touchstart", function () {}, false);
 	main.addEventListener("scroll", handleScrollEvent, false);
 	shuffleButton.addEventListener("click", clickShuffleButton, false);
-	helpButton.addEventListener("click", toggleSidebar, false);
-	sidebar.addEventListener("click", toggleSidebar, false);
+	helpButton.addEventListener("click", () => {
+		helpDialog.showModal();
+	});
+	helpBackdrop.addEventListener("click", () => {
+		helpDialog.close();
+	});
 
 	resetGame();
 }
@@ -459,40 +473,3 @@ globalThis.app = {
 };
 
 globalThis.app.init();
-
-/* --------------------------------------------------------------------------------------------------
-Service Worker configuration. Toggle 'useServiceWorker' to enable or disable the Service Worker.
----------------------------------------------------------------------------------------------------*/
-const useServiceWorker = false; // Set to "true" if you want to register the Service Worker, "false" to unregister
-
-async function registerServiceWorker() {
-	try {
-		const currentPath = globalThis.location.pathname;
-		const registration = await navigator.serviceWorker.register(
-			`${currentPath}service-worker.js`,
-		);
-		console.log("Service Worker registered with scope:", registration.scope);
-	} catch (error) {
-		console.log("Service Worker registration failed:", error);
-	}
-}
-
-async function unregisterServiceWorkers() {
-	const registrations = await navigator.serviceWorker.getRegistrations();
-	for (const registration of registrations) {
-		const success = await registration.unregister();
-		if (success) {
-			console.log("Service Worker successfully unregistered.");
-		}
-	}
-}
-
-if ("serviceWorker" in navigator) {
-	globalThis.addEventListener("load", async () => {
-		if (useServiceWorker) {
-			await registerServiceWorker();
-		} else {
-			await unregisterServiceWorkers();
-		}
-	});
-}

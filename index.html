@@ -12,6 +12,13 @@
 
 	<title>Chart Streak</title>
 
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Chart Streak">
+	<meta property="og:description"
+		content="Hör dir Ausschnitte aus Chart-Hits seit 1978 an und ordne die Songs nach ihrem Veröffentlichungsjahr auf der Zeitleiste ein.">
+	<meta property="og:url" content="https://tehes.github.io/chart-streak/">
+	<meta property="og:image" content="https://tehes.github.io/chart-streak/img/og.png">
+
 	<link rel="apple-touch-icon" href="icons/180x180.png" />
 	<link rel="icon" href="icons/favicon.png" sizes="32x32" type="image/png">
 	<link rel="icon" href="icons/favicon.svg" sizes="any" type="image/svg+xml">
@@ -30,68 +37,6 @@
 	<header>
 		<h1>Chart Streak</h1>
 	</header>
-	<section id="sidebar">
-		<p>
-			<strong>Chart Streak</strong> ist ein Musikquiz, bei dem du zufällig vorgeschlagene Songs aus den
-			Jahrescharts seit 1978 in die richtige Reihenfolge einordnest. Entscheidend ist das Veröffentlichungsjahr
-			des Songs. Wenn dieses in den Daten fehlt, gilt der erste Charteintritt.
-		</p>
-
-		<p>
-			Dein Ziel: So viele Songs wie möglich korrekt platzieren, um Punkte zu sammeln. Bei drei Fehlern („Strikes“)
-			endet das Spiel.
-		</p>
-
-		<h2>So funktioniert's</h2>
-		<ol>
-			<li>
-				<strong>Neuer Song erscheint:</strong>
-				Unten auf deinem Screen siehst du Cover, Titel und Künstler in einem Deezer-Player und kannst reinhören.
-			</li>
-			<li>
-				<strong>Platzierung in der Timeline:</strong>
-				Die Songs liegen von links (früher) nach rechts (später). Du siehst „+“-Symbole, wo du den neuen Song
-				einfügen kannst:
-				<ul>
-					<li>Plus links vom Song = der neue Song ist älter.</li>
-					<li>Plus rechts vom Song = der neue Song ist jünger.</li>
-				</ul>
-				Triffst du die richtige Stelle, erhältst du einen Punkt.
-				Liegst du falsch, bekommst du einen Strike.
-			</li>
-			<li>
-				<strong>Strikes und Shuffle:</strong>
-				<ul>
-					<li>
-						<strong>Strikes:</strong> Du hast drei leere Kreuze. Jeder Fehler füllt eines aus.
-						Beim dritten gefüllten Kreuz endet das Spiel.
-					</li>
-					<li>
-						<strong>Shuffle:</strong> Bist du dir unsicher, kannst du den Song austauschen.
-						Du hast drei Versuche, die keinen Strike kosten.
-					</li>
-				</ul>
-			</li>
-			<li>
-				<strong>Score:</strong> Zeigt an, wie viele Songs du korrekt einsortiert hast.
-				Je mehr richtige Platzierungen, desto höher dein Endergebnis.
-			</li>
-			<li>
-				<strong>Spielende:</strong>
-				Wenn du drei Strikes verbrauchst oder keine neuen Songs mehr kommen, ist Schluss.
-			</li>
-		</ol>
-
-		<p>
-			<strong>Viel Spaß</strong> beim Rätseln, Hören und Einordnen –
-			und viel Erfolg bei deiner eigenen Chart Streak!
-		</p>
-		<footer>
-			<a href="https://github.com/Tehes"><img alt="Github-Logo" src="svg/github.svg" width="40" height="40"></a>
-			<a href="https://www.threads.net/@tehes83"><img alt="Threads-Logo" src="svg/threads.svg" width="40"
-					height="40"></a>
-		</footer>
-	</section>
 	<aside></aside>
 	<main>
 	</main>
@@ -116,9 +61,48 @@
 				</p>
 			</div>
 			<hr>
-			<div id="help" class="button">?</div>
+			<button id="help" class="button" type="button" title="Spielanleitung">?</button>
 		</div>
 	</section>
+	<footer>
+		<span>made by Tehes</span>
+		<div class="social">
+			<a href="https://github.com/Tehes" target="_blank" rel="noopener">
+				<img src="svg/github.svg" width="24" height="24" alt="GitHub">
+			</a>
+			<a href="https://www.threads.net/@tehes83" target="_blank" rel="noopener">
+				<img src="svg/threads.svg" width="24" height="24" alt="Threads">
+			</a>
+		</div>
+	</footer>
+	<dialog id="helpDialog">
+		<div id="helpBackdrop"></div>
+		<section class="help-panel" tabindex="-1" autofocus>
+			<h2>So funktioniert's</h2>
+			<p>
+				Unten im Deezer-Player siehst du den aktuellen Song und kannst reinhören. Auf der Zeitleiste stehen die
+				bereits platzierten Songs mit ihren Jahren.
+			</p>
+			<ul>
+				<li>
+					Tippe auf das passende <strong>+</strong>, um den Song einzuordnen. Ältere Songs liegen links, neuere rechts.
+					Es zählt das Veröffentlichungsjahr. Fehlt es, gilt das Jahr des ersten Charteintritts.
+				</li>
+				<li>
+					Jede richtige Platzierung bringt einen Punkt. Bei einem Fehler bekommst du einen <strong>Strike</strong>
+					und siehst das richtige Jahr.
+				</li>
+				<li>Mit <strong>Shuffle</strong> kannst du pro Spiel bis zu drei Songs ohne Strike austauschen.</li>
+				<li>
+					Beim dritten Strike oder wenn keine Songs mehr übrig sind, endet das Spiel. Danach siehst du deinen Score
+					und deinen Highscore.
+				</li>
+			</ul>
+			<form method="dialog">
+				<button type="submit">Schließen</button>
+			</form>
+		</section>
+	</dialog>
 	<script type="module" src="./js/app.js"></script>
 	<template id="game-over-template">
 		<h3>Das Spiel ist vorbei</h3>

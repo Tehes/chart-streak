@@ -108,7 +108,8 @@ p {
 	cursor: pointer;
 }
 
-.button:active {
+.button:active,
+#helpDialog button:active {
 	transform: scale(1.1);
 	box-shadow: var(--shadow-strong);
 }
@@ -444,6 +445,10 @@ HELP DIALOG
 	margin: 1rem 0;
 }
 
+#helpDialog h2:focus-visible {
+	outline: none;
+}
+
 #helpDialog :is(ul, ol) {
 	padding: 0 0 0 1rem;
 }
@@ -512,6 +517,10 @@ MEDIA QUERIES
 */
 
 @media (hover: hover) {
+	#helpDialog button:hover:not(:active) {
+		box-shadow: var(--shadow);
+	}
+
 	footer .social a:hover:not(:active) img {
 		opacity: 1;
 	}

@@ -4,6 +4,11 @@
     "description": "Test your music knowledge! Chart Streak challenges you to place hit songs in the correct timeline while building your streak and avoiding strikes.",
     "icons": [
         {
+            "src": "icons/favicon.svg",
+            "type": "image/svg+xml",
+            "sizes": "any"
+        },
+        {
             "src": "icons/180x180.png",
             "type": "image/png",
             "sizes": "180x180"

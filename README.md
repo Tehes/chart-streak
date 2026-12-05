@@ -6,7 +6,7 @@
 
 - **Chart data:** 1978 – today  
 - **Goal:** Place as many songs correctly as possible  
-- **Game Over:** After 3 mistakes (strikes)  
+- **Game Over:** After 3 mistakes (strikes) or when no playable songs remain
 
 The game uses the official release year from the chart detail pages as the reference year. If a song has no `releaseYear`, `merge-charts.js` falls back to the first chart appearance.
 
@@ -98,8 +98,9 @@ chart-streak/
 
 4️⃣ **Game End & Highscore**  
 
-- The game ends when you get **3 strikes** or when no new songs remain.  
-- Your **final score** is the total number of correctly placed songs.  
+- The game ends when you get **3 strikes** or when no playable songs remain.
+- The results screen shows your **final score** (the number of correctly placed songs) and your **personal highscore**.
+- The trophy shows your personal highscore from completed games. New records are saved in the browser's `localStorage` and are available after reloading the page.
 
 ---
 

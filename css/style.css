@@ -122,7 +122,7 @@ Header
 header {
 	background-color: var(--overlay-bg);
 	width: 100vw;
-	margin-bottom: 3dvh;
+	margin-bottom: 1dvh;
 	color: var(--font-color);
 }
 
@@ -244,6 +244,7 @@ Control Panel
 	justify-content: center;
 	align-items: center;
 	gap: 2dvh;
+	margin-bottom: 2dvh;
 }
 
 #strikes,

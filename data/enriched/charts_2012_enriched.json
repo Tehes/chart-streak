@@ -1355,14 +1355,7 @@
     "artist": "Guru Josh",
     "title": "Infinity 2012",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1033923",
-    "releaseYear": 2012,
-    "deezer": {
-      "deezerID": 61686264,
-      "deezerLink": "https://www.deezer.com/track/61686264",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/006b8e5b7bc353abe191b9b5c3c95ba9/500x500-000000-80-0-0.jpg",
-      "deezerArtist": "Guru Josh Project",
-      "deezerTitle": "Infinity 2008"
-    }
+    "releaseYear": 2012
   },
   {
     "rank": 99,

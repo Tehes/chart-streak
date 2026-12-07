@@ -139,9 +139,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5164",
     "releaseYear": 2002,
     "deezer": {
-      "deezerID": 1152415772,
-      "deezerLink": "https://www.deezer.com/track/1152415772",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/282d67d4c99dfcc871108d8c7e9ff64a/500x500-000000-80-0-0.jpg",
+      "deezerID": 3786372542,
+      "deezerLink": "https://www.deezer.com/track/3786372542",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/1b7e0ccc353beae42fd3582ab95f27b7/500x500-000000-80-0-0.jpg",
       "deezerArtist": "No Angels",
       "deezerTitle": "Something About Us"
     }
@@ -153,9 +153,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4993",
     "releaseYear": 2001,
     "deezer": {
-      "deezerID": 1152760942,
-      "deezerLink": "https://www.deezer.com/track/1152760942",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/0b42c39734d1013a2ded4ee8e4240505/500x500-000000-80-0-0.jpg",
+      "deezerID": 3783333582,
+      "deezerLink": "https://www.deezer.com/track/3783333582",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/89fd826ca955f131e559cee3ccfe654f/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Bro'Sis",
       "deezerTitle": "I Believe"
     }
@@ -335,9 +335,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5280",
     "releaseYear": 2002,
     "deezer": {
-      "deezerID": 1152415782,
-      "deezerLink": "https://www.deezer.com/track/1152415782",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/282d67d4c99dfcc871108d8c7e9ff64a/500x500-000000-80-0-0.jpg",
+      "deezerID": 3786372572,
+      "deezerLink": "https://www.deezer.com/track/3786372572",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/1b7e0ccc353beae42fd3582ab95f27b7/500x500-000000-80-0-0.jpg",
       "deezerArtist": "No Angels",
       "deezerTitle": "Still in Love with You"
     }
@@ -447,9 +447,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5075",
     "releaseYear": 2002,
     "deezer": {
-      "deezerID": 1152956772,
-      "deezerLink": "https://www.deezer.com/track/1152956772",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/7eca576bb81366fb1133de3562760a0d/500x500-000000-80-0-0.jpg",
+      "deezerID": 3783333662,
+      "deezerLink": "https://www.deezer.com/track/3783333662",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/89fd826ca955f131e559cee3ccfe654f/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Bro'Sis",
       "deezerTitle": "Do You"
     }
@@ -489,9 +489,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4970",
     "releaseYear": 2001,
     "deezer": {
-      "deezerID": 3182624661,
-      "deezerLink": "https://www.deezer.com/track/3182624661",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/635efc6a66f56bf0eb0199c37a7d48f1/500x500-000000-80-0-0.jpg",
+      "deezerID": 4123701201,
+      "deezerLink": "https://www.deezer.com/track/4123701201",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/cc8be13d44c6d7943209e7ede15321bf/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Stefan Raab",
       "deezerTitle": "Wir kiffen!"
     }
@@ -592,7 +592,7 @@
     "artist": "Melanie Thornton",
     "title": "Wonderful Dream (Holidays Are Coming)",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4969",
-    "releaseYear": 2000,
+    "releaseYear": 2001,
     "deezer": {
       "deezerID": 1163087,
       "deezerLink": "https://www.deezer.com/track/1163087",
@@ -1084,11 +1084,11 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4962",
     "releaseYear": 2001,
     "deezer": {
-      "deezerID": 1153152562,
-      "deezerLink": "https://www.deezer.com/track/1153152562",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/3cbd1a459aa674a7b98ececfc0c24718/500x500-000000-80-0-0.jpg",
-      "deezerArtist": "No Angels",
-      "deezerTitle": "When the Angels Sing"
+      "deezerID": 3808689962,
+      "deezerLink": "https://www.deezer.com/track/3808689962",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/506f7dda9ba44e5ec5183dc385ad429e/500x500-000000-80-0-0.jpg",
+      "deezerArtist": "Donovan",
+      "deezerTitle": "Atlantis 2002"
     }
   },
   {
@@ -1264,7 +1264,14 @@
     "artist": "Right Said Fred",
     "title": "Lovesong",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5010",
-    "releaseYear": 2001
+    "releaseYear": 2001,
+    "deezer": {
+      "deezerID": 2120015157,
+      "deezerLink": "https://www.deezer.com/track/2120015157",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/e8dfc44c8088ad5f7ef13728d4517508/500x500-000000-80-0-0.jpg",
+      "deezerArtist": "Right Said Fred",
+      "deezerTitle": "Love Song"
+    }
   },
   {
     "rank": 93,
@@ -1336,9 +1343,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5362",
     "releaseYear": 2002,
     "deezer": {
-      "deezerID": 1152600362,
-      "deezerLink": "https://www.deezer.com/track/1152600362",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/08d81eaf0bb6c4411eb578f520c5b922/500x500-000000-80-0-0.jpg",
+      "deezerID": 3782899462,
+      "deezerLink": "https://www.deezer.com/track/3782899462",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/6f8572fc5ea3254807858545ee4b12ad/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Bro'Sis",
       "deezerTitle": "Hot Temptation"
     }

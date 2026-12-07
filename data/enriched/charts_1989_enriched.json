@@ -202,9 +202,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1963",
     "releaseYear": 1988,
     "deezer": {
-      "deezerID": 3037340,
-      "deezerLink": "https://www.deezer.com/track/3037340",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/160a720272bfeac612989f32ae101c0d/500x500-000000-80-0-0.jpg",
+      "deezerID": 608748,
+      "deezerLink": "https://www.deezer.com/track/608748",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/938d17e5a07d6178bcabbe2349a79ba0/500x500-000000-80-0-0.jpg",
       "deezerArtist": "The Bangles",
       "deezerTitle": "Eternal Flame"
     }
@@ -256,7 +256,14 @@
     "artist": "Simple Minds",
     "title": "Ballad Of The Streets",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1924",
-    "releaseYear": 1989
+    "releaseYear": 1989,
+    "deezer": {
+      "deezerID": 3140534,
+      "deezerLink": "https://www.deezer.com/track/3140534",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/664ba858fe9371ff03aca97065698103/500x500-000000-80-0-0.jpg",
+      "deezerArtist": "Simple Minds",
+      "deezerTitle": "Belfast Child"
+    }
   },
   {
     "rank": 20,
@@ -636,9 +643,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1967",
     "releaseYear": 1989,
     "deezer": {
-      "deezerID": 15928225,
-      "deezerLink": "https://www.deezer.com/track/15928225",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/52a6bc44b276e04b5889a1e2e741ba17/500x500-000000-80-0-0.jpg",
+      "deezerID": 4092326611,
+      "deezerLink": "https://www.deezer.com/track/4092326611",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Queen",
       "deezerTitle": "I Want It All"
     }
@@ -1306,7 +1313,14 @@
     "artist": "Erasure",
     "title": "Crackers International",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1897",
-    "releaseYear": 1988
+    "releaseYear": 1988,
+    "deezer": {
+      "deezerID": 3786373392,
+      "deezerLink": "https://www.deezer.com/track/3786373392",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/325d3d97f3af1107363cf135567e96a6/500x500-000000-80-0-0.jpg",
+      "deezerArtist": "Erasure",
+      "deezerTitle": "Stop!"
+    }
   },
   {
     "rank": 97,

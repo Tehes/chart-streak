@@ -118,11 +118,11 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2118",
     "releaseYear": 1989,
     "deezer": {
-      "deezerID": 61686264,
-      "deezerLink": "https://www.deezer.com/track/61686264",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/006b8e5b7bc353abe191b9b5c3c95ba9/500x500-000000-80-0-0.jpg",
-      "deezerArtist": "Guru Josh Project",
-      "deezerTitle": "Infinity 2008"
+      "deezerID": 558836,
+      "deezerLink": "https://www.deezer.com/track/558836",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/edb6560bb25daa7dfc5eb8786e17a157/500x500-000000-80-0-0.jpg",
+      "deezerArtist": "Guru Josh",
+      "deezerTitle": "Infinity"
     }
   },
   {
@@ -538,9 +538,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2106",
     "releaseYear": 1990,
     "deezer": {
-      "deezerID": 1760748167,
-      "deezerLink": "https://www.deezer.com/track/1760748167",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/fd78fbd1845e4fcf9abeb2fda80dabd3/500x500-000000-80-0-0.jpg",
+      "deezerID": 4178543032,
+      "deezerLink": "https://www.deezer.com/track/4178543032",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/8c8c6cb4cb6ea69fc4ff8fd69c6e104a/500x500-000000-80-0-0.jpg",
       "deezerArtist": "EAV (Erste Allgemeine Verunsicherung)",
       "deezerTitle": "Ding Dong"
     }
@@ -762,11 +762,11 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2114",
     "releaseYear": 1990,
     "deezer": {
-      "deezerID": 13164313,
-      "deezerLink": "https://www.deezer.com/track/13164313",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/aaa71f5bb938d6ad72f575c626587500/500x500-000000-80-0-0.jpg",
+      "deezerID": 1053446,
+      "deezerLink": "https://www.deezer.com/track/1053446",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/42b0ddef076fccb20641807c939f52b2/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Vaya Con Dios",
-      "deezerTitle": "What's A Woman? (feat. Aaron Neville)"
+      "deezerTitle": "What's A Woman"
     }
   },
   {
@@ -788,7 +788,14 @@
     "artist": "Norbert und die Feiglinge",
     "title": "Manta",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-18757",
-    "releaseYear": 1990
+    "releaseYear": 1990,
+    "deezer": {
+      "deezerID": 4244896831,
+      "deezerLink": "https://www.deezer.com/track/4244896831",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/f1e023dd86c8de08935d5a571d30d7d1/500x500-000000-80-0-0.jpg",
+      "deezerArtist": "Norbert und die Feiglinge",
+      "deezerTitle": "Manta"
+    }
   },
   {
     "rank": 58,
@@ -895,9 +902,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2152",
     "releaseYear": 1990,
     "deezer": {
-      "deezerID": 1760748247,
-      "deezerLink": "https://www.deezer.com/track/1760748247",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/fd78fbd1845e4fcf9abeb2fda80dabd3/500x500-000000-80-0-0.jpg",
+      "deezerID": 4178543112,
+      "deezerLink": "https://www.deezer.com/track/4178543112",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/8c8c6cb4cb6ea69fc4ff8fd69c6e104a/500x500-000000-80-0-0.jpg",
       "deezerArtist": "EAV (Erste Allgemeine Verunsicherung)",
       "deezerTitle": "Samurai"
     }
@@ -1063,9 +1070,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2162",
     "releaseYear": 1990,
     "deezer": {
-      "deezerID": 10426815,
-      "deezerLink": "https://www.deezer.com/track/10426815",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/e7451a7570d719b8b2eca65288c5ea1e/500x500-000000-80-0-0.jpg",
+      "deezerID": 2345225345,
+      "deezerLink": "https://www.deezer.com/track/2345225345",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/af175a8beb25308bc323733171fd1161/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Partners In Kryme",
       "deezerTitle": "Turtle Power"
     }

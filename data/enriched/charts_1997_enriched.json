@@ -1082,7 +1082,14 @@
     "artist": "B Real, Busta Rhymes, Coolio, LL Cool J & Method Man",
     "title": "Hit 'Em High (The Monstars' Anthem)",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3408",
-    "releaseYear": 1996
+    "releaseYear": 1996,
+    "deezer": {
+      "deezerID": 576909992,
+      "deezerLink": "https://www.deezer.com/track/576909992",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/befcc586ac4c6eec5530f655f913524a/500x500-000000-80-0-0.jpg",
+      "deezerArtist": "B-Real",
+      "deezerTitle": "Hit 'em High"
+    }
   },
   {
     "rank": 80,
@@ -1231,9 +1238,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3518",
     "releaseYear": 1997,
     "deezer": {
-      "deezerID": 101799969,
-      "deezerLink": "https://www.deezer.com/track/101799969",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/2e35da8cc161199b965dd791ea29f837/500x500-000000-80-0-0.jpg",
+      "deezerID": 363760711,
+      "deezerLink": "https://www.deezer.com/track/363760711",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/cf3cef6e35c0caaa8f493da54996787e/500x500-000000-80-0-0.jpg",
       "deezerArtist": "The Kelly Family",
       "deezerTitle": "Because It's Love"
     }

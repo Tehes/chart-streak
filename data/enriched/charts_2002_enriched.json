@@ -153,9 +153,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4993",
     "releaseYear": 2001,
     "deezer": {
-      "deezerID": 1152760942,
-      "deezerLink": "https://www.deezer.com/track/1152760942",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/0b42c39734d1013a2ded4ee8e4240505/500x500-000000-80-0-0.jpg",
+      "deezerID": 3783333582,
+      "deezerLink": "https://www.deezer.com/track/3783333582",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/89fd826ca955f131e559cee3ccfe654f/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Bro'Sis",
       "deezerTitle": "I Believe"
     }
@@ -1084,11 +1084,11 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4962",
     "releaseYear": 2001,
     "deezer": {
-      "deezerID": 1153152562,
-      "deezerLink": "https://www.deezer.com/track/1153152562",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/3cbd1a459aa674a7b98ececfc0c24718/500x500-000000-80-0-0.jpg",
-      "deezerArtist": "No Angels",
-      "deezerTitle": "When the Angels Sing"
+      "deezerID": 3808689962,
+      "deezerLink": "https://www.deezer.com/track/3808689962",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/506f7dda9ba44e5ec5183dc385ad429e/500x500-000000-80-0-0.jpg",
+      "deezerArtist": "Donovan",
+      "deezerTitle": "Atlantis 2002"
     }
   },
   {
@@ -1264,7 +1264,14 @@
     "artist": "Right Said Fred",
     "title": "Lovesong",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5010",
-    "releaseYear": 2001
+    "releaseYear": 2001,
+    "deezer": {
+      "deezerID": 2120015157,
+      "deezerLink": "https://www.deezer.com/track/2120015157",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/e8dfc44c8088ad5f7ef13728d4517508/500x500-000000-80-0-0.jpg",
+      "deezerArtist": "Right Said Fred",
+      "deezerTitle": "Love Song"
+    }
   },
   {
     "rank": 93,

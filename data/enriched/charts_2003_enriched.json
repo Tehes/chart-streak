@@ -410,21 +410,21 @@
     "artist": "Ja Rule",
     "title": "Reign",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5694",
-    "releaseYear": 2003
+    "releaseYear": 2003,
+    "deezer": {
+      "deezerID": 3040374,
+      "deezerLink": "https://www.deezer.com/track/3040374",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/3533e02b305081d92e0c0895e3fda183/500x500-000000-80-0-0.jpg",
+      "deezerArtist": "Ja Rule",
+      "deezerTitle": "Murder Reigns"
+    }
   },
   {
     "rank": 32,
     "artist": "Nena & Kim Wilde",
     "title": "Anyplace, Anywhere, Anytime",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5633",
-    "releaseYear": 2002,
-    "deezer": {
-      "deezerID": 1029127462,
-      "deezerLink": "https://www.deezer.com/track/1029127462",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/ea489f1f277f69dfb6cb95d47d821b03/500x500-000000-80-0-0.jpg",
-      "deezerArtist": "Nena",
-      "deezerTitle": "Anyplace, Anywhere, Anytime"
-    }
+    "releaseYear": 2002
   },
   {
     "rank": 33,
@@ -697,14 +697,7 @@
     "artist": "Nena",
     "title": "Leuchtturm [2002]",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5458",
-    "releaseYear": 2002,
-    "deezer": {
-      "deezerID": 647405412,
-      "deezerLink": "https://www.deezer.com/track/647405412",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/baea88a54bafbaeb26a1fafd8490ba2d/500x500-000000-80-0-0.jpg",
-      "deezerArtist": "Nena",
-      "deezerTitle": "Leuchtturm"
-    }
+    "releaseYear": 2002
   },
   {
     "rank": 53,
@@ -881,11 +874,11 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5492",
     "releaseYear": 2003,
     "deezer": {
-      "deezerID": 434228342,
-      "deezerLink": "https://www.deezer.com/track/434228342",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/ad2c621f7eff4667d3b54e0f77de7144/500x500-000000-80-0-0.jpg",
+      "deezerID": 3785940612,
+      "deezerLink": "https://www.deezer.com/track/3785940612",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/da4467bc8d9b7feb871e8a0c4b68dad7/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Snap!",
-      "deezerTitle": "Rhythm Is A Dancer"
+      "deezerTitle": "Rhythm Is A Dancer 2003"
     }
   },
   {

@@ -454,9 +454,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-536651",
     "releaseYear": 2008,
     "deezer": {
-      "deezerID": 4286053,
-      "deezerLink": "https://www.deezer.com/track/4286053",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/f8f1062a830d11fd831c1af7fbea4231/500x500-000000-80-0-0.jpg",
+      "deezerID": 1107076512,
+      "deezerLink": "https://www.deezer.com/track/1107076512",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/e13f7f262f1ff15960e17313a603468b/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Empire of the Sun",
       "deezerTitle": "We Are The People"
     }
@@ -522,7 +522,14 @@
     "artist": "Usher",
     "title": "More",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-687993",
-    "releaseYear": 2010
+    "releaseYear": 2010,
+    "deezer": {
+      "deezerID": 9793266,
+      "deezerLink": "https://www.deezer.com/track/9793266",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/3195d62f601a4004bb3abd7d3044df7a/500x500-000000-80-0-0.jpg",
+      "deezerArtist": "Usher",
+      "deezerTitle": "More"
+    }
   },
   {
     "rank": 39,
@@ -643,9 +650,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-813591",
     "releaseYear": 2011,
     "deezer": {
-      "deezerID": 14608673,
-      "deezerLink": "https://www.deezer.com/track/14608673",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/9f9a355cd1554a4c21f5e8e40e8212dd/500x500-000000-80-0-0.jpg",
+      "deezerID": 4343556642,
+      "deezerLink": "https://www.deezer.com/track/4343556642",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/4ebd57f100f147b5c5603e69162acddd/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Frida Gold",
       "deezerTitle": "Wovon sollen wir träumen"
     }
@@ -965,9 +972,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-873325",
     "releaseYear": 2011,
     "deezer": {
-      "deezerID": 17081786,
-      "deezerLink": "https://www.deezer.com/track/17081786",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/ae11157c7d6b17a1e3e88f92168a2bb2/500x500-000000-80-0-0.jpg",
+      "deezerID": 4061925671,
+      "deezerLink": "https://www.deezer.com/track/4061925671",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/3742647860433d9c100812a9de4fad32/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Mike Candys",
       "deezerTitle": "One Night in Ibiza"
     }

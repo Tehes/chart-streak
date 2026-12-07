@@ -188,9 +188,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-11812",
     "releaseYear": 1980,
     "deezer": {
-      "deezerID": 12325096,
-      "deezerLink": "https://www.deezer.com/track/12325096",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/fe7e337213f8a8c064cb5b0c3a251e23/500x500-000000-80-0-0.jpg",
+      "deezerID": 4092336171,
+      "deezerLink": "https://www.deezer.com/track/4092336171",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/7d9ac548995daae90ebad9b694e132c5/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Queen",
       "deezerTitle": "Flash"
     }
@@ -424,7 +424,14 @@
     "artist": "Eddy Grant",
     "title": "Do You Feel My Love?",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-710",
-    "releaseYear": 1980
+    "releaseYear": 1980,
+    "deezer": {
+      "deezerID": 4291497592,
+      "deezerLink": "https://www.deezer.com/track/4291497592",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/6cf315bc8586d2345c9be3673d51b42b/500x500-000000-80-0-0.jpg",
+      "deezerArtist": "Eddy Grant",
+      "deezerTitle": "Do You Feel My Love"
+    }
   },
   {
     "rank": 32,
@@ -600,9 +607,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7040",
     "releaseYear": 1980,
     "deezer": {
-      "deezerID": 3024223331,
-      "deezerLink": "https://www.deezer.com/track/3024223331",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/5f81596f9eb5d56fc6e4a07268f35a46/500x500-000000-80-0-0.jpg",
+      "deezerID": 4191707402,
+      "deezerLink": "https://www.deezer.com/track/4191707402",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/505973213eb1fe9f9ddb8d838dd62852/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Goombay Dance Band",
       "deezerTitle": "Eldorado"
     }
@@ -971,9 +978,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-695",
     "releaseYear": 1980,
     "deezer": {
-      "deezerID": 12206946,
-      "deezerLink": "https://www.deezer.com/track/12206946",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/9a20f8b2547cbb74635539c219de3a84/500x500-000000-80-0-0.jpg",
+      "deezerID": 4092324041,
+      "deezerLink": "https://www.deezer.com/track/4092324041",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/156c197582a4d4b40e17d72b79d3df62/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Queen",
       "deezerTitle": "Another One Bites The Dust"
     }
@@ -1013,9 +1020,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-761",
     "releaseYear": 1981,
     "deezer": {
-      "deezerID": 3363581,
-      "deezerLink": "https://www.deezer.com/track/3363581",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/7628aec82266bde9fd026fdd39820a99/500x500-000000-80-0-0.jpg",
+      "deezerID": 68895740,
+      "deezerLink": "https://www.deezer.com/track/68895740",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/4ee050f770de225fd4eeac7a6494ae7b/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Sheena Easton",
       "deezerTitle": "For Your Eyes Only"
     }

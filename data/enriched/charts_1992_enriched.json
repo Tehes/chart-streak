@@ -60,7 +60,14 @@
     "artist": "Erasure",
     "title": "ABBA-esque",
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2468",
-    "releaseYear": 1992
+    "releaseYear": 1992,
+    "deezer": {
+      "deezerID": 3783003792,
+      "deezerLink": "https://www.deezer.com/track/3783003792",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/aac005e2d8c98f89951db29f4403fd81/500x500-000000-80-0-0.jpg",
+      "deezerArtist": "Erasure",
+      "deezerTitle": "Lay All Your Love On Me"
+    }
   },
   {
     "rank": 6,
@@ -587,9 +594,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2435",
     "releaseYear": 1991,
     "deezer": {
-      "deezerID": 5885707,
-      "deezerLink": "https://www.deezer.com/track/5885707",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/eb1ad4a71a3a0472e4a456375b1151eb/500x500-000000-80-0-0.jpg",
+      "deezerID": 620238632,
+      "deezerLink": "https://www.deezer.com/track/620238632",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/ebde87793aa86a9acea46c02864988c7/500x500-000000-80-0-0.jpg",
       "deezerArtist": "KISS",
       "deezerTitle": "God Gave Rock 'N' Roll To You II"
     }
@@ -629,9 +636,9 @@
     "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2370",
     "releaseYear": 1991,
     "deezer": {
-      "deezerID": 568121132,
-      "deezerLink": "https://www.deezer.com/track/568121132",
-      "cover": "https://cdn-images.dzcdn.net/images/cover/8b8fc5d117f9357b79f0a0a410a170e8/500x500-000000-80-0-0.jpg",
+      "deezerID": 4092331751,
+      "deezerLink": "https://www.deezer.com/track/4092331751",
+      "cover": "https://cdn-images.dzcdn.net/images/cover/1ae58b7b789c2f0dec6e879820147617/500x500-000000-80-0-0.jpg",
       "deezerArtist": "Queen",
       "deezerTitle": "The Show Must Go On"
     }

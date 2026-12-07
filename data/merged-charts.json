@@ -42417,28 +42417,6 @@
       }
     },
     {
-      "rank": 44,
-      "artist": "Melanie Thornton",
-      "title": "Wonderful Dream (Holidays Are Coming)",
-      "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4969",
-      "releaseYear": 2000,
-      "deezer": {
-        "deezerID": 1163087,
-        "deezerLink": "https://www.deezer.com/track/1163087",
-        "cover": "https://cdn-images.dzcdn.net/images/cover/184a578e588fc7482d32aca75615f571/500x500-000000-80-0-0.jpg",
-        "deezerArtist": "Melanie Thornton",
-        "deezerTitle": "Wonderful Dream (Holidays Are Coming)"
-      },
-      "colors": {
-        "vibrant": "#ba3534",
-        "muted": "#b7865c",
-        "darkVibrant": "#373586",
-        "darkMuted": "#342307",
-        "lightVibrant": null,
-        "lightMuted": "#dbb786"
-      }
-    },
-    {
       "rank": 77,
       "artist": "Vanessa Amorosi",
       "title": "Every Time I Close My Eyes",
@@ -43912,6 +43890,28 @@
         "darkMuted": "#453327",
         "lightVibrant": "#e3b578",
         "lightMuted": "#e2d6ad"
+      }
+    },
+    {
+      "rank": 44,
+      "artist": "Melanie Thornton",
+      "title": "Wonderful Dream (Holidays Are Coming)",
+      "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4969",
+      "releaseYear": 2001,
+      "deezer": {
+        "deezerID": 1163087,
+        "deezerLink": "https://www.deezer.com/track/1163087",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/184a578e588fc7482d32aca75615f571/500x500-000000-80-0-0.jpg",
+        "deezerArtist": "Melanie Thornton",
+        "deezerTitle": "Wonderful Dream (Holidays Are Coming)"
+      },
+      "colors": {
+        "vibrant": "#ba3534",
+        "muted": "#b7865c",
+        "darkVibrant": "#373586",
+        "darkMuted": "#342307",
+        "lightVibrant": null,
+        "lightMuted": "#dbb786"
       }
     },
     {
@@ -86669,19 +86669,19 @@
       "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2421527",
       "releaseYear": 2024,
       "deezer": {
-        "deezerID": 2674548842,
-        "deezerLink": "https://www.deezer.com/track/2674548842",
-        "cover": "https://cdn-images.dzcdn.net/images/cover/ab1ae3011977aa3c7f0a5f025a99cac9/500x500-000000-80-0-0.jpg",
+        "deezerID": 2704682202,
+        "deezerLink": "https://www.deezer.com/track/2704682202",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/71ca8c4c88fdb45381c4291bd4233ff6/500x500-000000-80-0-0.jpg",
         "deezerArtist": "Benson Boone",
         "deezerTitle": "Beautiful Things"
       },
       "colors": {
-        "vibrant": "#e45b2d",
-        "muted": "#6c6962",
-        "darkVibrant": "#6c3a17",
-        "darkMuted": "#262622",
-        "lightVibrant": "#7ad4a2",
-        "lightMuted": "#cdcbc7"
+        "vibrant": "#b25c2a",
+        "muted": "#789db0",
+        "darkVibrant": null,
+        "darkMuted": "#0b1716",
+        "lightVibrant": null,
+        "lightMuted": "#dca475"
       }
     },
     {
@@ -89129,6 +89129,28 @@
       }
     },
     {
+      "rank": 56,
+      "artist": "Hugel / Solto",
+      "title": "Jamaican (Bam Bam)",
+      "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2603511",
+      "releaseYear": 2025,
+      "deezer": {
+        "deezerID": 3889748961,
+        "deezerLink": "https://www.deezer.com/track/3889748961",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/48508c979e3b80e675c0f90ee052a43d/500x500-000000-80-0-0.jpg",
+        "deezerArtist": "HUGEL",
+        "deezerTitle": "Jamaican (Bam Bam)"
+      },
+      "colors": {
+        "vibrant": "#d51e47",
+        "muted": "#8f9034",
+        "darkVibrant": "#6e171c",
+        "darkMuted": "#26212d",
+        "lightVibrant": "#ffcc42",
+        "lightMuted": "#f0e1cf"
+      }
+    },
+    {
       "rank": 63,
       "artist": "PinkPantheress",
       "title": "Stateside",
@@ -89392,28 +89414,6 @@
         "darkMuted": "#282824",
         "lightVibrant": "#ece236",
         "lightMuted": "#f5e2f7"
-      }
-    },
-    {
-      "rank": 56,
-      "artist": "Hugel / Solto",
-      "title": "Jamaican (Bam Bam)",
-      "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2603511",
-      "releaseYear": 2026,
-      "deezer": {
-        "deezerID": 3889748961,
-        "deezerLink": "https://www.deezer.com/track/3889748961",
-        "cover": "https://cdn-images.dzcdn.net/images/cover/48508c979e3b80e675c0f90ee052a43d/500x500-000000-80-0-0.jpg",
-        "deezerArtist": "HUGEL",
-        "deezerTitle": "Jamaican (Bam Bam)"
-      },
-      "colors": {
-        "vibrant": "#d51e47",
-        "muted": "#8f9034",
-        "darkVibrant": "#6e171c",
-        "darkMuted": "#26212d",
-        "lightVibrant": "#ffcc42",
-        "lightMuted": "#f0e1cf"
       }
     },
     {

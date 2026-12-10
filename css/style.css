@@ -21,6 +21,10 @@
 	touch-action: manipulation;
 }
 
+dialog:focus {
+	outline: none;
+}
+
 html {
 	/* Removes tap highlight on touch devices */
 	-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
@@ -443,10 +447,6 @@ HELP DIALOG
 #helpDialog h2 {
 	font-size: 1.4rem;
 	margin: 1rem 0;
-}
-
-#helpDialog h2:focus-visible {
-	outline: none;
 }
 
 #helpDialog :is(ul, ol) {

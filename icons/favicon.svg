@@ -1,20 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
     <title>Chart Streak</title>
-    <defs>
-        <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop stop-color="#F4EFE6"/>
-            <stop offset=".42" stop-color="#DDDFE4"/>
-            <stop offset="1" stop-color="#BEC2CB"/>
-        </linearGradient>
-    </defs>
-    <rect width="64" height="64" rx="14" fill="url(#background)"/>
-    <g stroke="#605970" stroke-width="2.25">
-        <rect x="9" y="23.5" width="30" height="30" rx="4.5" fill="#EC7A6C"/>
-        <rect x="17" y="17" width="30" height="30" rx="4.5" fill="#919BDB"/>
-        <rect x="25" y="10.5" width="30" height="30" rx="4.5" fill="#FECE6D"/>
-    </g>
-    <circle cx="40" cy="25.5" r="10.25" fill="#2A2932"/>
-    <path d="M33.25 25.5A6.75 6.75 0 0 1 40 18.75M46.75 25.5A6.75 6.75 0 0 1 40 32.25"
-          fill="none" stroke="#FECE6D" stroke-opacity=".65" stroke-width="1" stroke-linecap="round"/>
-    <circle cx="40" cy="25.5" r="2.75" fill="#FECE6D"/>
+    <rect width="64" height="64" rx="14" fill="#A3ADE8"/>
+    <circle cx="32" cy="32" r="24" fill="#2A2932"/>
+    <path d="M15 30A17 17 0 0 1 30 15"
+          fill="none" stroke="#77708C" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="32" cy="32" r="10" fill="#FECE6D"/>
+    <circle cx="32" cy="32" r="2.5" fill="#2A2932"/>
 </svg>

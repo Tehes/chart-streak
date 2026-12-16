@@ -38,7 +38,7 @@ footer {
 	body,
 	header,
 	footer,
-	.playfield {
+	.game-area {
 		transition: background-color 0.5s;
 	}
 }
@@ -75,7 +75,7 @@ body {
 	align-items: center;
 }
 
-.playfield {
+.game-area {
 	--cover-bg-neutral: #d9d9d9;
 	--cover-bg-weight: 45%;
 	--cover-accent-weight: 16%;
@@ -89,7 +89,7 @@ body {
 	padding-top: 1dvh;
 }
 
-body.has-cover-accent-color .playfield {
+body.has-cover-accent-color .game-area {
 	background-image:
 		linear-gradient(
 			115deg,
@@ -103,7 +103,7 @@ body.has-cover-accent-color .playfield {
 	);
 }
 
-body.has-cover-bg-color .playfield {
+body.has-cover-bg-color .game-area {
 	background-color: color-mix(
 		in srgb,
 		var(--cover-bg-color) var(--cover-bg-weight),
@@ -566,7 +566,7 @@ MEDIA QUERIES
 		--font-color: hsl(0, 0%, 90%);
 	}
 
-	.playfield {
+	.game-area {
 		--cover-bg-neutral: #262626;
 		--cover-bg-weight: 50%;
 		--cover-accent-weight: 18%;

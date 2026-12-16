@@ -158,10 +158,10 @@ function getSongAccentColor(song) {
 
 function setBodyBackgroundColor(color) {
 	if (color) {
-		document.body.style.setProperty("--cover-bg-color", color);
+		document.documentElement.style.setProperty("--cover-bg-color", color);
 		document.body.classList.add("has-cover-bg-color");
 	} else {
-		document.body.style.removeProperty("--cover-bg-color");
+		document.documentElement.style.removeProperty("--cover-bg-color");
 		document.body.classList.remove("has-cover-bg-color");
 	}
 }

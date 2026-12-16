@@ -10,7 +10,8 @@
 	--shadow-strong: 0px 5px 8px rgba(0, 0, 0, 0.4);
 	--header-bg: hsl(200, 10%, 35%);
 	--footer-bg: hsl(0, 0%, 15%);
-	--footer-color: hsl(0, 0%, 85%);
+	--frame-bg: color-mix(in srgb, var(--footer-bg) 70%, var(--cover-bg-color, var(--footer-bg)));
+	--footer-color: hsl(0, 0%, 90%);
 	--scale-factor: 1.2;
 	accent-color: auto;
 	/* change to your highlight color when needed */
@@ -26,6 +27,8 @@ dialog:focus {
 }
 
 html {
+	/* Match the page edges to the opaque bars in Safari. */
+	background-color: var(--frame-bg);
 	/* Removes tap highlight on touch devices */
 	-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
 	margin: 0;
@@ -125,10 +128,10 @@ Header
 */
 
 header {
-	background-color: var(--overlay-bg);
+	background-color: var(--frame-bg);
 	width: 100vw;
 	margin-bottom: 1dvh;
-	color: var(--font-color);
+	color: var(--footer-color);
 }
 
 h1 {
@@ -485,7 +488,7 @@ footer {
 	justify-content: space-between;
 	width: 100%;
 	padding: 0.5rem 1rem;
-	background-color: var(--footer-bg);
+	background-color: var(--frame-bg);
 	color: var(--footer-color);
 	font-size: 0.9rem;
 }

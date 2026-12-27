@@ -137,17 +137,19 @@ function routeRequest(request) {
 }
 
 /* --------------------------------------------------------------------------------------------------
-server
+Cloudflare Worker
 ---------------------------------------------------------------------------------------------------*/
-Deno.serve(async (request) => {
-	try {
-		return await routeRequest(request);
-	} catch (error) {
-		console.error("Unexpected error", error);
-		return textResponse(
-			"Internal error",
-			500,
-			request.headers.get("origin"),
-		);
-	}
-});
+export default {
+	async fetch(request) {
+		try {
+			return await routeRequest(request);
+		} catch (error) {
+			console.error("Unexpected error", error);
+			return textResponse(
+				"Internal error",
+				500,
+				request.headers.get("origin"),
+			);
+		}
+	},
+};

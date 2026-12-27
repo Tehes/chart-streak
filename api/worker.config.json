@@ -1,0 +1,13 @@
+{
+	"name": "chart-streak",
+	"compatibilityDate": "2026-12-27",
+	"workersDev": true,
+	"previewUrls": false,
+	"manifest": {
+		"type": "complete",
+		"mainModule": "api/main.js",
+		"modules": {
+			"api/main.js": { "type": "esm" }
+		}
+	}
+}

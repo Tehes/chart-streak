@@ -27,7 +27,7 @@ let currentSong;
 let scrollTimeout;
 let lastActiveSong;
 const addLockDurationMs = 250;
-const deezerTrackProxyUrl = "https://chart-streak.tehes.deno.net/deezer-track/";
+const deezerTrackProxyUrl = "https://chart-streak.tehes.workers.dev/deezer-track/";
 const deezerReadableCache = new Map();
 let isAddLocked = false;
 let isSongLoading = false;

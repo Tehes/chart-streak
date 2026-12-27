@@ -28,7 +28,7 @@ let scrollTimeout;
 let lastActiveSong;
 const addLockDurationMs = 250;
 const deezerTrackProxyUrl = "https://chart-streak.tehes.workers.dev/deezer-track/";
-const deezerReadableCache = new Map();
+const deezerPlaybackCache = new Map();
 let isAddLocked = false;
 let isSongLoading = false;
 const highscoreKey = "chart-streak-highscore";
@@ -67,41 +67,50 @@ function getRandomChartEntries(charts) {
 	return randomEntries;
 }
 
-async function isDeezerTrackReadable(song) {
+async function getDeezerPlaybackId(song) {
 	const deezerID = song.deezer.deezerID;
 
-	if (deezerReadableCache.has(deezerID)) {
-		return deezerReadableCache.get(deezerID);
+	if (deezerPlaybackCache.has(deezerID)) {
+		return deezerPlaybackCache.get(deezerID);
 	}
 
 	try {
-		const response = await fetch(`${deezerTrackProxyUrl}${deezerID}`);
+		const params = new URLSearchParams({ artist: song.artist, title: song.title });
+		const response = await fetch(`${deezerTrackProxyUrl}${deezerID}?${params}`);
 		if (!response.ok) {
 			console.warn(`Failed to check Deezer track ${deezerID}: ${response.status}`);
-			return true;
+			return deezerID;
 		}
 
 		const track = await response.json();
+		let playbackId = deezerID;
 		if (track.readable === false) {
+			const replacementId = Number(track.replacementId);
+			playbackId = Number.isSafeInteger(replacementId) && replacementId > 0
+				? replacementId
+				: null;
+		}
+		if (playbackId === null) {
 			globalThis.umami?.track("chartStreak", {
 				songID: deezerID,
 				year: song.year,
 			});
 		}
 
-		const isReadable = track.readable === true;
-		deezerReadableCache.set(deezerID, isReadable);
-		return isReadable;
+		deezerPlaybackCache.set(deezerID, playbackId);
+		return playbackId;
 	} catch (error) {
 		console.warn(`Failed to check Deezer track ${deezerID}:`, error);
-		return true;
+		return deezerID;
 	}
 }
 
 async function getNextReadableSong() {
 	while (randomChartEntries.length > 0) {
 		const song = randomChartEntries.shift();
-		if (await isDeezerTrackReadable(song)) {
+		const playbackId = await getDeezerPlaybackId(song);
+		if (playbackId !== null) {
+			song.playbackId = playbackId;
 			return song;
 		}
 
@@ -129,7 +138,7 @@ async function loadNextCurrentSong() {
 }
 
 function embedDeezerTrack(randomSong) {
-	const deezerID = randomSong.deezer.deezerID;
+	const deezerID = randomSong.playbackId;
 	const iframeContainer = document.querySelector("#deezer-player");
 	const iframe = document.createElement("iframe");
 	iframeContainer.innerHTML = "";

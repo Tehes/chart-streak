@@ -3,600 +3,818 @@
     "rank": 1,
     "artist": "Snap!",
     "title": "Rhythm Is A Dancer",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2431"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2431",
+    "releaseYear": 1992,
+    "isrc": "DET189200900"
   },
   {
     "rank": 2,
     "artist": "Dr. Alban",
     "title": "It's My Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2439"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2439",
+    "releaseYear": 1992,
+    "isrc": "DED419200001"
   },
   {
     "rank": 3,
     "artist": "U 96",
     "title": "Das Boot",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2399"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2399",
+    "releaseYear": 1991,
+    "isrc": "DEPI81403435"
   },
   {
     "rank": 4,
     "artist": "Inner Circle",
     "title": "Sweat (A La La La La Long)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2499"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2499",
+    "releaseYear": 1992,
+    "isrc": "USA2P1004785"
   },
   {
     "rank": 5,
     "artist": "Erasure",
     "title": "ABBA-esque",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2468"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2468",
+    "releaseYear": 1992,
+    "isrc": "GBAJH0100409"
   },
   {
     "rank": 6,
     "artist": "Mr. Big",
     "title": "To Be With You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2419"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2419",
+    "releaseYear": 1991,
+    "isrc": "USAT20900841"
   },
   {
     "rank": 7,
     "artist": "Double You",
     "title": "Please Don't Go",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2464"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2464",
+    "releaseYear": 1992,
+    "isrc": "IT00C9200201"
   },
   {
     "rank": 8,
     "artist": "Right Said Fred",
     "title": "Don't Talk Just Kiss",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2413"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2413",
+    "releaseYear": 1991,
+    "isrc": "GBBRL0690125"
   },
   {
     "rank": 9,
     "artist": "Guns N' Roses",
     "title": "Knockin' On Heaven's Door",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2458"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2458",
+    "releaseYear": 1990,
+    "isrc": "USGF19142004"
   },
   {
     "rank": 10,
     "artist": "Connie Francis",
     "title": "Jive Connie",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8571"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8571",
+    "releaseYear": 1992,
+    "isrc": "DEF069114220"
   },
   {
     "rank": 11,
     "artist": "Roxette",
     "title": "How Do You Do!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2477"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2477",
+    "releaseYear": 1992,
+    "isrc": "SEAMA9252010"
   },
   {
     "rank": 12,
     "artist": "Michael Jackson",
     "title": "Black Or White",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2340"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2340",
+    "releaseYear": 1991,
+    "isrc": "USSM19000733"
   },
   {
     "rank": 13,
     "artist": "Guns N' Roses",
     "title": "November Rain",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2424"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2424",
+    "releaseYear": 1991,
+    "isrc": "USGF19141510"
   },
   {
     "rank": 14,
     "artist": "Salt-N-Pepa",
     "title": "Let's Talk About Sex!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2332"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2332",
+    "releaseYear": 1990,
+    "isrc": "USIR20180412"
   },
   {
     "rank": 15,
     "artist": "Jon Secada",
     "title": "Just Another Day",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2506"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2506",
+    "releaseYear": 1992,
+    "isrc": "USSB29200100"
   },
   {
     "rank": 16,
     "artist": "Ten Sharp",
     "title": "You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2354"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2354",
+    "releaseYear": 1991,
+    "isrc": "NLD019102001",
+    "alternativeIsrcs": [
+      "NLR631100002"
+    ]
   },
   {
     "rank": 17,
     "artist": "Nirvana",
     "title": "Smells Like Teen Spirit",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2389"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2389",
+    "releaseYear": 1991,
+    "isrc": "USGF19942501"
   },
   {
     "rank": 18,
     "artist": "Kris Kross",
     "title": "Jump",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2451"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2451",
+    "releaseYear": 1992,
+    "isrc": "USSM19201187"
   },
   {
     "rank": 19,
     "artist": "Shakespears Sister",
     "title": "Stay",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2412"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2412",
+    "releaseYear": 1991,
+    "isrc": "GBAAP0000697"
   },
   {
     "rank": 20,
     "artist": "The Sisters Of Mercy",
     "title": "Temple Of Love (1992)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7063"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7063",
+    "releaseYear": 1992,
+    "isrc": "GBAHS0200198",
+    "alternativeIsrcs": [
+      "GBAHS1700449"
+    ]
   },
   {
     "rank": 21,
     "artist": "The KLF",
     "title": "Justified & Ancient",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2360"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2360",
+    "releaseYear": 1991,
+    "isrc": "GBCEL2000619"
   },
   {
     "rank": 22,
     "artist": "Shanice",
     "title": "I Love Your Smile",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2398"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2398",
+    "releaseYear": 1991,
+    "isrc": "USMO10300704"
   },
   {
     "rank": 23,
     "artist": "Felix",
     "title": "Don't You Want Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2522"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2522",
+    "releaseYear": 1992,
+    "isrc": "GBARL9200055"
   },
   {
     "rank": 24,
     "artist": "Genesis",
     "title": "I Can't Dance",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2391"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2391",
+    "releaseYear": 1991,
+    "isrc": "GBAAA9100049",
+    "alternativeIsrcs": [
+      "USRHD0900187"
+    ]
   },
   {
     "rank": 25,
     "artist": "The Mamas & The Papas",
     "title": "Dream A Little Dream Of Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2471"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2471",
+    "releaseYear": 1968,
+    "isrc": "USMC16846393"
   },
   {
     "rank": 26,
     "artist": "Metallica",
     "title": "Nothing Else Matters",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2454"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2454",
+    "releaseYear": 1991,
+    "isrc": "QMKHM1900008"
   },
   {
     "rank": 27,
     "artist": "Monty Python",
     "title": "Always Look On The Bright Side Of Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2348"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2348",
+    "releaseYear": 1979,
+    "isrc": "GBAAA7900265"
   },
   {
     "rank": 28,
     "artist": "Genesis",
     "title": "No Son Of Mine",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2342"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2342",
+    "releaseYear": 1991,
+    "isrc": "GBAAA9100086",
+    "alternativeIsrcs": [
+      "GBAAA0700764"
+    ]
   },
   {
     "rank": 29,
     "artist": "George Michael / Elton John",
     "title": "Don't Let The Sun Go Down On Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2356"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2356",
+    "releaseYear": 1991,
+    "isrc": "GBBBM9102004"
   },
   {
     "rank": 30,
     "artist": "Londonbeat",
     "title": "You Bring On The Sun",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2462"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2462",
+    "releaseYear": 1992,
+    "isrc": "GBARL9200073"
   },
   {
     "rank": 31,
     "artist": "Army Of Lovers",
     "title": "Crucified",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2346"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2346",
+    "releaseYear": 1991,
+    "isrc": "SEBFN9101010"
   },
   {
     "rank": 32,
     "artist": "Undercover",
     "title": "Baker Street",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2519"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2519",
+    "releaseYear": 1992,
+    "isrc": "NLML69200101"
   },
   {
     "rank": 33,
     "artist": "Double You",
     "title": "We All Need Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2488"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2488",
+    "releaseYear": 1992,
+    "isrc": "IT00C9200302"
   },
   {
     "rank": 34,
     "artist": "Die Fantastischen Vier",
     "title": "Die da",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2537"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2537",
+    "releaseYear": 1992,
+    "isrc": "DEE869200351"
   },
   {
     "rank": 35,
     "artist": "Madonna",
     "title": "This Used To Be My Playground",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2481"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2481",
+    "releaseYear": 1992,
+    "isrc": "USWB19903143"
   },
   {
     "rank": 36,
     "artist": "Army Of Lovers",
     "title": "Obsession",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2387"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2387",
+    "releaseYear": 1991,
+    "isrc": "SEBFN9101030"
   },
   {
     "rank": 37,
     "artist": "Captain Hollywood Project",
     "title": "More And More",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2553"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2553",
+    "releaseYear": 1992,
+    "isrc": "DEMI60900092"
   },
   {
     "rank": 38,
     "artist": "Rozalla",
     "title": "Everybody's Free (To Feel Good)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2349"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2349",
+    "releaseYear": 1991,
+    "isrc": "GBBLG0400723"
   },
   {
     "rank": 39,
     "artist": "Red Hot Chili Peppers",
     "title": "Under The Bridge",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8579"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8579",
+    "releaseYear": 1991,
+    "isrc": "USWB19901576"
   },
   {
     "rank": 40,
     "artist": "Fats Domino",
     "title": "I'm Walkin'",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2438"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2438",
+    "releaseYear": 1957,
+    "isrc": "USEM38600130"
   },
   {
     "rank": 41,
     "artist": "Garland Jeffreys",
     "title": "Hail Hail Rock 'n' Roll",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2392"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2392",
+    "releaseYear": 1991,
+    "isrc": "DEA810400636"
   },
   {
     "rank": 42,
     "artist": "Dr. Alban",
     "title": "One Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2504"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2504",
+    "releaseYear": 1992,
+    "isrc": "DEA819200291"
   },
   {
     "rank": 43,
     "artist": "KISS",
     "title": "God Gave Rock & Roll To You II",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2435"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2435",
+    "releaseYear": 1991,
+    "isrc": "USPG19290005"
   },
   {
     "rank": 44,
     "artist": "Chyp-Notic",
     "title": "I Can't Get Enough",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-149643"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-149643",
+    "releaseYear": 1991,
+    "isrc": "DEH840701634"
   },
   {
     "rank": 45,
     "artist": "Snap!",
     "title": "Colour Of Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2359"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2359",
+    "releaseYear": 1991,
+    "isrc": "DEC229200207"
   },
   {
     "rank": 46,
     "artist": "Queen",
     "title": "The Show Must Go On",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2370"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2370",
+    "releaseYear": 1991,
+    "isrc": "GBUM71106221"
   },
   {
     "rank": 47,
     "artist": "Hape Kerkeling",
     "title": "Hurz!!!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16805"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16805",
+    "releaseYear": 1992,
+    "isrc": "DEA811300989"
   },
   {
     "rank": 48,
     "artist": "U 96",
     "title": "I Wanna Be A Kennedy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2417"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2417",
+    "releaseYear": 1992,
+    "isrc": "DEPI81403488"
   },
   {
     "rank": 49,
     "artist": "Michael Jackson",
     "title": "Who Is It",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2486"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2486",
+    "releaseYear": 1991,
+    "isrc": "USSM10020716"
   },
   {
     "rank": 50,
     "artist": "Del Tha Funkee Homosapien",
     "title": "Mistadobalina",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2457"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2457",
+    "releaseYear": 1991,
+    "isrc": "USEE19901059"
   },
   {
     "rank": 51,
     "artist": "L.A. Style",
     "title": "James Brown Is Dead",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2350"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2350",
+    "releaseYear": 1991,
+    "isrc": "FR96X1759522"
   },
   {
     "rank": 52,
     "artist": "The Cure",
     "title": "Friday I'm In Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2465"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2465",
+    "releaseYear": 1992,
+    "isrc": "GBALB9200002"
   },
   {
     "rank": 53,
     "artist": "Curtis Stigers",
     "title": "I Wonder Why",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15075"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15075",
+    "releaseYear": 1991,
+    "isrc": "USAR19100004"
   },
   {
     "rank": 54,
     "artist": "The KLF",
     "title": "America: What Time Is Love?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2406"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2406",
+    "releaseYear": 1991,
+    "isrc": "UKL8E9100032",
+    "alternativeIsrcs": [
+      "GBCEL2000618"
+    ]
   },
   {
     "rank": 55,
     "artist": "Maggie Reilly",
     "title": "Everytime We Touch",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2459"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2459",
+    "releaseYear": 1992,
+    "isrc": "GBMUJ1900001"
   },
   {
     "rank": 56,
     "artist": "Mario Jordan",
     "title": "Welch ein Tag",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6652"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6652",
+    "releaseYear": 1991,
+    "isrc": "DEC719200242"
   },
   {
     "rank": 57,
     "artist": "John Lennon",
     "title": "Instant Karma!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-140"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-140",
+    "releaseYear": 1970,
+    "isrc": "GBAYE1000934"
   },
   {
     "rank": 58,
     "artist": "Salt 'N' Pepa",
     "title": "You Showed Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2390"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2390",
+    "releaseYear": 1991,
+    "isrc": "USWWW0126081"
   },
   {
     "rank": 59,
     "artist": "Ugly Kid Joe",
     "title": "Everything About You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2448"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2448",
+    "releaseYear": 1991,
+    "isrc": "USMR19130361"
   },
   {
     "rank": 60,
     "artist": "Crowded House",
     "title": "Weather With You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2473"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2473",
+    "releaseYear": 1991,
+    "isrc": "USCA29100164"
   },
   {
     "rank": 61,
     "artist": "Sophie B. Hawkins",
     "title": "Damn I Wish I Was Your Lover",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2500"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2500",
+    "releaseYear": 1992,
+    "isrc": "USSM19200559"
   },
   {
     "rank": 62,
     "artist": "Michael Jackson",
     "title": "Remember The Time",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2400"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2400",
+    "releaseYear": 1991,
+    "isrc": "USSM10020715"
   },
   {
     "rank": 63,
     "artist": "Luther Vandross and Janet Jackson",
     "title": "The Best Things In Life Are Free",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2498"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2498",
+    "releaseYear": 1992,
+    "isrc": "USUM72405363"
   },
   {
     "rank": 64,
     "artist": "Right Said Fred",
     "title": "Deeply Dippy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2443"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2443",
+    "releaseYear": 1992,
+    "isrc": "GBBRL9290499"
   },
   {
     "rank": 65,
     "artist": "Simply Red",
     "title": "Stars",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2367"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2367",
+    "releaseYear": 1991,
+    "isrc": "GBAHS0700617"
   },
   {
     "rank": 66,
     "artist": "Michael Jackson",
     "title": "In The Closet",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2449"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2449",
+    "releaseYear": 1991,
+    "isrc": "USSM10020718"
   },
   {
     "rank": 67,
     "artist": "Prince And The New Power Generation",
     "title": "Sexy MF",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2482"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2482",
+    "releaseYear": 1992,
+    "isrc": "USWB19900587"
   },
   {
     "rank": 68,
     "artist": "Shabba Ranks",
     "title": "Mr. Loverman",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17786"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17786",
+    "releaseYear": 1992,
+    "isrc": "USSM10017315"
   },
   {
     "rank": 69,
     "artist": "Bryan Adams",
     "title": "(Everything I Do) I Do It For You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2283"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2283",
+    "releaseYear": 1991,
+    "isrc": "USAM19190012"
   },
   {
     "rank": 70,
     "artist": "Annie Lennox",
     "title": "Why",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2427"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2427",
+    "releaseYear": 1992,
+    "isrc": "GBARL9200025"
   },
   {
     "rank": 71,
     "artist": "Lisa Stansfield",
     "title": "Change",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2357"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2357",
+    "releaseYear": 1991,
+    "isrc": "GBARK9100010",
+    "alternativeIsrcs": [
+      "GBARK0600036"
+    ]
   },
   {
     "rank": 72,
     "artist": "Bobby Brown",
     "title": "Humpin' Around",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2502"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2502",
+    "releaseYear": 1992,
+    "isrc": "USMC19938652"
   },
   {
     "rank": 73,
     "artist": "Westernhagen",
     "title": "Krieg",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-97821"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-97821",
+    "releaseYear": 1992,
+    "isrc": "DEA629261110"
   },
   {
     "rank": 74,
     "artist": "Genesis",
     "title": "Jesus He Knows Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7988"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7988",
+    "releaseYear": 1991,
+    "isrc": "GBAAA0700777"
   },
   {
     "rank": 75,
     "artist": "Münchener Freiheit",
     "title": "Liebe auf den ersten Blick",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2368"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2368",
+    "releaseYear": 1991,
+    "isrc": "DEE869700885"
   },
   {
     "rank": 76,
     "artist": "Roxette",
     "title": "Spending My Time",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2344"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2344",
+    "releaseYear": 1991,
+    "isrc": "SEAMA9079050"
   },
   {
     "rank": 77,
     "artist": "Boyz II Men",
     "title": "End Of The Road",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2520"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2520",
+    "releaseYear": 1992,
+    "isrc": "USMO19200465"
   },
   {
     "rank": 78,
     "artist": "Marky Mark And The Funky Bunch feat. Loleatta Holloway",
     "title": "Good Vibrations",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2329"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2329",
+    "releaseYear": 1991,
+    "isrc": "USIR10211585"
   },
   {
     "rank": 79,
     "artist": "Chic",
     "title": "Chic Mystique",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2409"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2409",
+    "releaseYear": 1992,
+    "isrc": "USWB10103226"
   },
   {
     "rank": 80,
     "artist": "George Michael",
     "title": "Too Funky",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2466"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2466",
+    "releaseYear": 1992,
+    "isrc": "GBBBM9202007"
   },
   {
     "rank": 81,
     "artist": "Ce Ce Peniston",
     "title": "Finally",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2405"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2405",
+    "releaseYear": 1991,
+    "isrc": "USAM19204256"
   },
   {
     "rank": 82,
     "artist": "Clouseau",
     "title": "Close Encounters",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2384"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2384",
+    "releaseYear": 1991,
+    "isrc": "BEI019100407"
   },
   {
     "rank": 83,
     "artist": "Lionel Richie",
     "title": "Do It To Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2455"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2455",
+    "releaseYear": 1992,
+    "isrc": "USMO19290002"
   },
   {
     "rank": 84,
     "artist": "Joe Public",
     "title": "Live And Learn",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-21517"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-21517",
+    "releaseYear": 1991,
+    "isrc": "USSM19200536"
   },
   {
     "rank": 85,
     "artist": "2 Unlimited",
     "title": "Twilight Zone",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2407"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2407",
+    "releaseYear": 1992,
+    "isrc": "BEAA19200004"
   },
   {
     "rank": 86,
     "artist": "Edelweiss",
     "title": "Raumschiff Edelweiss",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2539"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2539",
+    "releaseYear": 1992,
+    "isrc": "ATR980000179"
   },
   {
     "rank": 87,
     "artist": "Jimmy Nail",
     "title": "Ain't No Doubt",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2521"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2521",
+    "releaseYear": 1992,
+    "isrc": "GBAHS0200167"
   },
   {
     "rank": 88,
     "artist": "Billy Ray Cyrus",
     "title": "Achy Breaky Heart",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2494"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2494",
+    "releaseYear": 1992,
+    "isrc": "USPG19290113"
   },
   {
     "rank": 89,
     "artist": "Bruce Springsteen",
     "title": "Human Touch",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2415"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2415",
+    "releaseYear": 1992,
+    "isrc": "USSM19200507"
   },
   {
     "rank": 90,
     "artist": "Opus III",
     "title": "It's A Fine Day",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2432"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2432",
+    "releaseYear": 1992,
+    "isrc": "GBAHS0104705"
   },
   {
     "rank": 91,
     "artist": "Elton John",
     "title": "The One",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2460"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2460",
+    "releaseYear": 1992,
+    "isrc": "GBALX9200088"
   },
   {
     "rank": 92,
     "artist": "Wolfgang Petry",
     "title": "Verlieben, verloren, vergessen, verzeih'n",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-53551"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-53551",
+    "releaseYear": 1991,
+    "isrc": "DEH499200001"
   },
   {
     "rank": 93,
     "artist": "2 Unlimited",
     "title": "The Magic Friend",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-13981"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-13981",
+    "releaseYear": 1992,
+    "isrc": "BEAA19505015"
   },
   {
     "rank": 94,
     "artist": "Interactive",
     "title": "Who Is Elvis",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2403"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2403",
+    "releaseYear": 1991,
+    "isrc": "DEP999200023"
   },
   {
     "rank": 95,
     "artist": "Simply Red",
     "title": "Something Got Me Started",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2328"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2328",
+    "releaseYear": 1991,
+    "isrc": "GBAHS0700616"
   },
   {
     "rank": 96,
     "artist": "Vanessa Williams",
     "title": "Save The Best For Last",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2441"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2441",
+    "releaseYear": 1991,
+    "isrc": "USPG19190052"
   },
   {
     "rank": 97,
     "artist": "Bonnie Tyler",
     "title": "Bitterblue",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10137"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10137",
+    "releaseYear": 1991,
+    "isrc": "DEC739100006"
   },
   {
     "rank": 98,
     "artist": "Bon Jovi",
     "title": "Keep The Faith",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2531"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2531",
+    "releaseYear": 1992,
+    "isrc": "USPG19290090"
   },
   {
     "rank": 99,
     "artist": "Des'ree",
     "title": "Feel So High",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2414"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2414",
+    "releaseYear": 1991,
+    "isrc": "GBBBL9100001"
   },
   {
     "rank": 100,
     "artist": "Rozalla",
     "title": "Are You Ready To Fly",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2408"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2408",
+    "releaseYear": 1992,
+    "isrc": "GBBLG9100108"
   }
 ]

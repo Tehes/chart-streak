@@ -3,600 +3,839 @@
     "rank": 1,
     "artist": "Sarah Brightman & Andrea Bocelli",
     "title": "Time To Say Goodbye (Con te partirò)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3357"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3357",
+    "releaseYear": 1995,
+    "isrc": "DEA619660820"
   },
   {
     "rank": 2,
     "artist": "Puff Daddy & Faith Evans feat. 112",
     "title": "I'll Be Missing You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3475"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3475",
+    "releaseYear": 1997,
+    "isrc": "USBB40580685"
   },
   {
     "rank": 3,
     "artist": "Elton John",
     "title": "Candle In The Wind",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-335962"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-335962",
+    "releaseYear": 1973,
+    "isrc": "GBAMB9500056"
   },
   {
     "rank": 4,
     "artist": "Will Smith",
     "title": "Men In Black",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3508"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3508",
+    "releaseYear": 1997,
+    "isrc": "USSM19700762"
   },
   {
     "rank": 5,
     "artist": "Tic Tac Toe",
     "title": "Warum?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3403"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3403",
+    "releaseYear": 1997,
+    "isrc": "DEAF71252078"
   },
   {
     "rank": 6,
     "artist": "No Doubt",
     "title": "Don't Speak",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3366"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3366",
+    "releaseYear": 1995,
+    "isrc": "USIR19500279"
   },
   {
     "rank": 7,
     "artist": "Nana",
     "title": "Lonely",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3437"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3437",
+    "releaseYear": 1997,
+    "isrc": "DED579702490",
+    "alternativeIsrcs": [
+      "CHGO52400248"
+    ]
   },
   {
     "rank": 8,
     "artist": "Aqua",
     "title": "Barbie Girl",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3531"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3531",
+    "releaseYear": 1997,
+    "isrc": "DKBKA9700403"
   },
   {
     "rank": 9,
     "artist": "Members Of Mayday",
     "title": "Sonic Empire",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3467"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3467",
+    "releaseYear": 1997,
+    "isrc": "DEE199700014"
   },
   {
     "rank": 10,
     "artist": "Bellini",
     "title": "Samba de Janeiro",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3468"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3468",
+    "releaseYear": 1997,
+    "isrc": "DEP992200029"
   },
   {
     "rank": 11,
     "artist": "Rammstein",
     "title": "Engel",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3456"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3456",
+    "releaseYear": 1997,
+    "isrc": "DED579702410"
   },
   {
     "rank": 12,
     "artist": "Wolfgang Petry",
     "title": "Die längste Single der Welt",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7088"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7088",
+    "releaseYear": 1996,
+    "isrc": "DEC739600869"
   },
   {
     "rank": 13,
     "artist": "Toni Braxton",
     "title": "Un-Break My Heart",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3350"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3350",
+    "releaseYear": 1996,
+    "isrc": "USLF29600015"
   },
   {
     "rank": 14,
     "artist": "R. Kelly",
     "title": "I Believe I Can Fly",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3396"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3396",
+    "releaseYear": 1996,
+    "isrc": "GBAHK9600240"
   },
   {
     "rank": 15,
     "artist": "Sabrina Setlur",
     "title": "Du liebst mich nicht",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3417"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3417",
+    "releaseYear": 1997,
+    "isrc": "DEE869700162",
+    "alternativeIsrcs": [
+      "DEP950400882"
+    ]
   },
   {
     "rank": 16,
     "artist": "Hanson",
     "title": "MmmBop",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3461"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3461",
+    "releaseYear": 1997,
+    "isrc": "USMR19786931",
+    "alternativeIsrcs": [
+      "USMR19786791"
+    ]
   },
   {
     "rank": 17,
     "artist": "Ricky Martin",
     "title": "Maria",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3451"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3451",
+    "releaseYear": 1995,
+    "isrc": "MXF149600343"
   },
   {
     "rank": 18,
     "artist": "C-Block",
     "title": "So Strung Out",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3372"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3372",
+    "releaseYear": 1996,
+    "isrc": "DEA629664030",
+    "alternativeIsrcs": [
+      "DEH749600128"
+    ]
   },
   {
     "rank": 19,
     "artist": "No Mercy",
     "title": "When I Die",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3358"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3358",
+    "releaseYear": 1996,
+    "isrc": "DED169600136"
   },
   {
     "rank": 20,
     "artist": "Bell Book & Candle",
     "title": "Rescue Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3547"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3547",
+    "releaseYear": 1997,
+    "isrc": "DEC739700458"
   },
   {
     "rank": 21,
     "artist": "Backstreet Boys",
     "title": "Everybody (Backstreet's Back)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3488"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3488",
+    "releaseYear": 1997,
+    "isrc": "USJI19710083"
   },
   {
     "rank": 22,
     "artist": "Madonna",
     "title": "Don't Cry For Me Argentina",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3373"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3373",
+    "releaseYear": 1996,
+    "isrc": "USWB19600674"
   },
   {
     "rank": 23,
     "artist": "DJ Quicksilver",
     "title": "I Have A Dream / Bellissima",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3374"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3374",
+    "releaseYear": 1996,
+    "isrc": "DEL569600103"
   },
   {
     "rank": 24,
     "artist": "Pappa Bear feat. Van der Toorn",
     "title": "Cherish",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3557"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3557",
+    "releaseYear": 1997,
+    "isrc": "CHG052400263",
+    "alternativeIsrcs": [
+      "CHGO52400263"
+    ]
   },
   {
     "rank": 25,
     "artist": "Tic Tac Toe",
     "title": "Verpiss' Dich",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3338"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3338",
+    "releaseYear": 1996,
+    "isrc": "DEC769600026",
+    "alternativeIsrcs": [
+      "DEAF71252124"
+    ]
   },
   {
     "rank": 26,
     "artist": "Coolio feat. 40 Thevz",
     "title": "C U When U Get There",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3498"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3498",
+    "releaseYear": 1997,
+    "isrc": "USTB10250033"
   },
   {
     "rank": 27,
     "artist": "Lutricia McNeal",
     "title": "Ain't That Just The Way",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3544"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3544",
+    "releaseYear": 1997,
+    "isrc": "FR2X41524408"
   },
   {
     "rank": 28,
     "artist": "Bee Gees",
     "title": "Alone",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3398"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3398",
+    "releaseYear": 1997,
+    "isrc": "GBAKW9700072"
   },
   {
     "rank": 29,
     "artist": "En Vogue",
     "title": "Don't Let Go (Love)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3370"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3370",
+    "releaseYear": 1996,
+    "isrc": "USEW19605702"
   },
   {
     "rank": 30,
     "artist": "'N Sync",
     "title": "Tearin' Up My Heart",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3391"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3391",
+    "releaseYear": 1997,
+    "isrc": "DEA819700002"
   },
   {
     "rank": 31,
     "artist": "Chilli feat. Carrapicho",
     "title": "Tic, Tic Tac",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3484"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3484",
+    "releaseYear": 1997,
+    "isrc": "DED169700016"
   },
   {
     "rank": 32,
     "artist": "Cappuccino",
     "title": "Du fehlst mir",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3548"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3548",
+    "releaseYear": 1997,
+    "isrc": "DEF079704290"
   },
   {
     "rank": 33,
     "artist": "The Cardigans",
     "title": "Lovefool",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3471"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3471",
+    "releaseYear": 1996,
+    "isrc": "SEBKB9629380"
   },
   {
     "rank": 34,
     "artist": "Backstreet Boys",
     "title": "As Long As You Love Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3534"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3534",
+    "releaseYear": 1997,
+    "isrc": "USJI19710149"
   },
   {
     "rank": 35,
     "artist": "Mr. President",
     "title": "Jojo Action",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3472"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3472",
+    "releaseYear": 1997,
+    "isrc": "DEA629761810"
   },
   {
     "rank": 36,
     "artist": "Nana",
     "title": "He's Comin'",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3538"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3538",
+    "releaseYear": 1997,
+    "isrc": "DE1FG2400092"
   },
   {
     "rank": 37,
     "artist": "Brooklyn Bounce",
     "title": "The Theme (Of Progressive Attack)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3419"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3419",
+    "releaseYear": 1996,
+    "isrc": "DET190500267"
   },
   {
     "rank": 38,
     "artist": "Whitney Houston",
     "title": "Step By Step",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3375"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3375",
+    "releaseYear": 1996,
+    "isrc": "USAR19600011"
   },
   {
     "rank": 39,
     "artist": "R. Kelly",
     "title": "Gotham City",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3491"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3491",
+    "releaseYear": 1997,
+    "isrc": "GBAHK9700176"
   },
   {
     "rank": 40,
     "artist": "Freundeskreis",
     "title": "Anna",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3497"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3497",
+    "releaseYear": 1997,
+    "isrc": "DEE869700301"
   },
   {
     "rank": 41,
     "artist": "C-Block",
     "title": "Time Is Tickin' Away",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3455"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3455",
+    "releaseYear": 1997,
+    "isrc": "DEH749700154"
   },
   {
     "rank": 42,
     "artist": "Tic Tac Toe",
     "title": "Mr. Wichtig",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3479"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3479",
+    "releaseYear": 1997,
+    "isrc": "DEAF71252076"
   },
   {
     "rank": 43,
     "artist": "Gala",
     "title": "Freed From Desire",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3341"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3341",
+    "releaseYear": 1996,
+    "isrc": "ITA179700143"
   },
   {
     "rank": 44,
     "artist": "Dario G",
     "title": "Sunchyme",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3563"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3563",
+    "releaseYear": 1997,
+    "isrc": "GBAHT9702479"
   },
   {
     "rank": 45,
     "artist": "Scooter",
     "title": "Fire",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3427"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3427",
+    "releaseYear": 1997,
+    "isrc": "DEN061302577"
   },
   {
     "rank": 46,
     "artist": "Spice Girls",
     "title": "Who Do You Think You Are / Mama",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3418"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3418",
+    "releaseYear": 1997,
+    "isrc": "GBAAA9710324"
   },
   {
     "rank": 47,
     "artist": "Backstreet Boys",
     "title": "Anywhere For You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3395"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3395",
+    "releaseYear": 1996,
+    "isrc": "GBAHK9600041"
   },
   {
     "rank": 48,
     "artist": "Dr. Motte & WestBam",
     "title": "Sunshine",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3500"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3500",
+    "releaseYear": 1997,
+    "isrc": "DEE199700060"
   },
   {
     "rank": 49,
     "artist": "Dune",
     "title": "Who Wants To Live Forever",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3342"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3342",
+    "releaseYear": 1996,
+    "isrc": "DEG129600791"
   },
   {
     "rank": 50,
     "artist": "Sash! feat. Rodriguez",
     "title": "Ecuador",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3462"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3462",
+    "releaseYear": 1997,
+    "isrc": "GBAWV9700657"
   },
   {
     "rank": 51,
     "artist": "Da Hool",
     "title": "Meet Her At The Love Parade",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3526"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3526",
+    "releaseYear": 1996,
+    "isrc": "DEC719700559"
   },
   {
     "rank": 52,
     "artist": "The Prodigy",
     "title": "Breathe",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3347"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3347",
+    "releaseYear": 1996,
+    "isrc": "GBBKS9600041"
   },
   {
     "rank": 53,
     "artist": "Aaron Carter",
     "title": "Crush On You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3525"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3525",
+    "releaseYear": 1997,
+    "isrc": null
   },
   {
     "rank": 54,
     "artist": "DJ Quicksilver",
     "title": "Free",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3443"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3443",
+    "releaseYear": 1997,
+    "isrc": "DEL569700072"
   },
   {
     "rank": 55,
     "artist": "Skunk Anansie",
     "title": "Hedonism (Just Because You Feel Good)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3450"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3450",
+    "releaseYear": 1996,
+    "isrc": "GBBTF9600005"
   },
   {
     "rank": 56,
     "artist": "Backstreet Boys",
     "title": "Quit Playing Games (With My Heart)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3317"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3317",
+    "releaseYear": 1996,
+    "isrc": "USJI19710152"
   },
   {
     "rank": 57,
     "artist": "No Mercy",
     "title": "Please Don't Go",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3425"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3425",
+    "releaseYear": 1996,
+    "isrc": "DED169700001"
   },
   {
     "rank": 58,
     "artist": "Michael Jackson",
     "title": "History / Ghosts",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3493"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3493",
+    "releaseYear": 1997,
+    "isrc": "USSM19700513"
   },
   {
     "rank": 59,
     "artist": "Khaled",
     "title": "Aïcha",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3376"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3376",
+    "releaseYear": 1996,
+    "isrc": "FRZ019600980",
+    "alternativeIsrcs": [
+      "FRZ019600990"
+    ]
   },
   {
     "rank": 60,
     "artist": "Apollo Four Forty",
     "title": "Ain't Talkin' 'Bout Dub",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3411"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3411",
+    "releaseYear": 1996,
+    "isrc": "GBBBM9601041",
+    "alternativeIsrcs": [
+      "GBBBM9601068"
+    ]
   },
   {
     "rank": 61,
     "artist": "Eternal feat. Bebe Winans",
     "title": "I Wanna Be The Only One",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3473"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3473",
+    "releaseYear": 1997,
+    "isrc": "GBAYE9701337"
   },
   {
     "rank": 62,
     "artist": "Robert Miles feat. Maria Nayler",
     "title": "One & One",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3331"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3331",
+    "releaseYear": 1996,
+    "isrc": "ITA169600022"
   },
   {
     "rank": 63,
     "artist": "Nana",
     "title": "Darkman",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3379"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3379",
+    "releaseYear": 1996,
+    "isrc": "DEPI82101940"
   },
   {
     "rank": 64,
     "artist": "The Notorious B.I.G. feat. Puff Daddy & Mase",
     "title": "Mo Money Mo Problems",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3520"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3520",
+    "releaseYear": 1997,
+    "isrc": "USAT21402732"
   },
   {
     "rank": 65,
     "artist": "Nalin & Kane",
     "title": "Beachball",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3481"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3481",
+    "releaseYear": 1997,
+    "isrc": "DEN061701334"
   },
   {
     "rank": 66,
     "artist": "Space Frog feat. The Grim Reaper",
     "title": "(X-Ray) Follow Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3478"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3478",
+    "releaseYear": 1997,
+    "isrc": "DEM580900149"
   },
   {
     "rank": 67,
     "artist": "Brooklyn Bounce",
     "title": "Get Ready To Bounce",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3476"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3476",
+    "releaseYear": 1997,
+    "isrc": "DET190500271"
   },
   {
     "rank": 68,
     "artist": "Depeche Mode",
     "title": "It's No Good",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3433"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3433",
+    "releaseYear": 1997,
+    "isrc": "GBAJH0602201"
   },
   {
     "rank": 69,
     "artist": "Chumbawamba",
     "title": "Tubthumping",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3562"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3562",
+    "releaseYear": 1997,
+    "isrc": "USUR19700175"
   },
   {
     "rank": 70,
     "artist": "Blümchen",
     "title": "Nur geträumt",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3429"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3429",
+    "releaseYear": 1997,
+    "isrc": "DEB349700130",
+    "alternativeIsrcs": [
+      "DEBL60605230"
+    ]
   },
   {
     "rank": 71,
     "artist": "Spektacoolär",
     "title": "Meine kleine Schwester",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3561"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3561",
+    "releaseYear": 1997,
+    "isrc": "DEC739700678"
   },
   {
     "rank": 72,
     "artist": "Spice Girls",
     "title": "2 Become 1",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3365"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3365",
+    "releaseYear": 1996,
+    "isrc": "GBAAA9600347"
   },
   {
     "rank": 73,
     "artist": "Rammstein",
     "title": "Du hast",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3499"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3499",
+    "releaseYear": 1997,
+    "isrc": "DED579704010"
   },
   {
     "rank": 74,
     "artist": "Meredith Brooks",
     "title": "Bitch",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3501"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3501",
+    "releaseYear": 1997,
+    "isrc": "USCA29701376"
   },
   {
     "rank": 75,
     "artist": "The Rapsody feat. Warren G & Sissel",
     "title": "Prince Igor",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3555"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3555",
+    "releaseYear": 1997,
+    "isrc": "DEF079704340"
   },
   {
     "rank": 76,
     "artist": "'N Sync",
     "title": "Here We Go",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3454"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3454",
+    "releaseYear": 1997,
+    "isrc": "DEA819700252"
   },
   {
     "rank": 77,
     "artist": "The Blue Boy",
     "title": "Remember Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3438"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3438",
+    "releaseYear": 1997,
+    "isrc": "NLML61100072"
   },
   {
     "rank": 78,
     "artist": "Babyface feat. Stevie Wonder",
     "title": "How Come, How Long",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3495"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3495",
+    "releaseYear": 1996,
+    "isrc": "USSM19604650",
+    "alternativeIsrcs": [
+      "USSM19602994"
+    ]
   },
   {
     "rank": 79,
     "artist": "B Real, Busta Rhymes, Coolio, LL Cool J & Method Man",
     "title": "Hit 'Em High (The Monstars' Anthem)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3408"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3408",
+    "releaseYear": 1996,
+    "isrc": "USAT20101645",
+    "alternativeIsrcs": [
+      "FR8GV1841410"
+    ]
   },
   {
     "rank": 80,
     "artist": "Ginuwine",
     "title": "When Doves Cry",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3506"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3506",
+    "releaseYear": 1996,
+    "isrc": "USSM19605042"
   },
   {
     "rank": 81,
     "artist": "Red 5",
     "title": "I Love You... Stop!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3393"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3393",
+    "releaseYear": 1996,
+    "isrc": "DEB551030161"
   },
   {
     "rank": 82,
     "artist": "Puff Daddy feat. Mase",
     "title": "Can't Nobody Hold Me Down",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3453"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3453",
+    "releaseYear": 1997,
+    "isrc": "USBB40580687"
   },
   {
     "rank": 83,
     "artist": "Shola Ama",
     "title": "You Might Need Somebody",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3510"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3510",
+    "releaseYear": 1997,
+    "isrc": "GBAHT0200462"
   },
   {
     "rank": 84,
     "artist": "Der Wolf",
     "title": "Oh Shit - Frau Schmidt",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3410"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3410",
+    "releaseYear": 1997,
+    "isrc": "DEF079603930"
   },
   {
     "rank": 85,
     "artist": "Ginuwine",
     "title": "Pony",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3415"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3415",
+    "releaseYear": 1996,
+    "isrc": "USSM19601388"
   },
   {
     "rank": 86,
     "artist": "Jam & Spoon feat. Plavka",
     "title": "Kaleidoscope Skies",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7538"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7538",
+    "releaseYear": 1997,
+    "isrc": "DEMW61200059"
   },
   {
     "rank": 87,
     "artist": "The Notorious B.I.G.",
     "title": "Hypnotize",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-19933"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-19933",
+    "releaseYear": 1997,
+    "isrc": "USBB40706425"
   },
   {
     "rank": 88,
     "artist": "Daft Punk",
     "title": "Around The World",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3466"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3466",
+    "releaseYear": 1996,
+    "isrc": "GBDUW0600057"
   },
   {
     "rank": 89,
     "artist": "Blümchen",
     "title": "Gib mir noch Zeit",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3546"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3546",
+    "releaseYear": 1997,
+    "isrc": "DEBL60605372"
   },
   {
     "rank": 90,
     "artist": "The Kelly Family",
     "title": "Because It's Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3518"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3518",
+    "releaseYear": 1997,
+    "isrc": "DEC649700135"
   },
   {
     "rank": 91,
     "artist": "Vertigo",
     "title": "Oxygene",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3431"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3431",
+    "releaseYear": 1996,
+    "isrc": null
   },
   {
     "rank": 92,
     "artist": "Michael Jackson",
     "title": "Blood On The Dance Floor",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3432"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3432",
+    "releaseYear": 1997,
+    "isrc": "USSM19700290"
   },
   {
     "rank": 93,
     "artist": "Sash! feat. La Trec",
     "title": "Stay",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3549"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3549",
+    "releaseYear": 1997,
+    "isrc": "DEF069708200"
   },
   {
     "rank": 94,
     "artist": "Down Low",
     "title": "Johnny B.",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3567"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3567",
+    "releaseYear": 1997,
+    "isrc": "DEE999700437"
   },
   {
     "rank": 95,
     "artist": "MC Lyte",
     "title": "Cold Rock A Party",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3377"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3377",
+    "releaseYear": 1996,
+    "isrc": "USEW19697924"
   },
   {
     "rank": 96,
     "artist": "Sash!",
     "title": "Encore une fois",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3409"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3409",
+    "releaseYear": 1996,
+    "isrc": "DEF069615240"
   },
   {
     "rank": 97,
     "artist": "G's Incorporated",
     "title": "Stairway To Heaven",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3430"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3430",
+    "releaseYear": 1997,
+    "isrc": "DEA349601016",
+    "alternativeIsrcs": [
+      "FR10S1646053"
+    ]
   },
   {
     "rank": 98,
     "artist": "Scooter",
     "title": "Break It Up",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3382"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3382",
+    "releaseYear": 1996,
+    "isrc": "DEN279600267"
   },
   {
     "rank": 99,
     "artist": "Garcia",
     "title": "Bamboleo",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3489"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3489",
+    "releaseYear": 1997,
+    "isrc": "DEA629761830",
+    "alternativeIsrcs": [
+      "DEH742528592"
+    ]
   },
   {
     "rank": 100,
     "artist": "Depeche Mode",
     "title": "Barrel Of A Gun",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3387"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3387",
+    "releaseYear": 1997,
+    "isrc": "GBAJH0602711"
   }
 ]

@@ -1,111 +1,174 @@
-const dataDirUrl = new URL("../data/enriched/", import.meta.url);
-const outputFileUrl = new URL("../data/merged-charts.json", import.meta.url);
-const minimumBucketYear = 1978;
+import { END_YEAR, START_YEAR } from "../config.js";
 
-function getReleaseYear(song, chartYear) {
-	if (!song.releaseYear) {
-		console.warn(
-			`Release year missing for "${song.artist} - ${song.title}" in chart year ${chartYear}, rank ${song.rank}. Using chart year.`,
-		);
-		return Number.parseInt(chartYear, 10);
+const root = new URL("../", import.meta.url);
+const charts = new URL("data/charts/", root);
+const output = new URL("data/merged-charts.json", root);
+const isrcPattern = /^[A-Z]{2}[A-Z0-9]{3}\d{7}$/;
+const fields = new Set([
+	"rank",
+	"artist",
+	"title",
+	"detailUrl",
+	"releaseYear",
+	"isrc",
+	"alternativeIsrcs",
+]);
+
+export function validateList(songs, year) {
+	const count = year < 1980 ? 50 : year < 1989 ? 75 : 100;
+	if (!Array.isArray(songs) || songs.length !== count) {
+		throw new Error(`${year}: expected ${count} entries`);
 	}
-
-	return Number.parseInt(song.releaseYear, 10);
-}
-
-function getBucketYear(releaseYear) {
-	return `${Math.max(releaseYear, minimumBucketYear)}`;
-}
-
-async function mergeCharts() {
-	const mergedData = {};
-	const seenDeezerIDs = new Map();
-	const ignoredSongs = [];
-
-	const files = [];
-	for await (const entry of Deno.readDir(dataDirUrl)) {
-		if (entry.isFile) {
-			files.push(entry.name);
+	const urls = new Set();
+	for (const [index, song] of songs.entries()) {
+		if (
+			song.rank !== index + 1 || urls.has(song.detailUrl) ||
+			!/^https:\/\/www\.offiziellecharts\.de\/charts\/titel-details-\d+$/.test(
+				song.detailUrl,
+			) ||
+			![song.artist, song.title].every((v) =>
+				typeof v === "string" && v.trim() && v.length <= 300
+			)
+		) {
+			throw new Error(`${year} #${index + 1}: invalid chart entry`);
 		}
+		urls.add(song.detailUrl);
 	}
-	files.sort();
+}
 
-	for (const file of files) {
-		const fileUrl = new URL(file, dataDirUrl);
-		const fileContent = await Deno.readTextFile(fileUrl);
-		const yearData = JSON.parse(fileContent);
+function git(...args) {
+	const result = new Deno.Command("git", { args, cwd: root, stdout: "piped" }).outputSync();
+	if (!result.success) {
+		throw new Error("Cannot verify existing assignments against Git HEAD");
+	}
+	return new TextDecoder().decode(result.stdout);
+}
 
-		const yearMatch = file.match(/\d{4}/);
-		if (!yearMatch) {
-			console.warn(`Dateiname enthaelt keine Jahreszahl: ${file}`);
+export function changedAssignments(previous, songs) {
+	return previous.flatMap((before, index) => {
+		if (!before.isrc) {
+			return [];
+		}
+		const after = songs[index];
+		const assignments = (row) => [row.isrc, ...(row.alternativeIsrcs ?? [])].join(", ");
+		if (
+			after && before.detailUrl === after.detailUrl &&
+			assignments(before) === assignments(after)
+		) {
+			return [];
+		}
+		return [
+			`#${before.rank} ${before.artist} – ${before.title}: ${assignments(before)} -> ${
+				after ? assignments(after) : "removed"
+			}`,
+		];
+	});
+}
+
+export function mergeSongs(songs) {
+	const byUrl = new Map();
+	const byCode = new Map();
+	const byName = new Map();
+	const merged = {};
+	for (const { year, song } of songs) {
+		const { artist, title, detailUrl, releaseYear, isrc, alternativeIsrcs } = song;
+		const label = `${year} #${song.rank} ${artist} – ${title}`;
+		if (
+			Object.keys(song).some((key) => !fields.has(key)) ||
+			!Number.isInteger(releaseYear) || releaseYear < 1900 || releaseYear > year
+		) {
+			throw new Error(`${label}: unexpected fields or invalid release year`);
+		}
+		if (
+			alternativeIsrcs !== undefined && (!isrc || !Array.isArray(alternativeIsrcs) ||
+				!alternativeIsrcs.length || alternativeIsrcs.length > 4)
+		) {
+			throw new Error(`${label}: invalid alternatives`);
+		}
+		const codes = isrc === null ? [] : [isrc, ...(alternativeIsrcs ?? [])];
+		if (
+			new Set(codes).size !== codes.length ||
+			codes.some((code) => typeof code !== "string" || !isrcPattern.test(code))
+		) {
+			throw new Error(`${label}: missing, invalid or repeated ISRC`);
+		}
+		const entry = { artist, title, releaseYear, isrc, alternativeIsrcs };
+		const name = JSON.stringify([artist, title]).toLowerCase();
+		if (byName.has(name) && byName.get(name) !== detailUrl) {
+			throw new Error(`${label}: conflicting detail URLs for the same artist and title`);
+		}
+		byName.set(name, detailUrl);
+		if (byUrl.has(detailUrl)) {
+			if (byUrl.get(detailUrl) !== JSON.stringify(entry)) {
+				throw new Error(`${label}: conflicting assignments across chart years`);
+			}
 			continue;
 		}
-		const chartYear = yearMatch[0];
-
-		for (const song of yearData) {
-			if (!song.deezer || !song.deezer.deezerID) {
-				continue;
+		byUrl.set(detailUrl, JSON.stringify(entry));
+		for (const code of codes) {
+			if (byCode.has(code)) {
+				throw new Error(`${label}: ${code} also appears on ${byCode.get(code)}`);
 			}
-
-			const deezerID = song.deezer.deezerID;
-			const releaseYear = getReleaseYear(song, chartYear);
-			const bucketYear = getBucketYear(releaseYear);
-
-			if (!mergedData[bucketYear]) {
-				mergedData[bucketYear] = [];
-			}
-
-			if (typeof deezerID === "string") {
-				console.log("Achtung: DeezerID ist ein String:", {
-					ReleaseYear: releaseYear,
-					BucketYear: bucketYear,
-					ChartYear: chartYear,
-					Rank: song.rank,
-				});
-			}
-
-			if (seenDeezerIDs.has(deezerID)) {
-				const {
-					releaseYear: firstReleaseYear,
-					chartYear: firstChartYear,
-					rank: firstRank,
-				} = seenDeezerIDs.get(deezerID);
-				ignoredSongs.push({
-					Title: song.title,
-					DeezerID: deezerID,
-					"Erstes Release-Jahr": firstReleaseYear,
-					"Chartjahr (erstes Vorkommen)": firstChartYear,
-					"Platzierung (erstes Vorkommen)": firstRank,
-					"Ignoriertes Release-Jahr": releaseYear,
-					"Ignoriertes Chartjahr": chartYear,
-					"Platzierung (ignoriert)": song.rank,
-				});
-				continue;
-			}
-
-			mergedData[bucketYear].push({ ...song, releaseYear });
-			seenDeezerIDs.set(deezerID, {
-				releaseYear,
-				bucketYear,
-				chartYear,
-				rank: song.rank,
-			});
+			byCode.set(code, label);
+		}
+		if (isrc) {
+			(merged[Math.max(START_YEAR, releaseYear)] ??= []).push(entry);
 		}
 	}
+	return merged;
+}
 
-	await Deno.writeTextFile(outputFileUrl, JSON.stringify(mergedData, null, 2));
-	console.log(`Zusammengefuehrte Daten wurden in ${outputFileUrl} gespeichert.`);
-
-	if (ignoredSongs.length > 0) {
-		console.table(ignoredSongs);
-	} else {
-		console.log("Keine Duplikate gefunden.");
+async function init() {
+	if (Deno.args.some((arg) => !["--check", "--accept-changes"].includes(arg))) {
+		throw new Error("Expected --check or --accept-changes");
+	}
+	const files = new Set(
+		git("ls-tree", "-r", "--name-only", "HEAD", "data/charts").trim().split("\n"),
+	);
+	const entries = [];
+	const changes = [];
+	for await (const file of Deno.readDir(charts)) {
+		if (file.name.endsWith(".json") && !/^charts_\d{4}\.json$/.test(file.name)) {
+			throw new Error(`Unexpected chart file: ${file.name}`);
+		}
+		if (file.name.endsWith(".json")) {
+			const year = Number(file.name.slice(7, 11));
+			if (year < START_YEAR || year > END_YEAR) {
+				throw new Error(`${file.name} outside configured years`);
+			}
+		}
+	}
+	for (let year = START_YEAR; year <= END_YEAR; year++) {
+		const file = `data/charts/charts_${year}.json`;
+		const songs = JSON.parse(await Deno.readTextFile(new URL(file, root)));
+		validateList(songs, year);
+		entries.push(...songs.map((song) => ({ year, song })));
+		if (files.delete(file)) {
+			const previous = JSON.parse(git("show", "HEAD:" + file));
+			changes.push(...changedAssignments(previous, songs).map((text) => year + " " + text));
+		}
+	}
+	if ([...files].some((file) => file.endsWith(".json"))) {
+		throw new Error("Previously tracked chart files missing from configured years");
+	}
+	const merged = mergeSongs(entries);
+	if (changes.length) {
+		console.warn(changes.join("\n"));
+		if (!Deno.args.includes("--accept-changes")) {
+			throw new Error("Review assignment changes before using --accept-changes");
+		}
+	}
+	const count = Object.values(merged).flat().length;
+	console.log(
+		`${entries.length} placements, ${
+			entries.filter(({ song }) => !song.isrc).length
+		} unresolved, ${count} recordings in ${Object.keys(merged).length} buckets`,
+	);
+	if (!Deno.args.includes("--check")) {
+		await Deno.writeTextFile(output, JSON.stringify(merged));
 	}
 }
 
 if (import.meta.main) {
-	mergeCharts().catch((error) => {
-		console.error(error);
-		Deno.exit(1);
-	});
+	await init();
 }

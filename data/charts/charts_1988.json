@@ -3,450 +3,603 @@
     "rank": 1,
     "artist": "Milli Vanilli",
     "title": "Girl You Know It's True",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1838"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1838",
+    "releaseYear": 1988,
+    "isrc": "DEC738800004"
   },
   {
     "rank": 2,
     "artist": "Ofra Haza",
     "title": "Im nin' alu",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1800"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1800",
+    "releaseYear": 1987,
+    "isrc": "QMDA61527554"
   },
   {
     "rank": 3,
     "artist": "O. K.",
     "title": "Okay!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1804"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1804",
+    "releaseYear": 1987,
+    "isrc": "USBRC1000036"
   },
   {
     "rank": 4,
     "artist": "Pet Shop Boys",
     "title": "Always On My Mind",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1723"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1723",
+    "releaseYear": 1987,
+    "isrc": "GBAYE8700080"
   },
   {
     "rank": 5,
     "artist": "France Gall",
     "title": "Ella elle l'a",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1742"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1742",
+    "releaseYear": 1987,
+    "isrc": "FRZ041200402"
   },
   {
     "rank": 6,
     "artist": "Rainhard Fendrich",
     "title": "Macho Macho",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1843"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1843",
+    "releaseYear": 1988,
+    "isrc": "DEC718800092"
   },
   {
     "rank": 7,
     "artist": "Mory Kante",
     "title": "Yé ké yé ké",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1803"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1803",
+    "releaseYear": 1987,
+    "isrc": "FRZ018700890"
   },
   {
     "rank": 8,
     "artist": "Taylor Dayne",
     "title": "Tell It To My Heart",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1749"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1749",
+    "releaseYear": 1987,
+    "isrc": "USAR18700005"
   },
   {
     "rank": 9,
-    "artist": "Salt 'N' Pepa",
-    "title": "Push It (Again)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16499"
+    "artist": "Salt-N-Pepa",
+    "title": "Push It",
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1833",
+    "releaseYear": 1988,
+    "isrc": "GBAMY8800237"
   },
   {
     "rank": 10,
     "artist": "Fat Boys with Chubby Checker",
     "title": "The Twist",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1815"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1815",
+    "releaseYear": 1988,
+    "isrc": "USUM72103612"
   },
   {
     "rank": 11,
     "artist": "Guillermo Marchena",
     "title": "My Love Is A Tango",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1748"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1748",
+    "releaseYear": 1987,
+    "isrc": "DEM592041008"
   },
   {
     "rank": 12,
     "artist": "Pet Shop Boys",
     "title": "Heart",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1773"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1773",
+    "releaseYear": 1987,
+    "isrc": "GBAYE8700369"
   },
   {
     "rank": 13,
     "artist": "B.V.S.M.P.",
     "title": "I Need You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1754"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1754",
+    "releaseYear": 1987,
+    "isrc": "DEG410500802"
   },
   {
     "rank": 14,
     "artist": "Eddy Grant",
     "title": "Gimme Hope Jo'anna",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1788"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1788",
+    "releaseYear": 1988,
+    "isrc": "DEA319903334",
+    "alternativeIsrcs": [
+      "UKALA2600005"
+    ]
   },
   {
     "rank": 15,
     "artist": "Michael Jackson",
     "title": "Dirty Diana",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1793"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1793",
+    "releaseYear": 1987,
+    "isrc": "USSM11204988"
   },
   {
     "rank": 16,
     "artist": "Kylie Minogue",
     "title": "I Should Be So Lucky",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1758"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1758",
+    "releaseYear": 1987,
+    "isrc": "GBBTK0900051"
   },
   {
     "rank": 17,
     "artist": "Erste Allgemeine Verunsicherung",
     "title": "Küss' die Hand, schöne Frau",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1709"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1709",
+    "releaseYear": 1987,
+    "isrc": "ATB792030203"
   },
   {
     "rank": 18,
     "artist": "Herbert Grönemeyer",
     "title": "Was soll das",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-50183"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-50183",
+    "releaseYear": 1988,
+    "isrc": "DEC610800612"
   },
   {
     "rank": 19,
     "artist": "Blue System",
     "title": "My Bed Is Too Big",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8735"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8735",
+    "releaseYear": 1988,
+    "isrc": "DEC738800094"
   },
   {
     "rank": 20,
     "artist": "Yello",
     "title": "The Race",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1789"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1789",
+    "releaseYear": 1988,
+    "isrc": "DEF078805540"
   },
   {
     "rank": 21,
     "artist": "Koreana",
     "title": "Hand In Hand",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1832"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1832",
+    "releaseYear": 1988,
+    "isrc": "CHF068825040"
   },
   {
     "rank": 22,
     "artist": "S-Express",
     "title": "Theme From S-Express",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1781"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1781",
+    "releaseYear": 1988,
+    "isrc": "GBARK8800018"
   },
   {
     "rank": 23,
     "artist": "Yazz And The Plastic Population",
     "title": "The Only Way Is Up",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1834"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1834",
+    "releaseYear": 1988,
+    "isrc": "GBAKW8801029"
   },
   {
     "rank": 24,
     "artist": "Münchener Freiheit mit dem London Symphony Orchestra",
     "title": "So lang' man Träume noch leben kann",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1738"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1738",
+    "releaseYear": 1987,
+    "isrc": "DEE869700867"
   },
   {
     "rank": 25,
     "artist": "Bill Medley & Jennifer Warnes",
     "title": "(I've Had) The Time Of My Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1718"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1718",
+    "releaseYear": 1987,
+    "isrc": "USRC10300895"
   },
   {
     "rank": 26,
     "artist": "Billy Ocean",
     "title": "Get Outta My Dreams, Get Into My Car",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1759"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1759",
+    "releaseYear": 1988,
+    "isrc": "GBAHK9700111"
   },
   {
     "rank": 27,
     "artist": "Joyce Sims",
     "title": "Come Into My Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1757"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1757",
+    "releaseYear": 1987,
+    "isrc": "USWR31000535"
   },
   {
     "rank": 28,
     "artist": "Rick Astley",
     "title": "Whenever You Need Somebody",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1707"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1707",
+    "releaseYear": 1987,
+    "isrc": "GBARL9300134"
   },
   {
     "rank": 29,
     "artist": "Krush",
     "title": "House Arrest",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1740"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1740",
+    "releaseYear": 1987,
+    "isrc": "GBUM70706125"
   },
   {
     "rank": 30,
     "artist": "Kim Wilde",
     "title": "You Came",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1830"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1830",
+    "releaseYear": 1988,
+    "isrc": "GBAAN0300318"
   },
   {
     "rank": 31,
     "artist": "Rainbirds",
     "title": "Blueprint",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17549"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17549",
+    "releaseYear": 1987,
+    "isrc": "DEF078703210"
   },
   {
     "rank": 32,
     "artist": "Whitney Houston",
     "title": "One Moment In Time",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1846"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1846",
+    "releaseYear": 1988,
+    "isrc": "USAR10000224"
   },
   {
     "rank": 33,
     "artist": "Terence Trent D'Arby",
     "title": "Sign Your Name",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1735"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1735",
+    "releaseYear": 1987,
+    "isrc": "GBBBN8700004"
   },
   {
     "rank": 34,
     "artist": "Jermaine Stewart",
     "title": "Get Lucky",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1795"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1795",
+    "releaseYear": 1988,
+    "isrc": "GBAAA8700457"
   },
   {
     "rank": 35,
     "artist": "Kylie Minogue",
     "title": "The Loco-Motion",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1827"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1827",
+    "releaseYear": 1987,
+    "isrc": "GBBTK0900052"
   },
   {
     "rank": 36,
     "artist": "T'Pau",
     "title": "China In Your Hand",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1712"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1712",
+    "releaseYear": 1987,
+    "isrc": "GBAAA8700001"
   },
   {
     "rank": 37,
     "artist": "Tolga \"Flim Flam\" Balkan",
     "title": "Pump Up The Flim Flam",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-22845"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-22845",
+    "releaseYear": 1988,
+    "isrc": null
   },
   {
     "rank": 38,
     "artist": "Belinda Carlisle",
     "title": "Heaven Is A Place On Earth",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1724"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1724",
+    "releaseYear": 1987,
+    "isrc": "GBAAA8700010"
   },
   {
     "rank": 39,
     "artist": "Dominoe",
     "title": "Here I Am",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1760"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1760",
+    "releaseYear": 1987,
+    "isrc": "DEKX91900105"
   },
   {
     "rank": 40,
     "artist": "Phil Collins",
     "title": "A Groovy Kind Of Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1848"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1848",
+    "releaseYear": 1988,
+    "isrc": "USRH11603370"
   },
   {
     "rank": 41,
     "artist": "New Order",
     "title": "Blue Monday 1988",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1791"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1791",
+    "releaseYear": 1988,
+    "isrc": "GBANP9400071"
   },
   {
     "rank": 42,
     "artist": "Rick Astley",
     "title": "Together Forever",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1765"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1765",
+    "releaseYear": 1987,
+    "isrc": "GBARL9300136"
   },
   {
     "rank": 43,
     "artist": "Bobby McFerrin",
     "title": "Don't Worry, Be Happy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1858"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1858",
+    "releaseYear": 1988,
+    "isrc": "USEM38800361"
   },
   {
     "rank": 44,
     "artist": "Erasure",
     "title": "Ship Of Fools",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1774"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1774",
+    "releaseYear": 1988,
+    "isrc": "GBAJH9900351"
   },
   {
     "rank": 45,
     "artist": "Fairground Attraction",
     "title": "Perfect",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1801"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1801",
+    "releaseYear": 1988,
+    "isrc": "GBARL8800011"
   },
   {
     "rank": 46,
     "artist": "Mandy Winter",
     "title": "Julian",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1736"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1736",
+    "releaseYear": 1987,
+    "isrc": "DEA762101001"
   },
   {
     "rank": 47,
     "artist": "Bros",
     "title": "When Will I Be Famous?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1751"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1751",
+    "releaseYear": 1987,
+    "isrc": "GBBBN8700005"
   },
   {
     "rank": 48,
     "artist": "Bomb The Bass",
     "title": "Beat Dis",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1763"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1763",
+    "releaseYear": 1987,
+    "isrc": "GBARL8700041"
   },
   {
     "rank": 49,
     "artist": "Natalie Cole",
     "title": "Pink Cadillac",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1787"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1787",
+    "releaseYear": 1987,
+    "isrc": "USEE19901239"
   },
   {
     "rank": 50,
     "artist": "Black",
     "title": "Wonderful Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1691"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1691",
+    "releaseYear": 1986,
+    "isrc": "GBAAM8700001"
   },
   {
     "rank": 51,
     "artist": "Eighth Wonder",
     "title": "I'm Not Scared",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1766"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1766",
+    "releaseYear": 1988,
+    "isrc": "GBBBN8800037"
   },
   {
     "rank": 52,
     "artist": "Hannes Kröger",
     "title": "Der blonde Hans",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17537"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17537",
+    "releaseYear": 1988,
+    "isrc": "DEC738800092"
   },
   {
     "rank": 53,
     "artist": "Sandra",
     "title": "Heaven Can Wait",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1797"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1797",
+    "releaseYear": 1988,
+    "isrc": "DEG129201110"
   },
   {
     "rank": 54,
     "artist": "Pet Shop Boys",
     "title": "Domino Dancing",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1851"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1851",
+    "releaseYear": 1988,
+    "isrc": "GBAYE8800056"
   },
   {
     "rank": 55,
     "artist": "Fancy",
     "title": "Flames Of Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8723"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8723",
+    "releaseYear": 1988,
+    "isrc": "DEF088825360"
   },
   {
     "rank": 56,
     "artist": "a-ha",
     "title": "Stay On These Roads",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1768"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1768",
+    "releaseYear": 1988,
+    "isrc": "USWB10104744"
   },
   {
     "rank": 57,
     "artist": "Climie Fisher",
     "title": "Love Changes (Everything)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1737"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1737",
+    "releaseYear": 1987,
+    "isrc": "GBAYE8700120"
   },
   {
     "rank": 58,
     "artist": "Tiffany",
     "title": "I Think We're Alone Now",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1752"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1752",
+    "releaseYear": 1987,
+    "isrc": "USMC18722580"
   },
   {
     "rank": 59,
     "artist": "Kylie Minogue",
     "title": "Got To Be Certain",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1796"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1796",
+    "releaseYear": 1988,
+    "isrc": "GBBTK0900055"
   },
   {
     "rank": 60,
     "artist": "George Harrison",
     "title": "Got My Mind Set On You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1728"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1728",
+    "releaseYear": 1987,
+    "isrc": "GBEXP0300054"
   },
   {
     "rank": 61,
     "artist": "Taylor Dayne",
     "title": "Prove Your Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1775"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1775",
+    "releaseYear": 1988,
+    "isrc": "USAR18800001"
   },
   {
     "rank": 62,
     "artist": "The Communards",
     "title": "Never Can Say Goodbye",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1722"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1722",
+    "releaseYear": 1987,
+    "isrc": "GBAAP8700195"
   },
   {
     "rank": 63,
     "artist": "Münchener Freiheit",
     "title": "Bis wir uns wiederseh'n",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17538"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17538",
+    "releaseYear": 1988,
+    "isrc": "DEE869700876"
   },
   {
     "rank": 64,
     "artist": "Womack & Womack",
     "title": "Teardrops",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1862"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1862",
+    "releaseYear": 1988,
+    "isrc": "USIR28800280"
   },
   {
     "rank": 65,
     "artist": "Bee Gees",
     "title": "You Win Again",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1682"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1682",
+    "releaseYear": 1987,
+    "isrc": "USRH10722705"
   },
   {
     "rank": 66,
     "artist": "INXS",
     "title": "Need You Tonight",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-11081"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-11081",
+    "releaseYear": 1987,
+    "isrc": "GBAMX8700008"
   },
   {
     "rank": 67,
     "artist": "Black",
     "title": "Everything's Coming Up Roses",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16313"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16313",
+    "releaseYear": 1986,
+    "isrc": "GBAAM8700005"
   },
   {
     "rank": 68,
     "artist": "Depeche Mode",
     "title": "Behind The Wheel",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1731"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1731",
+    "releaseYear": 1987,
+    "isrc": "GBAJH9800142"
   },
   {
     "rank": 69,
     "artist": "Chris Norman",
     "title": "Broken Heroes",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8191"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8191",
+    "releaseYear": 1988,
+    "isrc": "DEH820400042"
   },
   {
     "rank": 70,
     "artist": "Guesch Patti",
     "title": "Etienne",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1741"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1741",
+    "releaseYear": 1987,
+    "isrc": "USCGH2495613"
   },
   {
     "rank": 71,
     "artist": "B.V.S.M.P.",
     "title": "Be Gentle",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17577"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17577",
+    "releaseYear": 1988,
+    "isrc": "DER751284109"
   },
   {
     "rank": 72,
     "artist": "Elton John",
     "title": "I Don't Wanna Go On With You Like That",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1806"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1806",
+    "releaseYear": 1988,
+    "isrc": "GBAMS8800004"
   },
   {
     "rank": 73,
     "artist": "Vanessa Paradis",
     "title": "Joe le taxi",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7948"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7948",
+    "releaseYear": 1987,
+    "isrc": "FRT208780010"
   },
   {
     "rank": 74,
     "artist": "Patrick Swayze feat. Wendy Fraser",
     "title": "She's Like The Wind",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1782"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1782",
+    "releaseYear": 1987,
+    "isrc": "USBMG0100040"
   },
   {
     "rank": 75,
     "artist": "The Winners",
     "title": "Go For Gold",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1861"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1861",
+    "releaseYear": 1988,
+    "isrc": "ATW591201242"
   }
 ]

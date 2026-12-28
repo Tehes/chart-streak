@@ -3,600 +3,806 @@
     "rank": 1,
     "artist": "Israel IZ Kamakawiwo'ole",
     "title": "Over The Rainbow",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-307004"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-307004",
+    "releaseYear": 1993,
+    "isrc": "USMAC0100119"
   },
   {
     "rank": 2,
     "artist": "Shakira feat. Freshlyground",
     "title": "Waka Waka (This Time For Africa)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-700659"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-700659",
+    "releaseYear": 2010,
+    "isrc": "USSD11000300"
   },
   {
     "rank": 3,
     "artist": "Lena Meyer-Landrut",
     "title": "Satellite",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-683457"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-683457",
+    "releaseYear": 2010,
+    "isrc": "DEUM71001210"
   },
   {
     "rank": 4,
     "artist": "Unheilig",
     "title": "Geboren um zu leben",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-665166"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-665166",
+    "releaseYear": 2009,
+    "isrc": "DEUM70906014"
   },
   {
     "rank": 5,
     "artist": "Yolanda Be Cool & DCup",
     "title": "We No Speak Americano",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-699935"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-699935",
+    "releaseYear": 2010,
+    "isrc": "AUCN30901760",
+    "alternativeIsrcs": [
+      "AUCN30901654"
+    ]
   },
   {
     "rank": 6,
     "artist": "K'naan",
     "title": "Wavin' Flag",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-589600"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-589600",
+    "releaseYear": 2009,
+    "isrc": "USUM71002320"
   },
   {
     "rank": 7,
     "artist": "Stromae",
     "title": "Alors on danse",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-604548"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-604548",
+    "releaseYear": 2009,
+    "isrc": "FRUM70902424"
   },
   {
     "rank": 8,
     "artist": "Hurts",
     "title": "Wonderful Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-641707"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-641707",
+    "releaseYear": 2010,
+    "isrc": "GBARL0901539"
   },
   {
     "rank": 9,
     "artist": "Keri Hilson",
     "title": "I Like",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-651870"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-651870",
+    "releaseYear": 2009,
+    "isrc": "USUM70992538"
   },
   {
     "rank": 10,
     "artist": "Ke$ha",
     "title": "TiK ToK",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-613774"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-613774",
+    "releaseYear": 2009,
+    "isrc": "USRC10900433"
   },
   {
     "rank": 11,
     "artist": "Eminem feat. Rihanna",
     "title": "Love The Way You Lie",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-717972"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-717972",
+    "releaseYear": 2010,
+    "isrc": "USUM71015397"
   },
   {
     "rank": 12,
     "artist": "Madcon",
     "title": "Glow",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-714396"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-714396",
+    "releaseYear": 2010,
+    "isrc": "NOBLV1005010"
   },
   {
     "rank": 13,
     "artist": "Mehrzad Marashi",
     "title": "Don't Believe",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-697059"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-697059",
+    "releaseYear": 2010,
+    "isrc": "DEE861000393"
   },
   {
     "rank": 14,
     "artist": "Velile & Safri Duo",
     "title": "Helele",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-704123"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-704123",
+    "releaseYear": 2010,
+    "isrc": "DEUM71001431"
   },
   {
     "rank": 15,
     "artist": "Edward Maya & Vika Jigulina",
     "title": "Stereo Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-605653"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-605653",
+    "releaseYear": 2009,
+    "isrc": "ROCMA0901578"
   },
   {
     "rank": 16,
     "artist": "Empire Of The Sun",
     "title": "We Are The People",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-536651"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-536651",
+    "releaseYear": 2008,
+    "isrc": "AUEI10900018"
   },
   {
     "rank": 17,
     "artist": "Lady Gaga",
     "title": "Bad Romance",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-628718"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-628718",
+    "releaseYear": 2009,
+    "isrc": "USUM70904367"
   },
   {
     "rank": 18,
     "artist": "Rihanna",
     "title": "Only Girl (In The World)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-745265"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-745265",
+    "releaseYear": 2010,
+    "isrc": "USUM71023200"
   },
   {
     "rank": 19,
     "artist": "Lady Gaga",
     "title": "Alejandro",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-652140"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-652140",
+    "releaseYear": 2009,
+    "isrc": "USUM70905526"
   },
   {
     "rank": 20,
     "artist": "Katy Perry feat. Snoop Dogg",
     "title": "California Gurls",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-704835"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-704835",
+    "releaseYear": 2010,
+    "isrc": "USCA21001135"
   },
   {
     "rank": 21,
     "artist": "The Black Eyed Peas",
     "title": "The Time (Dirty Bit)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-760516"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-760516",
+    "releaseYear": 2010,
+    "isrc": "USUM71026190"
   },
   {
     "rank": 22,
     "artist": "Taio Cruz",
     "title": "Dynamite",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-704531"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-704531",
+    "releaseYear": 2010,
+    "isrc": "GBUM71003721"
   },
   {
     "rank": 23,
     "artist": "Taio Cruz feat. Ludacris",
     "title": "Break Your Heart",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-601111"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-601111",
+    "releaseYear": 2009,
+    "isrc": "GBUM71003723"
   },
   {
     "rank": 24,
     "artist": "Aura Dione",
     "title": "I Will Love You Monday (365)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-647594"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-647594",
+    "releaseYear": 2009,
+    "isrc": "DKAZ70990247"
   },
   {
     "rank": 25,
     "artist": "Die Atzen (Frauenarzt & Manny Marc)",
     "title": "Disco Pogo",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-660660"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-660660",
+    "releaseYear": 2009,
+    "isrc": "DEN060901764"
   },
   {
     "rank": 26,
     "artist": "Gossip",
     "title": "Heavy Cross",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-577299"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-577299",
+    "releaseYear": 2009,
+    "isrc": "USSM10902231"
   },
   {
     "rank": 27,
     "artist": "Duck Sauce",
     "title": "Barbra Streisand",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-701435"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-701435",
+    "releaseYear": 2010,
+    "isrc": "GBSXS1000131"
   },
   {
     "rank": 28,
     "artist": "OneRepublic",
     "title": "Marchin On",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-641555"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-641555",
+    "releaseYear": 2009,
+    "isrc": "USUM70905504"
   },
   {
     "rank": 29,
     "artist": "David Guetta feat. Kid Cudi",
     "title": "Memories",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-613638"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-613638",
+    "releaseYear": 2009,
+    "isrc": "FRZID0900480"
   },
   {
     "rank": 30,
     "artist": "The Black Eyed Peas",
     "title": "Meet Me Halfway",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-588992"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-588992",
+    "releaseYear": 2009,
+    "isrc": "USUM70967700"
   },
   {
     "rank": 31,
     "artist": "Flo Rida feat. David Guetta",
     "title": "Club Can't Handle Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-718745"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-718745",
+    "releaseYear": 2010,
+    "isrc": "USAT21001208"
   },
   {
     "rank": 32,
     "artist": "Bruno Mars",
     "title": "Just The Way You Are",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-731015"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-731015",
+    "releaseYear": 2010,
+    "isrc": "USAT21001269"
   },
   {
     "rank": 33,
     "artist": "Laserkraft 3D",
     "title": "Nein, Mann!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-745178"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-745178",
+    "releaseYear": 2010,
+    "isrc": "DEL711010086"
   },
   {
     "rank": 34,
     "artist": "Culcha Candela",
     "title": "Monsta",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-615802"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-615802",
+    "releaseYear": 2009,
+    "isrc": "DEUM70903295"
   },
   {
     "rank": 35,
     "artist": "Aloe Blacc",
     "title": "I Need A Dollar",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-702868"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-702868",
+    "releaseYear": 2010,
+    "isrc": "US2S71045001"
   },
   {
     "rank": 36,
     "artist": "Owl City",
     "title": "Fireflies",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-601120"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-601120",
+    "releaseYear": 2009,
+    "isrc": "USUM70972068"
   },
   {
     "rank": 37,
     "artist": "Cheryl Cole",
     "title": "Fight For This Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-619602"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-619602",
+    "releaseYear": 2009,
+    "isrc": "GBUM70911955"
   },
   {
     "rank": 38,
     "artist": "Leona Lewis",
     "title": "Run",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-425610"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-425610",
+    "releaseYear": 2008,
+    "isrc": "GBHMU0800137"
   },
   {
     "rank": 39,
     "artist": "Eminem",
     "title": "Not Afraid",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-701906"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-701906",
+    "releaseYear": 2010,
+    "isrc": "USUM71011769"
   },
   {
     "rank": 40,
     "artist": "Adam Lambert",
     "title": "Whataya Want From Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-647929"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-647929",
+    "releaseYear": 2009,
+    "isrc": "GBCTA0900344"
   },
   {
     "rank": 41,
     "artist": "Usher feat. Pitbull",
     "title": "DJ Got Us Fallin' In Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-727818"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-727818",
+    "releaseYear": 2010,
+    "isrc": "USLF21000041"
   },
   {
     "rank": 42,
     "artist": "Unheilig",
     "title": "Winter",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-765286"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-765286",
+    "releaseYear": 2010,
+    "isrc": "DEUM71017516"
   },
   {
     "rank": 43,
     "artist": "Plan B",
     "title": "She Said",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-689377"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-689377",
+    "releaseYear": 2010,
+    "isrc": "GBFFS1000013"
   },
   {
     "rank": 44,
     "artist": "Katy Perry",
     "title": "Teenage Dream",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-731744"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-731744",
+    "releaseYear": 2010,
+    "isrc": "USCA21001255"
   },
   {
     "rank": 45,
     "artist": "Kylie Minogue",
     "title": "All The Lovers",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-707586"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-707586",
+    "releaseYear": 2010,
+    "isrc": "GBAYE1000521"
   },
   {
     "rank": 46,
     "artist": "The Black Eyed Peas",
     "title": "I Gotta Feeling",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-584715"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-584715",
+    "releaseYear": 2009,
+    "isrc": "USUM70969621"
   },
   {
     "rank": 47,
     "artist": "Iyaz",
     "title": "Replay",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-616556"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-616556",
+    "releaseYear": 2009,
+    "isrc": "USRE10901161"
   },
   {
     "rank": 48,
     "artist": "Rihanna",
     "title": "Te amo",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-593847"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-593847",
+    "releaseYear": 2009,
+    "isrc": "USUM70912379"
   },
   {
     "rank": 49,
     "artist": "Jason Derulo",
     "title": "In My Head",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-651447"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-651447",
+    "releaseYear": 2010,
+    "isrc": "USWB10904633"
   },
   {
     "rank": 50,
     "artist": "Lady Gaga feat. Beyoncé",
     "title": "Telephone",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-646247"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-646247",
+    "releaseYear": 2009,
+    "isrc": "USUM70905541"
   },
   {
     "rank": 51,
     "artist": "David Guetta & Chris Willis feat. Fergie & LMFAO",
     "title": "Gettin' Over You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-695779"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-695779",
+    "releaseYear": 2010,
+    "isrc": "FRZID1000210"
   },
   {
     "rank": 52,
     "artist": "Medina",
     "title": "You And I",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-617561"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-617561",
+    "releaseYear": 2009,
+    "isrc": "DKGL51000201"
   },
   {
     "rank": 53,
     "artist": "Train",
     "title": "Hey, Soul Sister",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-613775"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-613775",
+    "releaseYear": 2009,
+    "isrc": "USSM10904113"
   },
   {
     "rank": 54,
     "artist": "Sido feat. Adel Tawil",
     "title": "Der Himmel soll warten",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-699230"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-699230",
+    "releaseYear": 2010,
+    "isrc": "DEUM71001941"
   },
   {
     "rank": 55,
     "artist": "Ich + Ich",
     "title": "Universum",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-638438"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-638438",
+    "releaseYear": 2009,
+    "isrc": "DEUM71008380"
   },
   {
     "rank": 56,
     "artist": "James Blunt",
     "title": "Stay The Night",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-745246"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-745246",
+    "releaseYear": 2010,
+    "isrc": "USAT21002186"
   },
   {
     "rank": 57,
     "artist": "B.o.B feat. Hayley Williams of Paramore",
     "title": "Airplanes",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-698662"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-698662",
+    "releaseYear": 2010,
+    "isrc": "USAT21000477"
   },
   {
     "rank": 58,
     "artist": "Frauenarzt & Manny Marc",
     "title": "Das geht ab! (Wir feiern die ganze Nacht)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-574251"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-574251",
+    "releaseYear": 2008,
+    "isrc": "FR59R1797958"
   },
   {
     "rank": 59,
     "artist": "Rihanna",
     "title": "Russian Roulette",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-634913"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-634913",
+    "releaseYear": 2009,
+    "isrc": "USUM70905503"
   },
   {
     "rank": 60,
     "artist": "Enrique Iglesias feat. Pitbull",
     "title": "I Like It",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-704668"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-704668",
+    "releaseYear": 2010,
+    "isrc": "GBUM71003038"
   },
   {
     "rank": 61,
     "artist": "P!nk",
     "title": "Raise Your Glass",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-755165"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-755165",
+    "releaseYear": 2010,
+    "isrc": "USLF21000090"
   },
   {
     "rank": 62,
     "artist": "Stanfour",
     "title": "Wishing You Well",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-631944"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-631944",
+    "releaseYear": 2009,
+    "isrc": "DEGY50900103"
   },
   {
     "rank": 63,
     "artist": "Shakira feat. Dizzee Rascal",
     "title": "Loca",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-743603"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-743603",
+    "releaseYear": 2010,
+    "isrc": "USSD11000334"
   },
   {
     "rank": 64,
     "artist": "Jay-Z + Alicia Keys",
     "title": "Empire State Of Mind",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-618347"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-618347",
+    "releaseYear": 2009,
+    "isrc": "USJZ10900031"
   },
   {
     "rank": 65,
     "artist": "Juli",
     "title": "Elektrisches Gefühl",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-728208"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-728208",
+    "releaseYear": 2010,
+    "isrc": "DEUM71016019"
   },
   {
     "rank": 66,
     "artist": "Timbaland feat. Nelly Furtado & SoShy",
     "title": "Morning After Dark",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-634935"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-634935",
+    "releaseYear": 2009,
+    "isrc": "USUM70907072"
   },
   {
     "rank": 67,
     "artist": "Rihanna",
     "title": "Rude Boy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-643902"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-643902",
+    "releaseYear": 2009,
+    "isrc": "USUM70912459"
   },
   {
     "rank": 68,
     "artist": "Mark Medlock",
     "title": "Real Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-683331"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-683331",
+    "releaseYear": 2010,
+    "isrc": "DEE861000252"
   },
   {
     "rank": 69,
     "artist": "Ich + Ich",
     "title": "Pflaster",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-624628"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-624628",
+    "releaseYear": 2009,
+    "isrc": "DEUM70904767"
   },
   {
     "rank": 70,
     "artist": "Timbaland feat. Katy Perry",
     "title": "If We Ever Meet Again",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-653920"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-653920",
+    "releaseYear": 2009,
+    "isrc": "USUM70913828"
   },
   {
     "rank": 71,
     "artist": "Revolverheld feat. Marta Jandová",
     "title": "Halt dich an mir fest",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-756720"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-756720",
+    "releaseYear": 2010,
+    "isrc": "DEA811000900"
   },
   {
     "rank": 72,
     "artist": "Jason Derulo",
     "title": "Whatcha Say",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-613664"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-613664",
+    "releaseYear": 2009,
+    "isrc": "USWB10901504"
   },
   {
     "rank": 73,
     "artist": "Amy Macdonald",
     "title": "Don't Tell Me That It's Over",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-654859"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-654859",
+    "releaseYear": 2010,
+    "isrc": "GBUM70916512"
   },
   {
     "rank": 74,
     "artist": "Unheilig",
     "title": "Unter deiner Flagge",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-676869"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-676869",
+    "releaseYear": 2010,
+    "isrc": "DEUM71016121"
   },
   {
     "rank": 75,
     "artist": "Culcha Candela",
     "title": "Move It",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-752143"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-752143",
+    "releaseYear": 2010,
+    "isrc": "DEUM71016834"
   },
   {
     "rank": 76,
     "artist": "Uwu Lena",
     "title": "Schland O Schland",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-721230"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-721230",
+    "releaseYear": 2010,
+    "isrc": "DEUM71015945"
   },
   {
     "rank": 77,
     "artist": "Monrose",
     "title": "Like A Lady",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-697244"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-697244",
+    "releaseYear": 2010,
+    "isrc": "DEA621000294"
   },
   {
     "rank": 78,
     "artist": "Madcon feat. Ameerah",
     "title": "Freaky Like Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-746164"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-746164",
+    "releaseYear": 2010,
+    "isrc": "NOBLV1006010"
   },
   {
     "rank": 79,
     "artist": "David Guetta feat. Akon",
     "title": "Sexy Bitch",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-600196"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-600196",
+    "releaseYear": 2009,
+    "isrc": "FRZID0900500"
   },
   {
     "rank": 80,
     "artist": "OneRepublic",
     "title": "All The Right Moves",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-606845"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-606845",
+    "releaseYear": 2009,
+    "isrc": "USUM70984099"
   },
   {
     "rank": 81,
     "artist": "Take That",
     "title": "The Flood",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-741998"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-741998",
+    "releaseYear": 2010,
+    "isrc": "GBUM71027717"
   },
   {
     "rank": 82,
     "artist": "Robbie Williams and Gary Barlow",
     "title": "Shame",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-728647"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-728647",
+    "releaseYear": 2010,
+    "isrc": "GBFFG1000014"
   },
   {
     "rank": 83,
     "artist": "Mehrzad Marashi / Mark Medlock",
     "title": "Sweat (A La La La La Long)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-705875"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-705875",
+    "releaseYear": 2010,
+    "isrc": "DEE861000498"
   },
   {
     "rank": 84,
     "artist": "Aura Dione",
     "title": "Song For Sophie - I Hope She Flies",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-427474"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-427474",
+    "releaseYear": 2008,
+    "isrc": "DKAZ70833106"
   },
   {
     "rank": 85,
     "artist": "Die Fantastischen Vier",
     "title": "Gebt uns ruhig die Schuld - den Rest könnt ihr behalten",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-679072"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-679072",
+    "releaseYear": 2010,
+    "isrc": "DEE861000201"
   },
   {
     "rank": 86,
     "artist": "Bushido feat. Kay One",
     "title": "Fackeln im Wind 2010",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-718789"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-718789",
+    "releaseYear": 2010,
+    "isrc": "DEFZ71000137"
   },
   {
     "rank": 87,
     "artist": "OneRepublic",
     "title": "Secrets",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-613525"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-613525",
+    "releaseYear": 2009,
+    "isrc": "USUM70985644"
   },
   {
     "rank": 88,
     "artist": "Katy Perry",
     "title": "Firework",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-739665"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-739665",
+    "releaseYear": 2010,
+    "isrc": "USCA21001262"
   },
   {
     "rank": 89,
     "artist": "Shakira",
     "title": "Gypsy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-623851"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-623851",
+    "releaseYear": 2009,
+    "isrc": "USSM10904924"
   },
   {
     "rank": 90,
     "artist": "David Guetta feat. Rihanna",
     "title": "Who's That Chick?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-750389"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-750389",
+    "releaseYear": 2010,
+    "isrc": "FRZID1000700"
   },
   {
     "rank": 91,
     "artist": "Michael Jackson with Akon",
     "title": "Hold My Hand",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-484763"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-484763",
+    "releaseYear": 2010,
+    "isrc": "USSM11004243"
   },
   {
     "rank": 92,
     "artist": "Ne-Yo",
     "title": "Beautiful Monster",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-712355"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-712355",
+    "releaseYear": 2010,
+    "isrc": "USUM71014966"
   },
   {
     "rank": 93,
     "artist": "Mike Posner",
     "title": "Cooler Than Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-698752"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-698752",
+    "releaseYear": 2010,
+    "isrc": "USJAY1000035"
   },
   {
     "rank": 94,
     "artist": "Revolverheld",
     "title": "Spinner",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-665719"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-665719",
+    "releaseYear": 2010,
+    "isrc": "DEA810901524"
   },
   {
     "rank": 95,
     "artist": "Nena",
     "title": "In meinem Leben",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-616066"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-616066",
+    "releaseYear": 2009,
+    "isrc": "DET461000143",
+    "alternativeIsrcs": [
+      "DET460900131"
+    ]
   },
   {
     "rank": 96,
     "artist": "Sexion d'Assaut",
     "title": "Désolé",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-692447"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-692447",
+    "releaseYear": 2010,
+    "isrc": "FR7U61000025"
   },
   {
     "rank": 97,
     "artist": "Cee Lo Green",
     "title": "F**k You!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-740822"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-740822",
+    "releaseYear": 2010,
+    "isrc": "USAT21001785"
   },
   {
     "rank": 98,
     "artist": "Alex Max Band",
     "title": "Tonight",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-708871"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-708871",
+    "releaseYear": 2010,
+    "isrc": "USADX1000023"
   },
   {
     "rank": 99,
     "artist": "Lena Meyer-Landrut",
     "title": "Bee",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-683623"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-683623",
+    "releaseYear": 2010,
+    "isrc": "DEUM71001211"
   },
   {
     "rank": 100,
     "artist": "Xavier Naidoo",
     "title": "Alles kann besser werden",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-629901"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-629901",
+    "releaseYear": 2009,
+    "isrc": "DES810900248"
   }
 ]

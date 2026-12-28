@@ -3,600 +3,803 @@
     "rank": 1,
     "artist": "Artemas",
     "title": "I Like The Way You Kiss Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2438822"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2438822",
+    "releaseYear": 2024,
+    "isrc": "QZJ842400387"
   },
   {
     "rank": 2,
     "artist": "Ayliva x Apache 207",
     "title": "Wunder",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2447425"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2447425",
+    "releaseYear": 2024,
+    "isrc": "DEA622401272"
   },
   {
     "rank": 3,
     "artist": "Benson Boone",
     "title": "Beautiful Things",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2421527"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2421527",
+    "releaseYear": 2024,
+    "isrc": "USWB12307016"
   },
   {
     "rank": 4,
     "artist": "Cyril",
     "title": "Stumblin' In",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2413200"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2413200",
+    "releaseYear": 2023,
+    "isrc": "NLZ542301810"
   },
   {
     "rank": 5,
     "artist": "Bennett",
     "title": "Vois sur ton chemin",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2387777"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2387777",
+    "releaseYear": 2023,
+    "isrc": "DEA622301801"
   },
   {
     "rank": 6,
     "artist": "Cassö / Raye / D-Block Europe",
     "title": "Prada",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2389304"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2389304",
+    "releaseYear": 2023,
+    "isrc": "GBCEN2300147"
   },
   {
     "rank": 7,
     "artist": "$oho Bani, Herbert Grönemeyer, Ericson",
     "title": "Zeit, dass sich was dreht",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2431065"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2431065",
+    "releaseYear": 2024,
+    "isrc": "DEKF22400164"
   },
   {
     "rank": 8,
     "artist": "Udo Lindenberg & Apache 207",
     "title": "Komet",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2344090"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2344090",
+    "releaseYear": 2023,
+    "isrc": "DEA622202192"
   },
   {
     "rank": 9,
     "artist": "Mark Ambor",
     "title": "Belong Together",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2434657"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2434657",
+    "releaseYear": 2024,
+    "isrc": "QM24S2400638"
   },
   {
     "rank": 10,
     "artist": "Ofenbach feat. Norma Jean Martine",
     "title": "Overdrive",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2398622"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2398622",
+    "releaseYear": 2023,
+    "isrc": "FR9W12347222"
   },
   {
     "rank": 11,
     "artist": "Tate McRae",
     "title": "Greedy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2394521"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2394521",
+    "releaseYear": 2023,
+    "isrc": "USRC12301932"
   },
   {
     "rank": 12,
     "artist": "Teddy Swims",
     "title": "Lose Control",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2384073"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2384073",
+    "releaseYear": 2023,
+    "isrc": "USWB12302315"
   },
   {
     "rank": 13,
     "artist": "SIRA / Badchieff / Bausa",
     "title": "9 bis 9",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2370199"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2370199",
+    "releaseYear": 2023,
+    "isrc": "DEKF22300419"
   },
   {
     "rank": 14,
     "artist": "Natasha Bedingfield",
     "title": "Unwritten",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6477"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6477",
+    "releaseYear": 2004,
+    "isrc": "GBARL0401000",
+    "alternativeIsrcs": [
+      "GBARL0400707"
+    ]
   },
   {
     "rank": 15,
     "artist": "Shirin David",
     "title": "Bauch Beine Po",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2466483"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2466483",
+    "releaseYear": 2024,
+    "isrc": "DECE72401327"
   },
   {
     "rank": 16,
     "artist": "Sabrina Carpenter",
     "title": "Espresso",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2443610"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2443610",
+    "releaseYear": 2024,
+    "isrc": "USUM72403305"
   },
   {
     "rank": 17,
     "artist": "Dimitri Vegas & Like Mike x Tiësto x W&W / Dido",
     "title": "Thank You (Not So Bad)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2412755"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2412755",
+    "releaseYear": 2023,
+    "isrc": "GBARL2301712"
   },
   {
     "rank": 18,
     "artist": "Fourty & Bausa",
     "title": "Vempa",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2446919"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2446919",
+    "releaseYear": 2024,
+    "isrc": "FRX202445570"
   },
   {
     "rank": 19,
     "artist": "Beyoncé",
     "title": "Texas Hold 'Em",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2428372"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2428372",
+    "releaseYear": 2024,
+    "isrc": "USSM12401302"
   },
   {
     "rank": 20,
     "artist": "Dasha",
     "title": "Austin",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2432324"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2432324",
+    "releaseYear": 2023,
+    "isrc": "USWB12401187"
   },
   {
     "rank": 21,
     "artist": "SDP / Sido / Esther Graf",
     "title": "Mama hat gesagt",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2449009"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2449009",
+    "releaseYear": 2024,
+    "isrc": "DETX42400002"
   },
   {
     "rank": 22,
     "artist": "David Guetta / OneRepublic",
     "title": "I Don't Wanna Wait",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2441977"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2441977",
+    "releaseYear": 2024,
+    "isrc": "UKWLG2400013"
   },
   {
     "rank": 23,
     "artist": "Jaxomy / Agatino Romero / Raffaella Carrà",
     "title": "Pedro",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2438994"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2438994",
+    "releaseYear": 2024,
+    "isrc": "DEE862400427"
   },
   {
     "rank": 24,
     "artist": "Hozier",
     "title": "Too Sweet",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2438182"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2438182",
+    "releaseYear": 2024,
+    "isrc": "IEACJ2300335"
   },
   {
     "rank": 25,
     "artist": "Pashanim",
     "title": "Mittelmeer",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2453880"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2453880",
+    "releaseYear": 2024,
+    "isrc": "DECE72400931"
   },
   {
     "rank": 26,
     "artist": "Linkin Park",
     "title": "The Emptiness Machine",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2474139"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2474139",
+    "releaseYear": 2024,
+    "isrc": "USWB12403464"
   },
   {
     "rank": 27,
     "artist": "Tom Odell",
     "title": "Another Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1084143"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1084143",
+    "releaseYear": 2012,
+    "isrc": "GBARL1300107"
   },
   {
     "rank": 28,
     "artist": "Pashanim",
     "title": "Ms. Jackson",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2391478"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2391478",
+    "releaseYear": 2023,
+    "isrc": "DECE72302560"
   },
   {
     "rank": 29,
     "artist": "Billie Eilish",
     "title": "Birds Of A Feather",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2452332"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2452332",
+    "releaseYear": 2024,
+    "isrc": "USUM72401994"
   },
   {
     "rank": 30,
     "artist": "Eminem",
     "title": "Houdini",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2455786"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2455786",
+    "releaseYear": 2024,
+    "isrc": "USUG12403398"
   },
   {
     "rank": 31,
     "artist": "Finch x Tream",
     "title": "Liebe auf der Rückbank",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2376574"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2376574",
+    "releaseYear": 2023,
+    "isrc": "DEUM72307174"
   },
   {
     "rank": 32,
     "artist": "Myles Smith",
     "title": "Stargazing",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2450198"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2450198",
+    "releaseYear": 2024,
+    "isrc": "GBARL2400510"
   },
   {
     "rank": 33,
     "artist": "Miley Cyrus",
     "title": "Flowers",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2342105"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2342105",
+    "releaseYear": 2023,
+    "isrc": "USSM12209777"
   },
   {
     "rank": 34,
     "artist": "Nina Chuba",
     "title": "Wildberry Lillet",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2295203"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2295203",
+    "releaseYear": 2022,
+    "isrc": "DEE862201008"
   },
   {
     "rank": 35,
     "artist": "Dua Lipa",
     "title": "Houdini",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2407059"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2407059",
+    "releaseYear": 2023,
+    "isrc": "GBAHT2301246"
   },
   {
     "rank": 36,
     "artist": "Shaboozey",
     "title": "A Bar Song (Tipsy)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2445768"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2445768",
+    "releaseYear": 2024,
+    "isrc": "USUYG1541249"
   },
   {
     "rank": 37,
     "artist": "Kygo with Ava Max",
     "title": "Whatever",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2421261"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2421261",
+    "releaseYear": 2024,
+    "isrc": "USRC12302637"
   },
   {
     "rank": 38,
     "artist": "Adam Port, Stryv, Keinemusik, Orso & Malachiii",
     "title": "Move",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2458990"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2458990",
+    "releaseYear": 2024,
+    "isrc": "DEEC33501508"
   },
   {
     "rank": 39,
     "artist": "GReeeN",
     "title": "Panama",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2392623"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2392623",
+    "releaseYear": 2023,
+    "isrc": "DEZC62340830"
   },
   {
     "rank": 40,
     "artist": "Miksu / MacLoud / Makko",
     "title": "Nachts wach",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2290091"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2290091",
+    "releaseYear": 2022,
+    "isrc": "DEQ022291049"
   },
   {
     "rank": 41,
     "artist": "Kenya Grace",
     "title": "Strangers",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2392956"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2392956",
+    "releaseYear": 2023,
+    "isrc": "USWB12305048"
   },
   {
     "rank": 42,
     "artist": "Sampagne, Badchieff, Cro",
     "title": "Tempo",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2428700"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2428700",
+    "releaseYear": 2024,
+    "isrc": "DE1FB2400039"
   },
   {
     "rank": 43,
     "artist": "Luca-Dante Spadafora, Niklas Dee, Octavian",
     "title": "Mädchen auf dem Pferd",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2376314"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2376314",
+    "releaseYear": 2023,
+    "isrc": "CH7812350872"
   },
   {
     "rank": 44,
     "artist": "Taylor Swift feat. Post Malone",
     "title": "Fortnight",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2444842"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2444842",
+    "releaseYear": 2024,
+    "isrc": "USUG12401028"
   },
   {
     "rank": 45,
     "artist": "Zerb, Sofiya Nzau",
     "title": "Mwaki",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2408545"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2408545",
+    "releaseYear": 2023,
+    "isrc": "NLRD52339318"
   },
   {
     "rank": 46,
     "artist": "Ayliva",
     "title": "Hässlich",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2392018"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2392018",
+    "releaseYear": 2023,
+    "isrc": "DEA622301553"
   },
   {
     "rank": 47,
     "artist": "Alok, Mondello'G & Ceres feat. Tribbs",
     "title": "Let's Get Fkd Up",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2418762"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2418762",
+    "releaseYear": 2023,
+    "isrc": "DEE862301931"
   },
   {
     "rank": 48,
     "artist": "Mariah Carey",
     "title": "All I Want For Christmas Is You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8906"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8906",
+    "releaseYear": 1994,
+    "isrc": "USSM19400325"
   },
   {
     "rank": 49,
     "artist": "Wham!",
     "title": "Last Christmas",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1203"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1203",
+    "releaseYear": 1984,
+    "isrc": "GBBBM8400019"
   },
   {
     "rank": 50,
     "artist": "Creeds",
     "title": "Push Up",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2341485"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2341485",
+    "releaseYear": 2022,
+    "isrc": "DEE862300564"
   },
   {
     "rank": 51,
     "artist": "Zartmann & Ski Aggu",
     "title": "Wie du manchmal fehlst",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2455247"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2455247",
+    "releaseYear": 2024,
+    "isrc": "DE1FB2400145"
   },
   {
     "rank": 52,
     "artist": "Taylor Swift",
     "title": "Cruel Summer",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1898076"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1898076",
+    "releaseYear": 2019,
+    "isrc": "USUG11901472"
   },
   {
     "rank": 53,
     "artist": "Jack Harlow",
     "title": "Lovin On Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2407359"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2407359",
+    "releaseYear": 2023,
+    "isrc": "USAT22311371"
   },
   {
     "rank": 54,
     "artist": "Ayliva",
     "title": "Beifahrer",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2457936"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2457936",
+    "releaseYear": 2024,
+    "isrc": "DEA622401857"
   },
   {
     "rank": 55,
     "artist": "Yakary",
     "title": "Sonnenbank.mp3",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2409770"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2409770",
+    "releaseYear": 2023,
+    "isrc": "DGA0L2397076"
   },
   {
     "rank": 56,
     "artist": "Nina Chuba & Chapo102",
     "title": "Ich hass dich",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2309185"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2309185",
+    "releaseYear": 2022,
+    "isrc": "DEE862201571"
   },
   {
     "rank": 57,
     "artist": "David Guetta & Bebe Rexha",
     "title": "I'm Good (Blue)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2298378"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2298378",
+    "releaseYear": 2022,
+    "isrc": "UKWLG2200057"
   },
   {
     "rank": 58,
     "artist": "Disturbed",
     "title": "The Sound Of Silence (Cyril Remix)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2425625"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2425625",
+    "releaseYear": 2024,
+    "isrc": "USRE12400063"
   },
   {
     "rank": 59,
     "artist": "Travis Scott feat. Playboi Carti",
     "title": "Fe!n",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2386729"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2386729",
+    "releaseYear": 2023,
+    "isrc": "USSM12305010"
   },
   {
     "rank": 60,
     "artist": "Soffie",
     "title": "Für immer Frühling",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2425325"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2425325",
+    "releaseYear": 2024,
+    "isrc": "FR10S2495220"
   },
   {
     "rank": 61,
     "artist": "Ataypapi / Olexesh / Ilo 7araga",
     "title": "Pistoleta",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2445013"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2445013",
+    "releaseYear": 2024,
+    "isrc": "DEVY22400014"
   },
   {
     "rank": 62,
     "artist": "Hugel x Topic x Arash feat. Daecolm",
     "title": "I Adore You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2466254"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2466254",
+    "releaseYear": 2024,
+    "isrc": "DECE72401347"
   },
   {
     "rank": 63,
     "artist": "Apache 207",
     "title": "Miami",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2467394"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2467394",
+    "releaseYear": 2024,
+    "isrc": "DEKF22401026"
   },
   {
     "rank": 64,
     "artist": "Djo",
     "title": "End Of Beginning",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2307797"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2307797",
+    "releaseYear": 2022,
+    "isrc": "GBKPL2205058"
   },
   {
     "rank": 65,
     "artist": "Apache 207",
     "title": "Breaking Your Heart",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2360626"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2360626",
+    "releaseYear": 2023,
+    "isrc": "DEKF22300271"
   },
   {
     "rank": 66,
     "artist": "6PM Records / Ski Aggu / Haaland936 / Sira",
     "title": "Junge Baller",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2458564"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2458564",
+    "releaseYear": 2024,
+    "isrc": "DEKF22400779"
   },
   {
     "rank": 67,
     "artist": "Peter Schilling",
     "title": "Major Tom (völlig losgelöst)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-916"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-916",
+    "releaseYear": 1982,
+    "isrc": "DEA622100158"
   },
   {
     "rank": 68,
     "artist": "Chappell Roan",
     "title": "Good Luck, Babe!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2442156"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2442156",
+    "releaseYear": 2024,
+    "isrc": "USUG12401967"
   },
   {
     "rank": 69,
     "artist": "Berq",
     "title": "Rote Flaggen",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2390173"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2390173",
+    "releaseYear": 2023,
+    "isrc": "DECE72301636"
   },
   {
     "rank": 70,
     "artist": "Floyymenor x Cris MJ",
     "title": "Gata Only",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2432782"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2432782",
+    "releaseYear": 2024,
+    "isrc": "QZL382406049"
   },
   {
     "rank": 71,
     "artist": "Lady Gaga & Bruno Mars",
     "title": "Die With A Smile",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2469777"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2469777",
+    "releaseYear": 2024,
+    "isrc": "USUM72409273"
   },
   {
     "rank": 72,
     "artist": "Kati K x Finch",
     "title": "Erwischt",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2446690"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2446690",
+    "releaseYear": 2024,
+    "isrc": "DEA812300515"
   },
   {
     "rank": 73,
     "artist": "Amaru x Gringo Bamba",
     "title": "Blonde Chaya",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2400812"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2400812",
+    "releaseYear": 2022,
+    "isrc": "QZMEQ2204394"
   },
   {
     "rank": 74,
     "artist": "Ayliva",
     "title": "Nein!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2465524"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2465524",
+    "releaseYear": 2024,
+    "isrc": "DEA622402386"
   },
   {
     "rank": 75,
     "artist": "01099 - Gustav, Zachi",
     "title": "Küssen",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2438918"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2438918",
+    "releaseYear": 2024,
+    "isrc": "DE1GM2400042"
   },
   {
     "rank": 76,
     "artist": "Zartmann",
     "title": "Eehhhyyy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2461541"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2461541",
+    "releaseYear": 2024,
+    "isrc": "DE1FB2400169"
   },
   {
     "rank": 77,
     "artist": "Shakin' Stevens",
     "title": "Merry Christmas Everyone",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-9644"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-9644",
+    "releaseYear": 1985,
+    "isrc": "GBARL0801716"
   },
   {
     "rank": 78,
     "artist": "Luciano feat. Omah Lay",
     "title": "Another Vibe",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2428622"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2428622",
+    "releaseYear": 2024,
+    "isrc": "DECE72400058"
   },
   {
     "rank": 79,
     "artist": "Lost Frequencies & Tom Odell",
     "title": "Black Friday (Pretty Like The Sun)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2466239"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2466239",
+    "releaseYear": 2024,
+    "isrc": "USA2P2439321"
   },
   {
     "rank": 80,
     "artist": "Linkin Park",
     "title": "Heavy Is The Crown",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2477205"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2477205",
+    "releaseYear": 2024,
+    "isrc": "USWB12403466"
   },
   {
     "rank": 81,
     "artist": "Tommy Richman",
     "title": "Million Dollar Baby",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2448378"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2448378",
+    "releaseYear": 2024,
+    "isrc": "QM24S2402528"
   },
   {
     "rank": 82,
     "artist": "David Guetta / Anne-Marie / Coi Leray",
     "title": "Baby Don't Hurt Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2362215"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2362215",
+    "releaseYear": 2023,
+    "isrc": "UKWLG2300016"
   },
   {
     "rank": 83,
     "artist": "Kontra K",
     "title": "Summertime",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2388149"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2388149",
+    "releaseYear": 2023,
+    "isrc": "DE1D22200127"
   },
   {
     "rank": 84,
     "artist": "Twocolors, Safri Duo & Chris de Sarandy",
     "title": "Cynical",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2382553"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2382553",
+    "releaseYear": 2023,
+    "isrc": "DEUM72307092"
   },
   {
     "rank": 85,
     "artist": "Apache 207",
     "title": "Loser",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2431683"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2431683",
+    "releaseYear": 2024,
+    "isrc": "DEKF22400220"
   },
   {
     "rank": 86,
     "artist": "Nina Chuba",
     "title": "Mangos mit Chili",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2346909"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2346909",
+    "releaseYear": 2023,
+    "isrc": "DEE862201561"
   },
   {
     "rank": 87,
     "artist": "Ayliva",
     "title": "Lilien",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2471042"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2471042",
+    "releaseYear": 2024,
+    "isrc": "DEA622402561"
   },
   {
     "rank": 88,
     "artist": "6PM Records / Luciano / Hurts",
     "title": "Wonderful Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2418351"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2418351",
+    "releaseYear": 2023,
+    "isrc": "DEKF22301565"
   },
   {
     "rank": 89,
     "artist": "Journey",
     "title": "Don't Stop Believin'",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-469955"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-469955",
+    "releaseYear": 1981,
+    "isrc": "USSM18100116"
   },
   {
     "rank": 90,
     "artist": "Sia",
     "title": "Snowman",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1708003"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1708003",
+    "releaseYear": 2017,
+    "isrc": "USAT21704212"
   },
   {
     "rank": 91,
     "artist": "Chris Rea",
     "title": "Driving Home For Christmas",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7954"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7954",
+    "releaseYear": 1986,
+    "isrc": "GBAHS9904091"
   },
   {
     "rank": 92,
     "artist": "Sevdaliza, Pabllo Vittar & Yseult",
     "title": "Alibi",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2464785"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2464785",
+    "releaseYear": 2024,
+    "isrc": "NL47E2400004"
   },
   {
     "rank": 93,
     "artist": "Kelly Clarkson",
     "title": "Underneath The Tree",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1204994"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1204994",
+    "releaseYear": 2013,
+    "isrc": "GBCTA1300103"
   },
   {
     "rank": 94,
     "artist": "Dean Martin",
     "title": "Let It Snow! Let It Snow! Let It Snow!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-74526"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-74526",
+    "releaseYear": 1959,
+    "isrc": "USQX91301988"
   },
   {
     "rank": 95,
     "artist": "Lacazette",
     "title": "Lid",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2478764"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2478764",
+    "releaseYear": 2024,
+    "isrc": "DGA0L2443429"
   },
   {
     "rank": 96,
     "artist": "Apache 207",
     "title": "Roller",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1901271"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1901271",
+    "releaseYear": 2019,
+    "isrc": "DEQ321900164"
   },
   {
     "rank": 97,
     "artist": "Melanie Thornton",
     "title": "Wonderful Dream (Holidays Are Coming)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4969"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4969",
+    "releaseYear": 2001,
+    "isrc": "DEE860100979"
   },
   {
     "rank": 98,
     "artist": "Finch / SDP / Phil The Beat",
     "title": "Abenteuerland",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2460426"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2460426",
+    "releaseYear": 2024,
+    "isrc": "DETX42400011"
   },
   {
     "rank": 99,
     "artist": "Lord Huron feat. Phoebe Bridgers",
     "title": "The Night We Met",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1767523"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1767523",
+    "releaseYear": 2018,
+    "isrc": "US53Q1200148"
   },
   {
     "rank": 100,
     "artist": "David Kushner",
     "title": "Daylight",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2364969"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2364969",
+    "releaseYear": 2023,
+    "isrc": "QZXDB2300005"
   }
 ]

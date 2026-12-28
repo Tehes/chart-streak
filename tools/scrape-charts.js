@@ -1,5 +1,6 @@
 import { END_YEAR, START_YEAR } from "../config.js";
-import puppeteer from "npm:puppeteer-core";
+import puppeteer from "npm:puppeteer-core@24.35.0";
+import { validateList } from "./merge-charts.js";
 
 const chartsDirUrl = new URL("../data/charts/", import.meta.url);
 
@@ -67,6 +68,7 @@ async function scrapeYear(year) {
 				return results;
 			});
 
+			validateList(songs, year);
 			return songs;
 		} catch (error) {
 			console.error(
@@ -74,7 +76,7 @@ async function scrapeYear(year) {
 				error,
 			);
 			if (attempt === SCRAPE_RETRY_LIMIT) {
-				return []; // Gib ein leeres Array zurück, falls das Jahr fehlschlägt
+				throw error;
 			}
 			await wait(SCRAPE_RETRY_DELAY_MS);
 		} finally {
@@ -92,13 +94,9 @@ async function scrapeYear(year) {
 			}
 		}
 	}
-
-	return [];
 }
 
 async function scrapeAllYears() {
-	const allData = {};
-
 	await Deno.mkdir(chartsDirUrl, { recursive: true });
 
 	for (let year = START_YEAR; year <= END_YEAR; year++) {
@@ -111,14 +109,13 @@ async function scrapeAllYears() {
 		}
 
 		const yearData = await scrapeYear(year);
-		allData[year] = yearData;
 
 		// Speichere jedes Jahr separat als JSON-Datei
-		await Deno.writeTextFile(fileUrl, JSON.stringify(yearData, null, 2));
+		await Deno.writeTextFile(fileUrl, JSON.stringify(yearData, null, 2), { createNew: true });
 		console.log(`Saved data for ${year} to ${fileUrl}`);
 	}
 }
 
 if (import.meta.main) {
-	scrapeAllYears().catch(console.error);
+	await scrapeAllYears();
 }

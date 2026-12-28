@@ -3,600 +3,821 @@
     "rank": 1,
     "artist": "O-Zone",
     "title": "Dragostea din teï",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6101"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6101",
+    "releaseYear": 2003,
+    "isrc": "ROMSA0600487"
   },
   {
     "rank": 2,
     "artist": "De Randfichten",
     "title": "Lebt denn dr alte Holzmichl noch...?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17247"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17247",
+    "releaseYear": 2004,
+    "isrc": "DEA340400165"
   },
   {
     "rank": 3,
     "artist": "Usher feat. Lil' Jon & Ludacris",
     "title": "Yeah",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6042"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6042",
+    "releaseYear": 2004,
+    "isrc": "USAR10301423"
   },
   {
     "rank": 4,
     "artist": "Eamon",
     "title": "F**k It (I Don't Want You Back)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6078"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6078",
+    "releaseYear": 2003,
+    "isrc": "USJI10300480"
   },
   {
     "rank": 5,
     "artist": "Max",
     "title": "Can't Wait Until Tonight",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6043"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6043",
+    "releaseYear": 2004,
+    "isrc": "DEQ980400001"
   },
   {
     "rank": 6,
     "artist": "The Black Eyed Peas",
     "title": "Shut Up",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5892"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5892",
+    "releaseYear": 2003,
+    "isrc": "USIR10311895"
   },
   {
     "rank": 7,
     "artist": "Oomph!",
     "title": "Augen auf!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5981"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5981",
+    "releaseYear": 2004,
+    "isrc": "DEC760300223"
   },
   {
     "rank": 8,
     "artist": "Aventura",
     "title": "Obsesión",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5910"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5910",
+    "releaseYear": 2002,
+    "isrc": "GBGNN0300011",
+    "alternativeIsrcs": [
+      "US83W0500074"
+    ]
   },
   {
     "rank": 9,
     "artist": "Haiducii",
     "title": "Dragostea din tei",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6081"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6081",
+    "releaseYear": 2003,
+    "isrc": "ITB780300226"
   },
   {
     "rank": 10,
     "artist": "Mario Winans feat. Enya & P. Diddy",
     "title": "I Don't Wanna Know",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6106"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6106",
+    "releaseYear": 2004,
+    "isrc": "USBB40400040",
+    "alternativeIsrcs": [
+      "USBB40580069"
+    ]
   },
   {
     "rank": 11,
     "artist": "Juli",
     "title": "Perfekte Welle",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6343"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6343",
+    "releaseYear": 2004,
+    "isrc": "DEN120402022"
   },
   {
     "rank": 12,
     "artist": "Eric Prydz",
     "title": "Call On Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6325"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6325",
+    "releaseYear": 2004,
+    "isrc": "GBCEN0400130"
   },
   {
     "rank": 13,
     "artist": "Anastacia",
     "title": "Sick And Tired",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6214"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6214",
+    "releaseYear": 2004,
+    "isrc": "USSM10401046"
   },
   {
     "rank": 14,
     "artist": "Michael Andrews feat. Gary Jules",
     "title": "Mad World",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5960"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5960",
+    "releaseYear": 2001,
+    "isrc": "USER80100317"
   },
   {
     "rank": 15,
     "artist": "Limp Bizkit",
     "title": "Behind Blue Eyes",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5898"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5898",
+    "releaseYear": 2003,
+    "isrc": "USIR10312186"
   },
   {
     "rank": 16,
     "artist": "Bluelagoon",
     "title": "Break My Stride",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6259"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6259",
+    "releaseYear": 2004,
+    "isrc": "DEU220400020"
   },
   {
     "rank": 17,
     "artist": "Anastacia",
     "title": "Left Outside Alone",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6041"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6041",
+    "releaseYear": 2004,
+    "isrc": "USSM10400150"
   },
   {
     "rank": 18,
     "artist": "Stefan Raab feat. Spucky, Kork & Schrotty",
     "title": "Space-Taxi",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6208"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6208",
+    "releaseYear": 2004,
+    "isrc": "DEQ980400006"
   },
   {
     "rank": 19,
     "artist": "Kevin Lyttle",
     "title": "Turn Me On",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5955"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5955",
+    "releaseYear": 2003,
+    "isrc": "USAT20400415"
   },
   {
     "rank": 20,
     "artist": "Britney Spears",
     "title": "Everytime",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6121"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6121",
+    "releaseYear": 2003,
+    "isrc": "USJI10301010"
   },
   {
     "rank": 21,
     "artist": "Yvonne Catterfeld",
     "title": "Du hast mein Herz gebrochen",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5950"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5950",
+    "releaseYear": 2004,
+    "isrc": "DEC730300669"
   },
   {
     "rank": 22,
     "artist": "Sarah Connor feat. Natural",
     "title": "Just One Last Dance",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6024"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6024",
+    "releaseYear": 2004,
+    "isrc": "DEX570400002"
   },
   {
     "rank": 23,
     "artist": "Jamelia",
     "title": "Superstar",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5948"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5948",
+    "releaseYear": 2003,
+    "isrc": "GBAYE0202055"
   },
   {
     "rank": 24,
     "artist": "Hot Banditoz",
     "title": "Veo veo",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6216"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6216",
+    "releaseYear": 2004,
+    "isrc": "DEN120403309"
   },
   {
     "rank": 25,
     "artist": "Soul Control",
     "title": "Chocolate (Choco Choco)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6165"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6165",
+    "releaseYear": 2004,
+    "isrc": "DEH490400028",
+    "alternativeIsrcs": [
+      "DEA312007513"
+    ]
   },
   {
     "rank": 26,
     "artist": "Maroon 5",
     "title": "This Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6159"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6159",
+    "releaseYear": 2002,
+    "isrc": "USJAY0300080"
   },
   {
     "rank": 27,
     "artist": "D12",
     "title": "My Band",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6084"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6084",
+    "releaseYear": 2004,
+    "isrc": "USIR10400103"
   },
   {
     "rank": 28,
     "artist": "Nelly Furtado",
     "title": "Powerless (Say What You Want)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5995"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5995",
+    "releaseYear": 2003,
+    "isrc": "USDW10300628"
   },
   {
     "rank": 29,
     "artist": "Natasha Bedingfield",
     "title": "These Words",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6282"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6282",
+    "releaseYear": 2004,
+    "isrc": "GBARL0400683"
   },
   {
     "rank": 30,
     "artist": "3rd Wish feat. Baby Bash",
     "title": "Obsesión (Si es amor)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6255"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6255",
+    "releaseYear": 2004,
+    "isrc": "DEX920401101",
+    "alternativeIsrcs": [
+      "USUR10401212"
+    ]
   },
   {
     "rank": 31,
     "artist": "Rammstein",
     "title": "Amerika",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6275"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6275",
+    "releaseYear": 2004,
+    "isrc": "DEN120404987"
   },
   {
     "rank": 32,
     "artist": "Baby Bash",
     "title": "Suga Suga",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6069"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6069",
+    "releaseYear": 2003,
+    "isrc": "USUR10300765"
   },
   {
     "rank": 33,
     "artist": "Danzel",
     "title": "Pump It Up!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6270"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6270",
+    "releaseYear": 2003,
+    "isrc": "BEN580300254"
   },
   {
     "rank": 34,
     "artist": "Outkast",
     "title": "Hey Ya!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5837"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5837",
+    "releaseYear": 2003,
+    "isrc": "USAR10300924"
   },
   {
     "rank": 35,
     "artist": "Böhse Onkelz",
     "title": "Onkelz vs. Jesus",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6188"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6188",
+    "releaseYear": 2004,
+    "isrc": "DEA450401850"
   },
   {
     "rank": 36,
     "artist": "Kelis",
     "title": "Trick Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6146"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6146",
+    "releaseYear": 2003,
+    "isrc": "USAR10301288"
   },
   {
     "rank": 37,
     "artist": "Britney Spears",
     "title": "Toxic",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5986"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5986",
+    "releaseYear": 2003,
+    "isrc": "USJI10301005"
   },
   {
     "rank": 38,
     "artist": "Silbermond",
     "title": "Symphonie",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6303"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6303",
+    "releaseYear": 2004,
+    "isrc": "DEA810400356"
   },
   {
     "rank": 39,
     "artist": "Sarah Connor",
     "title": "Living To Love You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6352"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6352",
+    "releaseYear": 2004,
+    "isrc": "DEX570400039"
   },
   {
     "rank": 40,
     "artist": "Nightwish",
     "title": "Nemo",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6113"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6113",
+    "releaseYear": 2004,
+    "isrc": "DED830402091",
+    "alternativeIsrcs": [
+      "DED832001169"
+    ]
   },
   {
     "rank": 41,
     "artist": "Die Fantastischen Vier",
     "title": "Troy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6200"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6200",
+    "releaseYear": 2004,
+    "isrc": "DEE860400443"
   },
   {
     "rank": 42,
     "artist": "Evanescence",
     "title": "My Immortal",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5921"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5921",
+    "releaseYear": 2003,
+    "isrc": "USWU30300059"
   },
   {
     "rank": 43,
     "artist": "Blue",
     "title": "Breathe Easy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6062"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6062",
+    "releaseYear": 2003,
+    "isrc": "GBAAA0300923"
   },
   {
     "rank": 44,
     "artist": "Rosenstolz",
     "title": "Liebe ist alles",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-20889"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-20889",
+    "releaseYear": 2004,
+    "isrc": "DEN120307259"
   },
   {
     "rank": 45,
     "artist": "Alexander",
     "title": "Free Like The Wind",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5845"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5845",
+    "releaseYear": 2003,
+    "isrc": "DEC730300413"
   },
   {
     "rank": 46,
     "artist": "Seal",
     "title": "Love's Divine",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5777"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5777",
+    "releaseYear": 2003,
+    "isrc": "USWB10301480"
   },
   {
     "rank": 47,
     "artist": "The Black Eyed Peas",
     "title": "Hey Mama",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6067"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6067",
+    "releaseYear": 2003,
+    "isrc": "USIR10400015"
   },
   {
     "rank": 48,
     "artist": "Dschungel Stars",
     "title": "Ich bin ein Star - Holt mich hier raus",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5996"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5996",
+    "releaseYear": 2004,
+    "isrc": "DEN120400456"
   },
   {
     "rank": 49,
     "artist": "Paul van Dyk / Peter Heppner",
     "title": "Wir sind wir",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-45692"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-45692",
+    "releaseYear": 2004,
+    "isrc": "DEN120402926"
   },
   {
     "rank": 50,
     "artist": "Lil Jon & The East Side Boyz feat. Busta Rhymes, Elephant Man & Ying Yang Twins",
     "title": "Get Low",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5988"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5988",
+    "releaseYear": 2003,
+    "isrc": "USTV10300122"
   },
   {
     "rank": 51,
     "artist": "Sido",
     "title": "Mein Block",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-27673"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-27673",
+    "releaseYear": 2004,
+    "isrc": "DEQ020500858"
   },
   {
     "rank": 52,
     "artist": "Elli",
     "title": "This Is My Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6059"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6059",
+    "releaseYear": 2004,
+    "isrc": "DEC730400166"
   },
   {
     "rank": 53,
     "artist": "Natasha Thomas feat. Sugar Daddy",
     "title": "It's Over Now",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5993"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5993",
+    "releaseYear": 2003,
+    "isrc": "DEE860301059"
   },
   {
     "rank": 54,
     "artist": "Blue",
     "title": "Bubblin'",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6219"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6219",
+    "releaseYear": 2003,
+    "isrc": "GBAAA0400244"
   },
   {
     "rank": 55,
     "artist": "Rammstein",
     "title": "Mein Teil",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6228"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6228",
+    "releaseYear": 2004,
+    "isrc": "DEN120403889"
   },
   {
     "rank": 56,
     "artist": "Sarah Connor feat. Naturally 7",
     "title": "Music Is The Key",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5859"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5859",
+    "releaseYear": 2003,
+    "isrc": "DEE860300939",
+    "alternativeIsrcs": [
+      "DEE860300940"
+    ]
   },
   {
     "rank": 57,
     "artist": "Zeichen der Zeit",
     "title": "Du bist nicht allein",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5915"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5915",
+    "releaseYear": 2003,
+    "isrc": "DEE860301054"
   },
   {
     "rank": 58,
     "artist": "Novaspace",
     "title": "Beds Are Burning",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5977"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5977",
+    "releaseYear": 2003,
+    "isrc": "DEU220300073"
   },
   {
     "rank": 59,
     "artist": "Söhne Mannheims",
     "title": "Vielleicht",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6138"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6138",
+    "releaseYear": 2004,
+    "isrc": "DEP470400042"
   },
   {
     "rank": 60,
     "artist": "Nina Sky feat. Jabba",
     "title": "Move Ya Body",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6243"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6243",
+    "releaseYear": 2004,
+    "isrc": "USUR10400494"
   },
   {
     "rank": 61,
     "artist": "Vanilla Ninja",
     "title": "Tough Enough",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5980"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5980",
+    "releaseYear": 2003,
+    "isrc": "DEQ090300040"
   },
   {
     "rank": 62,
     "artist": "Destiny's Child",
     "title": "Lose My Breath",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6349"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6349",
+    "releaseYear": 2004,
+    "isrc": "USSM10412855"
   },
   {
     "rank": 63,
     "artist": "Silbermond",
     "title": "Durch die Nacht",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-39967"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-39967",
+    "releaseYear": 2004,
+    "isrc": "DEA810400346"
   },
   {
     "rank": 64,
     "artist": "Tupac feat. The Notorious B.I.G.",
     "title": "Runnin' (Dying To Live) [2003]",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5949"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5949",
+    "releaseYear": 2003,
+    "isrc": "USIR10312319"
   },
   {
     "rank": 65,
     "artist": "Vanilla Ninja",
     "title": "When The Indians Cry",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6267"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6267",
+    "releaseYear": 2004,
+    "isrc": "DEQ090400042"
   },
   {
     "rank": 66,
     "artist": "JoJo",
     "title": "Leave (Get Out)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6192"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6192",
+    "releaseYear": 2004,
+    "isrc": "USUYG1353158"
   },
   {
     "rank": 67,
     "artist": "Nelly Furtado",
     "title": "Força",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6186"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6186",
+    "releaseYear": 2003,
+    "isrc": "USDW10300651"
   },
   {
     "rank": 68,
     "artist": "Westlife",
     "title": "Mandy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5878"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5878",
+    "releaseYear": 2003,
+    "isrc": "GBARL0300731"
   },
   {
     "rank": 69,
     "artist": "Eminem",
     "title": "Just Lose It",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6345"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6345",
+    "releaseYear": 2004,
+    "isrc": "USIR10400682"
   },
   {
     "rank": 70,
     "artist": "Ana Johnsson",
     "title": "We Are",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6205"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6205",
+    "releaseYear": 2004,
+    "isrc": "DEE860400428"
   },
   {
     "rank": 71,
     "artist": "Nelly feat. Jaheim",
     "title": "My Place",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6260"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6260",
+    "releaseYear": 2004,
+    "isrc": "USUR10400516"
   },
   {
     "rank": 72,
     "artist": "Cassidy feat. R. Kelly",
     "title": "Hotel",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6148"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6148",
+    "releaseYear": 2003,
+    "isrc": "USJAY0400029"
   },
   {
     "rank": 73,
     "artist": "Rosenstolz",
     "title": "Willkommen",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-23704"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-23704",
+    "releaseYear": 2004,
+    "isrc": "DEN120307260"
   },
   {
     "rank": 74,
     "artist": "O-Zone",
     "title": "Despre tine",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6317"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6317",
+    "releaseYear": 2004,
+    "isrc": "ROMSA0600890"
   },
   {
     "rank": 75,
     "artist": "Hoobastank",
     "title": "The Reason",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6173"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6173",
+    "releaseYear": 2003,
+    "isrc": "USIR20300627"
   },
   {
     "rank": 76,
     "artist": "Christina Aguilera feat. Missy Elliott",
     "title": "Car Wash",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6334"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6334",
+    "releaseYear": 2004,
+    "isrc": "USUG10400312"
   },
   {
     "rank": 77,
     "artist": "J-Kwon",
     "title": "Tipsy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-21538"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-21538",
+    "releaseYear": 2003,
+    "isrc": "USAR10301218"
   },
   {
     "rank": 78,
     "artist": "No Doubt",
     "title": "It's My Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5883"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5883",
+    "releaseYear": 2003,
+    "isrc": "USIR10312339"
   },
   {
     "rank": 79,
     "artist": "Depeche Mode",
     "title": "Enjoy The Silence 04",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6330"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6330",
+    "releaseYear": 2004,
+    "isrc": "GBAJH0401757"
   },
   {
     "rank": 80,
     "artist": "Usher",
     "title": "Burn",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6198"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6198",
+    "releaseYear": 2004,
+    "isrc": "USAR10301434"
   },
   {
     "rank": 81,
     "artist": "Shania Twain with Mark McGrath",
     "title": "Party For Two",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6335"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6335",
+    "releaseYear": 2004,
+    "isrc": "USMR10400175"
   },
   {
     "rank": 82,
     "artist": "Wir sind Helden",
     "title": "Denkmal",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14462"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14462",
+    "releaseYear": 2002,
+    "isrc": "DEP240200023"
   },
   {
     "rank": 83,
     "artist": "Groove Coverage",
     "title": "Poison",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7124"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7124",
+    "releaseYear": 2003,
+    "isrc": "DEF910300017"
   },
   {
     "rank": 84,
     "artist": "Ciara feat. Petey Pablo",
     "title": "Goodies",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6329"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6329",
+    "releaseYear": 2004,
+    "isrc": "USLF20400041"
   },
   {
     "rank": 85,
     "artist": "Alexander",
     "title": "Behind The Sun",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6013"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6013",
+    "releaseYear": 2004,
+    "isrc": "DEC730400096",
+    "alternativeIsrcs": [
+      "DEC730400398"
+    ]
   },
   {
     "rank": 86,
     "artist": "Raptile feat. Valezka",
     "title": "Da Unbeatables",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-42691"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-42691",
+    "releaseYear": 2004,
+    "isrc": "DEA810400897"
   },
   {
     "rank": 87,
     "artist": "Oomph! feat. L'Âme Immortelle",
     "title": "Brennende Liebe",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6126"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6126",
+    "releaseYear": 2004,
+    "isrc": "DEC760400059"
   },
   {
     "rank": 88,
     "artist": "Sugababes",
     "title": "Too Lost In You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5943"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5943",
+    "releaseYear": 2003,
+    "isrc": "GBAAN0300488"
   },
   {
     "rank": 89,
     "artist": "Preluders",
     "title": "Everyday Girl",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5876"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5876",
+    "releaseYear": 2003,
+    "isrc": "DEN120306262"
   },
   {
     "rank": 90,
     "artist": "Mousse T. with Roachford",
     "title": "Pop Muzak",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6263"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6263",
+    "releaseYear": 2004,
+    "isrc": "DEP080100088"
   },
   {
     "rank": 91,
     "artist": "Lionel Richie",
     "title": "Just For You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6029"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6029",
+    "releaseYear": 2004,
+    "isrc": "USIR20400088"
   },
   {
     "rank": 92,
     "artist": "Usher & Alicia Keys",
     "title": "My Boo",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6326"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6326",
+    "releaseYear": 2004,
+    "isrc": "USAR10400887"
   },
   {
     "rank": 93,
     "artist": "Overground",
     "title": "Der letzte Stern",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6026"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6026",
+    "releaseYear": 2004,
+    "isrc": "DEN120400364"
   },
   {
     "rank": 94,
     "artist": "Enrique Iglesias feat. Kelis",
     "title": "Not In Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6035"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6035",
+    "releaseYear": 2003,
+    "isrc": "USIR10400024"
   },
   {
     "rank": 95,
     "artist": "Novaspace",
     "title": "Dancing With Tears In My Eyes 2004",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6351"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6351",
+    "releaseYear": 2003,
+    "isrc": "DEU220300005"
   },
   {
     "rank": 96,
     "artist": "Avril Lavigne",
     "title": "My Happy Ending",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6230"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6230",
+    "releaseYear": 2004,
+    "isrc": "USAR10400486"
   },
   {
     "rank": 97,
     "artist": "Lukas Hilbert",
     "title": "Was ich an dir mag",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6367"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6367",
+    "releaseYear": 2004,
+    "isrc": "DEZ150400005"
   },
   {
     "rank": 98,
     "artist": "Robbie Williams",
     "title": "Radio",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6306"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6306",
+    "releaseYear": 2004,
+    "isrc": "GBFFG0400018"
   },
   {
     "rank": 99,
     "artist": "D12",
     "title": "How Come",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6221"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6221",
+    "releaseYear": 2004,
+    "isrc": "USIR10400124"
   },
   {
     "rank": 100,
     "artist": "Die Toten Hosen",
     "title": "Ich bin die Sehnsucht in dir",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6272"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6272",
+    "releaseYear": 2004,
+    "isrc": "DEF240401970"
   }
 ]

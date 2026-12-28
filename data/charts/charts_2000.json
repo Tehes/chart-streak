@@ -3,600 +3,845 @@
     "rank": 1,
     "artist": "Anton feat. DJ Ötzi",
     "title": "Anton aus Tirol",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4184"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4184",
+    "releaseYear": 1999,
+    "isrc": "ATHE51082020"
   },
   {
     "rank": 2,
     "artist": "Rednex",
     "title": "The Spirit Of The Hawk",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4400"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4400",
+    "releaseYear": 2000,
+    "isrc": "GBAHK0000142",
+    "alternativeIsrcs": [
+      "GBMJG1712578"
+    ]
   },
   {
     "rank": 3,
     "artist": "ATC",
     "title": "Around The World (La La La La La)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4329"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4329",
+    "releaseYear": 2000,
+    "isrc": "DEP810000008"
   },
   {
     "rank": 4,
     "artist": "Bomfunk MCs",
     "title": "Freestyler",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4249"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4249",
+    "releaseYear": 1999,
+    "isrc": "FISME9900023"
   },
   {
     "rank": 5,
     "artist": "Bon Jovi",
     "title": "It's My Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4271"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4271",
+    "releaseYear": 2000,
+    "isrc": "USIR20000145"
   },
   {
     "rank": 6,
     "artist": "Zlatko",
     "title": "Ich vermiss' dich... (wie die Hölle)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4272"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4272",
+    "releaseYear": 2000,
+    "isrc": "DEC730000180"
   },
   {
     "rank": 7,
     "artist": "Santana feat. The Product G&B",
     "title": "Maria Maria",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4178"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4178",
+    "releaseYear": 1999,
+    "isrc": "USAR19900035"
   },
   {
     "rank": 8,
     "artist": "Zlatko & Jürgen",
     "title": "Großer Bruder",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4336"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4336",
+    "releaseYear": 2000,
+    "isrc": "DEC760000287"
   },
   {
     "rank": 9,
     "artist": "Ayman",
     "title": "Mein Stern",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4144"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4144",
+    "releaseYear": 1999,
+    "isrc": "DEPI82101694"
   },
   {
     "rank": 10,
     "artist": "Britney Spears",
     "title": "Lucky",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4394"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4394",
+    "releaseYear": 2000,
+    "isrc": "USJI10000148"
   },
   {
     "rank": 11,
     "artist": "French Affair",
     "title": "My Heart Goes Boom (La Di Da Da)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4145"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4145",
+    "releaseYear": 1999,
+    "isrc": "DEX051000112"
   },
   {
     "rank": 12,
     "artist": "Die 3. Generation",
     "title": "Leb!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4260"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4260",
+    "releaseYear": 2000,
+    "isrc": "DER541100217"
   },
   {
     "rank": 13,
     "artist": "Reamonn",
     "title": "Supergirl",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4300"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4300",
+    "releaseYear": 2000,
+    "isrc": "DEG120000971",
+    "alternativeIsrcs": [
+      "DEG120000973"
+    ]
   },
   {
     "rank": 14,
     "artist": "Melanie C",
     "title": "I Turn To You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4395"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4395",
+    "releaseYear": 1999,
+    "isrc": "GBAAA0000498"
   },
   {
     "rank": 15,
     "artist": "Britney Spears",
     "title": "Oops!... I Did It Again",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4259"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4259",
+    "releaseYear": 2000,
+    "isrc": "USJI10000100"
   },
   {
     "rank": 16,
     "artist": "Madonna",
     "title": "American Pie",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4177"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4177",
+    "releaseYear": 2000,
+    "isrc": "USWB19904349"
   },
   {
     "rank": 17,
     "artist": "Vengaboys",
     "title": "Shalala Lala",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4166"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4166",
+    "releaseYear": 2000,
+    "isrc": "NLC522011165"
   },
   {
     "rank": 18,
     "artist": "Gigi D'Agostino",
     "title": "Bla Bla Bla",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4223"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4223",
+    "releaseYear": 1999,
+    "isrc": "DEA319903669"
   },
   {
     "rank": 19,
     "artist": "HIM",
     "title": "Join Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4094"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4094",
+    "releaseYear": 1999,
+    "isrc": "FIBAR9900299"
   },
   {
     "rank": 20,
-    "artist": "Metallica",
-    "title": "Metallica with Michael Kamen conducting the San Francisco Symphony Orchestra",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4073"
+    "artist": "Metallica with Michael Kamen conducting the San Francisco Symphony Orchestra",
+    "title": "Nothing Else Matters",
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4073",
+    "releaseYear": 1999,
+    "isrc": "GBAMC9900015"
   },
   {
     "rank": 21,
     "artist": "Orange Blue",
     "title": "She's Got That Light",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4323"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4323",
+    "releaseYear": 2000,
+    "isrc": "DEH840000056"
   },
   {
     "rank": 22,
     "artist": "Sonique",
     "title": "It Feels So Good",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4319"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4319",
+    "releaseYear": 1998,
+    "isrc": "USUR10000051"
   },
   {
     "rank": 23,
     "artist": "Gigi D'Agostino",
     "title": "The Riddle",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4290"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4290",
+    "releaseYear": 1999,
+    "isrc": "DEA310001521"
   },
   {
     "rank": 24,
     "artist": "Melanie C feat. Lisa \"Left Eye\" Lopes",
     "title": "Never Be The Same Again",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4227"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4227",
+    "releaseYear": 1999,
+    "isrc": "GBAAA0000038"
   },
   {
     "rank": 25,
     "artist": "The Underdog Project",
     "title": "Summer Jam",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4413"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4413",
+    "releaseYear": 2000,
+    "isrc": "DEN060000101"
   },
   {
     "rank": 26,
     "artist": "Moby",
     "title": "Why Does My Heart Feel So Bad?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4061"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4061",
+    "releaseYear": 1999,
+    "isrc": "GBAJH9900450",
+    "alternativeIsrcs": [
+      "GBAJH0602034"
+    ]
   },
   {
     "rank": 27,
     "artist": "Stefan Raab",
     "title": "Maschen-Draht-Zaun",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4058"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4058",
+    "releaseYear": 1999,
+    "isrc": "DEQ989900069"
   },
   {
     "rank": 28,
     "artist": "Tom Jones and Mousse T.",
     "title": "Sex Bomb",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4124"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4124",
+    "releaseYear": 1999,
+    "isrc": "GBBRL9970040"
   },
   {
     "rank": 29,
     "artist": "R. Kelly",
     "title": "If I Could Turn Back The Hands Of Time",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4037"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4037",
+    "releaseYear": 1998,
+    "isrc": "USJI19810688"
   },
   {
     "rank": 30,
     "artist": "Madonna",
     "title": "Music",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4409"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4409",
+    "releaseYear": 2000,
+    "isrc": "USWB10002371"
   },
   {
     "rank": 31,
     "artist": "Eiffel 65",
     "title": "Move Your Body",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4060"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4060",
+    "releaseYear": 1999,
+    "isrc": "ITT019910203"
   },
   {
     "rank": 32,
     "artist": "Sting feat. Cheb Mami",
     "title": "Desert Rose",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4132"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4132",
+    "releaseYear": 1999,
+    "isrc": "USIR19902517"
   },
   {
     "rank": 33,
     "artist": "Jan Delay a. k. a. Eissfeldt feat. Dennis Dubplate / Absolute Beginner",
     "title": "Irgendwie, irgendwo, irgendwann",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4057"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4057",
+    "releaseYear": 1999,
+    "isrc": "DEC649900080"
   },
   {
     "rank": 34,
     "artist": "Söhne Mannheims",
     "title": "Geh davon aus...",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4479"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4479",
+    "releaseYear": 2000,
+    "isrc": "DEP470000008"
   },
   {
     "rank": 35,
     "artist": "Band ohne Namen",
     "title": "Take My Heart",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4264"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4264",
+    "releaseYear": 2000,
+    "isrc": "DEE860000279"
   },
   {
     "rank": 36,
     "artist": "Britney Spears",
     "title": "Born To Make You Happy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4065"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4065",
+    "releaseYear": 1999,
+    "isrc": "USJI19910818",
+    "alternativeIsrcs": [
+      "USJI10900627"
+    ]
   },
   {
     "rank": 37,
     "artist": "Anastacia",
     "title": "I'm Outta Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4279"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4279",
+    "releaseYear": 1999,
+    "isrc": "USSM19921724"
   },
   {
     "rank": 38,
     "artist": "Darude",
     "title": "Sandstorm",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4421"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4421",
+    "releaseYear": 1999,
+    "isrc": "FISGC9900001"
   },
   {
     "rank": 39,
     "artist": "Limp Bizkit",
     "title": "Take A Look Around",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4348"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4348",
+    "releaseYear": 1999,
+    "isrc": "USIR10000604"
   },
   {
     "rank": 40,
     "artist": "Aaliyah",
     "title": "Try Again",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4311"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4311",
+    "releaseYear": 2000,
+    "isrc": "USVI20000713",
+    "alternativeIsrcs": [
+      "USUYG1353113"
+    ]
   },
   {
     "rank": 41,
     "artist": "ATC",
     "title": "My Heart Beats Like A Drum (Dam Dam Dam)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4435"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4435",
+    "releaseYear": 2000,
+    "isrc": "DEP810000025"
   },
   {
     "rank": 42,
     "artist": "Mauro Picotto",
     "title": "Komodo",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4401"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4401",
+    "releaseYear": 2000,
+    "isrc": "DEA310908820"
   },
   {
     "rank": 43,
     "artist": "Whitney Houston & Enrique Iglesias",
     "title": "Could I Have This Kiss Forever",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4426"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4426",
+    "releaseYear": 1999,
+    "isrc": "USIR10000894"
   },
   {
     "rank": 44,
     "artist": "Eminem",
     "title": "The Real Slim Shady",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4325"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4325",
+    "releaseYear": 2000,
+    "isrc": "USIR10000448"
   },
   {
     "rank": 45,
     "artist": "Christian",
     "title": "Es ist geil ein Arschloch zu sein",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4530"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4530",
+    "releaseYear": 2000,
+    "isrc": "DEC730000426"
   },
   {
     "rank": 46,
     "artist": "Backstreet Boys",
     "title": "Shape Of My Heart",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4486"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4486",
+    "releaseYear": 2000,
+    "isrc": "USJI10000536"
   },
   {
     "rank": 47,
     "artist": "Papa Roach",
     "title": "Last Resort",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4499"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4499",
+    "releaseYear": 2000,
+    "isrc": "USDW10021712"
   },
   {
     "rank": 48,
     "artist": "Das Bo",
     "title": "Türlich, türlich (sicher, Dicker)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4402"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4402",
+    "releaseYear": 2000,
+    "isrc": "DEZN32100024"
   },
   {
     "rank": 49,
     "artist": "Highland",
     "title": "Bella stella",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4139"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4139",
+    "releaseYear": 1999,
+    "isrc": "DEA619961190",
+    "alternativeIsrcs": [
+      "DEPI82101955"
+    ]
   },
   {
     "rank": 50,
     "artist": "*N Sync",
     "title": "Bye Bye Bye",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4176"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4176",
+    "releaseYear": 2000,
+    "isrc": "USJI10000001"
   },
   {
     "rank": 51,
     "artist": "Olsen Brothers",
     "title": "Fly On The Wings Of Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4299"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4299",
+    "releaseYear": 2000,
+    "isrc": "DKABA1100240"
   },
   {
     "rank": 52,
     "artist": "Modjo",
     "title": "Lady (Hear Me Tonight)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4396"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4396",
+    "releaseYear": 2000,
+    "isrc": "FR69T0080040",
+    "alternativeIsrcs": [
+      "FR9W10100535"
+    ]
   },
   {
     "rank": 53,
     "artist": "Vanessa Amorosi",
     "title": "Absolutely Everybody",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4443"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4443",
+    "releaseYear": 1999,
+    "isrc": "AUV401421264"
   },
   {
     "rank": 54,
     "artist": "Gigi D'Agostino",
     "title": "La passion",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4521"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4521",
+    "releaseYear": 1999,
+    "isrc": "DEA310004833"
   },
   {
     "rank": 55,
     "artist": "A*Teens",
     "title": "Super Trouper",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4140"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4140",
+    "releaseYear": 1999,
+    "isrc": "SEBKA9906030"
   },
   {
     "rank": 56,
     "artist": "Backstreet Boys",
     "title": "Show Me The Meaning Of Being Lonely",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4138"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4138",
+    "releaseYear": 1999,
+    "isrc": "USJI19910621"
   },
   {
     "rank": 57,
     "artist": "Manu Chao avec Anouk",
     "title": "Bongo Bong - Je ne t'aime plus",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4244"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4244",
+    "releaseYear": 1998,
+    "isrc": "FRZ189800013"
   },
   {
     "rank": 58,
     "artist": "Five + Queen",
     "title": "We Will Rock You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4379"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4379",
+    "releaseYear": 1999,
+    "isrc": "GBARL0000055"
   },
   {
     "rank": 59,
     "artist": "Ronan Keating",
     "title": "Life Is A Rollercoaster",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4385"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4385",
+    "releaseYear": 2000,
+    "isrc": "GBAKW0000104"
   },
   {
     "rank": 60,
     "artist": "DJ Ötzi",
     "title": "Hey Baby (uhh, ahh)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7635"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7635",
+    "releaseYear": 2000,
+    "isrc": "ATHE51081010"
   },
   {
     "rank": 61,
     "artist": "Jeanette",
     "title": "Go Back...",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4518"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4518",
+    "releaseYear": 2000,
+    "isrc": "DEN120002396"
   },
   {
     "rank": 62,
     "artist": "Böhse Onkelz",
     "title": "Dunkler Ort",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4153"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4153",
+    "releaseYear": 1999,
+    "isrc": "DEG120000931"
   },
   {
     "rank": 63,
     "artist": "Tic Tac Toe",
     "title": "Isch liebe disch",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4420"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4420",
+    "releaseYear": 2000,
+    "isrc": "DEAF71252067"
   },
   {
     "rank": 64,
     "artist": "Jennifer Lopez",
     "title": "Let's Get Loud",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4326"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4326",
+    "releaseYear": 1999,
+    "isrc": "USSM19900597"
   },
   {
     "rank": 65,
     "artist": "S Club 7",
     "title": "Bring It All Back",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4161"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4161",
+    "releaseYear": 1999,
+    "isrc": "GBCVL9900001"
   },
   {
     "rank": 66,
     "artist": "Die Ärzte",
     "title": "Wie es geht",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4411"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4411",
+    "releaseYear": 2000,
+    "isrc": "DECE70600015"
   },
   {
     "rank": 67,
     "artist": "Deichkind feat. Nina",
     "title": "Bon voyage",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4328"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4328",
+    "releaseYear": 2000,
+    "isrc": "DEA620000141"
   },
   {
     "rank": 68,
     "artist": "Prezioso feat. Marvin",
     "title": "Tell Me Why",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4063"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4063",
+    "releaseYear": 1999,
+    "isrc": "DEA310908369"
   },
   {
     "rank": 69,
     "artist": "Paffendorf",
     "title": "Where Are You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4175"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4175",
+    "releaseYear": 1999,
+    "isrc": "DEH849900815"
   },
   {
     "rank": 70,
     "artist": "Echt",
     "title": "Weinst du",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4125"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4125",
+    "releaseYear": 1999,
+    "isrc": "DEL069900230",
+    "alternativeIsrcs": [
+      "DEL060001411"
+    ]
   },
   {
     "rank": 71,
     "artist": "Blink 182",
     "title": "All The Small Things",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4186"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4186",
+    "releaseYear": 1999,
+    "isrc": "USMC19959123"
   },
   {
     "rank": 72,
     "artist": "Alex [Big Brother]",
     "title": "Ich will nur dich",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4324"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4324",
+    "releaseYear": 2000,
+    "isrc": "DEN120001261"
   },
   {
     "rank": 73,
     "artist": "Echt",
     "title": "Junimond",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4346"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4346",
+    "releaseYear": 2000,
+    "isrc": "DEL060001600",
+    "alternativeIsrcs": [
+      "DE1060001600"
+    ]
   },
   {
     "rank": 74,
     "artist": "Marque",
     "title": "One To Make Her Happy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4288"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4288",
+    "releaseYear": 2000,
+    "isrc": "DEH840000025"
   },
   {
     "rank": 75,
     "artist": "Stefan Raab feat. DJ Bundeskanzler",
     "title": "Ho mir ma ne Flasche Bier (Schluck, Schluck, Schluck)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4475"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4475",
+    "releaseYear": 2000,
+    "isrc": "DEQ980000116"
   },
   {
     "rank": 76,
     "artist": "Die Toten Hosen",
     "title": "Bayern",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4246"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4246",
+    "releaseYear": 1999,
+    "isrc": "DEF240712362"
   },
   {
     "rank": 77,
     "artist": "Stefan Raab",
     "title": "Wadde hadde dudde da?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4289"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4289",
+    "releaseYear": 2000,
+    "isrc": "DEH280000002",
+    "alternativeIsrcs": [
+      "DEQ980000078"
+    ]
   },
   {
     "rank": 78,
     "artist": "Robbie Williams",
     "title": "Rock DJ",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4384"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4384",
+    "releaseYear": 2000,
+    "isrc": "GBAYK0000160"
   },
   {
     "rank": 79,
     "artist": "Gigi D'Agostino",
     "title": "Another Way",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4403"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4403",
+    "releaseYear": 1999,
+    "isrc": "DEA310001549"
   },
   {
     "rank": 80,
     "artist": "Macy Gray",
     "title": "I Try",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4113"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4113",
+    "releaseYear": 1999,
+    "isrc": "USSM19900346"
   },
   {
     "rank": 81,
     "artist": "Hypetraxx",
     "title": "The Darkside",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4239"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4239",
+    "releaseYear": 2000,
+    "isrc": "DEG549903450",
+    "alternativeIsrcs": [
+      "DEAF75103702"
+    ]
   },
   {
     "rank": 82,
     "artist": "Loona",
     "title": "Latino Lover",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4345"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4345",
+    "releaseYear": 2000,
+    "isrc": "DEPI82116567"
   },
   {
     "rank": 83,
     "artist": "Céline Dion",
     "title": "That's The Way It Is",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4043"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4043",
+    "releaseYear": 1999,
+    "isrc": "CAC229900134"
   },
   {
     "rank": 84,
     "artist": "Toploader",
     "title": "Dancing In The Moonlight",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4429"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4429",
+    "releaseYear": 1999,
+    "isrc": "GBBBL9902165"
   },
   {
     "rank": 85,
     "artist": "H-Blockx vs. Dr. Ring-Ding",
     "title": "Ring Of Fire",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4276"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4276",
+    "releaseYear": 2000,
+    "isrc": "DEE860000156"
   },
   {
     "rank": 86,
     "artist": "Lionel Richie",
     "title": "Angel",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4467"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4467",
+    "releaseYear": 2000,
+    "isrc": "USIR20000458"
   },
   {
     "rank": 87,
     "artist": "Marc Anthony",
     "title": "You Sang To Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4269"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4269",
+    "releaseYear": 1999,
+    "isrc": "USSM19904020"
   },
   {
     "rank": 88,
     "artist": "Music Instructor feat. Dean",
     "title": "Super Fly (Upper MC)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4431"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4431",
+    "releaseYear": 2000,
+    "isrc": "DEPI82103401"
   },
   {
     "rank": 89,
     "artist": "Thomas D",
     "title": "Liebesbrief",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4174"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4174",
+    "releaseYear": 1999,
+    "isrc": "DEE869901361"
   },
   {
     "rank": 90,
     "artist": "Die 3. Generation",
     "title": "Ich will, dass du mich liebst",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4491"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4491",
+    "releaseYear": 1999,
+    "isrc": "DEC760000404",
+    "alternativeIsrcs": [
+      "DER541700208"
+    ]
   },
   {
     "rank": 91,
     "artist": "Anton feat. DJ Ötzi",
     "title": "Gemma Bier trinken...",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4327"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4327",
+    "releaseYear": 2000,
+    "isrc": "ATHE51082030"
   },
   {
     "rank": 92,
     "artist": "Sisqó",
     "title": "Thong Song",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4283"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4283",
+    "releaseYear": 1999,
+    "isrc": "USDJ20010127",
+    "alternativeIsrcs": [
+      "USUM70502669"
+    ]
   },
   {
     "rank": 93,
     "artist": "Berger",
     "title": "Zeig mir dein Gesicht",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4494"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4494",
+    "releaseYear": 2000,
+    "isrc": "DEC760000400"
   },
   {
     "rank": 94,
     "artist": "Ayman",
     "title": "Nur eine Nacht",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4360"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4360",
+    "releaseYear": 2000,
+    "isrc": "DEPI82107584"
   },
   {
     "rank": 95,
     "artist": "DJ Tomekk feat. GZA, Curse, Prodigal Sunn & Stieber Twins",
     "title": "Ich lebe für Hip Hop",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4359"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4359",
+    "releaseYear": 2000,
+    "isrc": "DED120000065",
+    "alternativeIsrcs": [
+      "DEQU31200009"
+    ]
   },
   {
     "rank": 96,
     "artist": "Lara Fabian",
     "title": "I Will Love Again",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4214"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4214",
+    "releaseYear": 1999,
+    "isrc": "USSM10000210"
   },
   {
     "rank": 97,
     "artist": "Aqua",
     "title": "Cartoon Heroes",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4150"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4150",
+    "releaseYear": 2000,
+    "isrc": "DKBKA0000101"
   },
   {
     "rank": 98,
     "artist": "Gabrielle",
     "title": "Rise",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4147"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4147",
+    "releaseYear": 1999,
+    "isrc": "GBARA9900030"
   },
   {
     "rank": 99,
     "artist": "R. Kelly",
     "title": "I Wish",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4465"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4465",
+    "releaseYear": 2000,
+    "isrc": "USJI10000412"
   },
   {
     "rank": 100,
     "artist": "Laura",
     "title": "Immer wieder",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4048"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4048",
+    "releaseYear": 1999,
+    "isrc": "DEA619962030",
+    "alternativeIsrcs": [
+      "DEA619962036"
+    ]
   }
 ]

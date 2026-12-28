@@ -6,7 +6,9 @@ import { initServiceWorker } from "./service-worker-registration.js";
 async function fetchData(filePath) {
 	try {
 		const response = await fetch(filePath);
-		if (!response.ok) throw new Error(`Failed to fetch: ${response.status}`);
+		if (!response.ok) {
+			throw new Error(`Failed to fetch: ${response.status}`);
+		}
 		return await response.json();
 	} catch (error) {
 		console.error("Error loading charts data:", error);
@@ -27,8 +29,9 @@ let currentSong;
 let scrollTimeout;
 let lastActiveSong;
 const addLockDurationMs = 250;
-const deezerTrackProxyUrl = "https://chart-streak.tehes.workers.dev/deezer-track/";
-const deezerPlaybackCache = new Map();
+const apiOrigin = location.origin === "http://127.0.0.1:5500"
+	? "http://127.0.0.1:8787"
+	: "https://chart-streak.tehes.workers.dev";
 let isAddLocked = false;
 let isSongLoading = false;
 const highscoreKey = "chart-streak-highscore";
@@ -67,71 +70,75 @@ function getRandomChartEntries(charts) {
 	return randomEntries;
 }
 
-async function getDeezerPlaybackId(song) {
-	const deezerID = song.deezer.deezerID;
-
-	if (deezerPlaybackCache.has(deezerID)) {
-		return deezerPlaybackCache.get(deezerID);
-	}
-
-	try {
-		const params = new URLSearchParams({ artist: song.artist, title: song.title });
-		const response = await fetch(`${deezerTrackProxyUrl}${deezerID}?${params}`);
-		if (!response.ok) {
-			console.warn(`Failed to check Deezer track ${deezerID}: ${response.status}`);
-			return deezerID;
-		}
-
-		const track = await response.json();
-		let playbackId = deezerID;
-		if (track.readable === false) {
-			const replacementId = Number(track.replacementId);
-			playbackId = Number.isSafeInteger(replacementId) && replacementId > 0
-				? replacementId
-				: null;
-		}
-		if (playbackId === null) {
-			globalThis.umami?.track("chartStreak", {
-				songID: deezerID,
-				year: song.year,
-			});
-		}
-
-		deezerPlaybackCache.set(deezerID, playbackId);
-		return playbackId;
-	} catch (error) {
-		console.warn(`Failed to check Deezer track ${deezerID}:`, error);
-		return deezerID;
-	}
-}
-
 async function getNextReadableSong() {
-	while (randomChartEntries.length > 0) {
-		const song = randomChartEntries.shift();
-		const playbackId = await getDeezerPlaybackId(song);
-		if (playbackId !== null) {
-			song.playbackId = playbackId;
-			return song;
+	while (randomChartEntries.length) {
+		const song = randomChartEntries[0];
+		const url = new URL(`${apiOrigin}/recording/${song.isrc}`);
+		url.searchParams.set("artist", song.artist);
+		url.searchParams.set("title", song.title);
+		const alternatives = song.alternativeIsrcs ?? [];
+		for (const code of alternatives) {
+			url.searchParams.append("alternative", code);
 		}
-
-		console.warn(`Skipping unavailable Deezer track ${song.deezer.deezerID}.`);
+		const response = await fetch(url);
+		if (!response.ok) {
+			throw new Error(`Recording lookup failed: ${response.status}`);
+		}
+		const track = await response.json();
+		if (track.unavailable === true) {
+			randomChartEntries.shift();
+			continue;
+		}
+		if (![song.isrc, ...alternatives].includes(track.isrc) ||
+			!/^\d+$/.test(track.id) || !track.cover?.startsWith("https://")) {
+			throw new Error("Invalid recording response");
+		}
+		randomChartEntries.shift();
+		return { ...song, playbackId: track.id, cover: track.cover };
 	}
-
 	return null;
 }
 
-async function loadNextCurrentSong() {
+async function loadNextCurrentSong(start = false, shuffle = false) {
 	isSongLoading = true;
-
+	currentSong = null;
+	// Keep the previous colors until the next cover is ready to fade in.
+	const player = document.querySelector("#deezer-player");
+	player.replaceChildren();
 	try {
+		if (start) {
+			const first = await getNextReadableSong();
+			if (!first) {
+				showGameOver(true);
+				return false;
+			}
+			await insertSong(null, first);
+		}
 		currentSong = await getNextReadableSong();
 		if (!currentSong) {
 			showGameOver(true);
 			return false;
 		}
-
 		embedDeezerTrack(currentSong);
+		applyCoverColors(currentSong);
+		if (shuffle) {
+			shuffleCounter--;
+			shuffleCounterElement.textContent = shuffleCounter;
+			if (shuffleCounter === 0) {
+				shuffleButton.removeEventListener("click", clickShuffleButton, false);
+				shuffleButton.classList.add("inactive");
+			}
+		}
 		return true;
+	} catch (error) {
+		console.warn("Could not load recording", error);
+		setCoverColors(null);
+		const retry = document.createElement("button");
+		retry.className = "button";
+		retry.textContent = "Erneut versuchen";
+		retry.addEventListener("click", () => loadNextCurrentSong(!main.querySelector(".song"), shuffle), { once: true });
+		player.replaceChildren(retry);
+		return false;
 	} finally {
 		isSongLoading = false;
 	}
@@ -151,38 +158,73 @@ function embedDeezerTrack(randomSong) {
 	document.querySelector("#deezer-player").appendChild(iframe);
 }
 
-function getSongBackgroundColor(song) {
-	return song.colors?.muted ??
-		song.colors?.lightMuted ??
-		song.colors?.darkMuted ??
-		null;
+async function applyCoverColors(song) {
+	const image = new Image();
+	image.crossOrigin = "anonymous";
+	image.src = song.cover;
+	try {
+		const [{ getPalette }] = await Promise.all([
+			import("./vendor/colorthief-3.3.0/index.browser.js"),
+			image.decode(),
+		]);
+		if (currentSong !== song) {
+			return;
+		}
+		const palette = await getPalette(image, { colorCount: 16, quality: 10 });
+		if (currentSong === song) {
+			setCoverColors(palette);
+		}
+	} catch (error) {
+		console.warn("Could not read cover colors", error);
+		if (currentSong === song) {
+			setCoverColors(null);
+		}
+	}
 }
 
-function getSongAccentColor(song) {
-	return song.colors?.vibrant ??
-		song.colors?.lightVibrant ??
-		song.colors?.darkVibrant ??
-		null;
+function selectCoverTones(palette) {
+	// Favor vivid colors with a visible share of the cover, ignoring isolated pixels.
+	const colors = palette.filter((color) => color.proportion >= 0.005)
+		.map((color) => {
+			const { c, h } = color.oklch();
+			return { c, h, score: c * Math.cbrt(color.proportion) };
+		})
+		.filter((color) => color.c >= 0.04)
+		.sort((a, b) => b.score - a.score);
+
+	if (!colors.length) {
+		return { base: "0 0", accent: "0 0" };
+	}
+
+	for (const base of colors) {
+		const accent = colors.find((color) => {
+			const distance = Math.abs(base.h - color.h);
+			const angle = Math.min(distance, 360 - distance);
+			return angle >= 60 && angle <= 150;
+		});
+		if (accent) {
+			return { base: `0.085 ${base.h}`, accent: `0.16 ${accent.h}` };
+		}
+	}
+
+	// Keep the strongest cover hue and derive a companion only if no pair fits.
+	const hue = colors[0].h;
+	const shift = hue >= 120 && hue < 300 ? 75 : -75;
+	return { base: `0.085 ${hue}`, accent: `0.16 ${(hue + shift + 360) % 360}` };
 }
 
-function setBodyBackgroundColor(color) {
-	if (color) {
-		document.documentElement.style.setProperty("--cover-bg-color", color);
-		document.body.classList.add("has-cover-bg-color");
-	} else {
-		document.documentElement.style.removeProperty("--cover-bg-color");
+function setCoverColors(palette) {
+	const root = document.documentElement;
+	if (!palette?.length) {
+		root.style.removeProperty("--cover-bg-tone");
+		root.style.removeProperty("--cover-accent-tone");
 		document.body.classList.remove("has-cover-bg-color");
+		return;
 	}
-}
-
-function setBodyAccentColor(color) {
-	if (color) {
-		document.body.style.setProperty("--cover-accent-color", color);
-		document.body.classList.add("has-cover-accent-color");
-	} else {
-		document.body.style.removeProperty("--cover-accent-color");
-		document.body.classList.remove("has-cover-accent-color");
-	}
+	const { base, accent } = selectCoverTones(palette);
+	root.style.setProperty("--cover-bg-tone", base);
+	root.style.setProperty("--cover-accent-tone", accent);
+	document.body.classList.add("has-cover-bg-color");
 }
 
 async function insertSong(referenceElement = null, song = null) {
@@ -203,24 +245,12 @@ async function insertSong(referenceElement = null, song = null) {
 	const yearElement = clone.querySelector(".year");
 
 	// Set the song's cover image, alt text, title, artist, and year
-	img.src = songToInsert.deezer.cover;
+	img.src = songToInsert.cover;
 	img.alt = `${songToInsert.artist} - ${songToInsert.title}`;
 	titleElement.textContent = songToInsert.title;
 	artistElement.textContent = songToInsert.artist;
 	yearElement.textContent = songToInsert.year;
 	songElement.setAttribute("data-year", songToInsert.year);
-	const backgroundColor = getSongBackgroundColor(songToInsert);
-	if (backgroundColor) {
-		songElement.dataset.backgroundColor = backgroundColor;
-	}
-	const accentColor = getSongAccentColor(songToInsert);
-	if (accentColor) {
-		songElement.dataset.accentColor = accentColor;
-	}
-
-	setBodyBackgroundColor(backgroundColor);
-	setBodyAccentColor(accentColor);
-
 	// Attach event listeners to the plus buttons in the newly inserted song element
 	const plusButtons = clone.querySelectorAll(".add");
 	plusButtons.forEach((button) => button.addEventListener("click", clickButton));
@@ -297,14 +327,7 @@ async function clickShuffleButton() {
 		return;
 	}
 	randomChartEntries.push(currentSong);
-	if (await loadNextCurrentSong()) {
-		shuffleCounter--;
-		shuffleCounterElement.textContent = shuffleCounter;
-	}
-	if (shuffleCounter === 0) {
-		shuffleButton.removeEventListener("click", clickShuffleButton, false);
-		shuffleButton.classList.add("inactive");
-	}
+	await loadNextCurrentSong(false, true);
 }
 
 function handleScrollEvent() {
@@ -335,8 +358,6 @@ function handleScrollEvent() {
 			// Highlight the active song
 			songs.forEach((song) => song.classList.remove("active"));
 			closestSong.classList.add("active");
-			setBodyBackgroundColor(closestSong.dataset.backgroundColor);
-			setBodyAccentColor(closestSong.dataset.accentColor);
 		}
 	}, 150); // Set a delay of 150 ms
 }
@@ -383,6 +404,7 @@ function syncHighscore(finalScore = null) {
 }
 
 function showGameOver(noSongAvailable = false) {
+	currentSong = null;
 	syncHighscore(score);
 
 	const iframeContainer = document.querySelector("#deezer-player");
@@ -440,11 +462,7 @@ async function resetGame() {
 		});
 	}
 	main.innerHTML = "";
-	await loadNextCurrentSong();
-	const firstTimelineSong = randomChartEntries.shift();
-	if (firstTimelineSong) {
-		await insertSong(null, firstTimelineSong);
-	}
+	await loadNextCurrentSong(true);
 	handleScrollEvent();
 	if (shuffleButton.classList.contains("inactive")) {
 		shuffleButton.addEventListener("click", clickShuffleButton, false);

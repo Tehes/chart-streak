@@ -1,16 +1,15 @@
 :root {
 	color-scheme: light dark;
-	--bg-color: hsl(0, 0%, 80%);
-	--overlay-bg: hsla(0, 0%, 100%, 0.6);
+	--bg-color: #c9cdd4;
+	--overlay-bg: rgb(255 255 255 / 88%);
+	--wash-lightness: 69%;
+	--wash-opacity: 54%;
 	--overlay-darker: hsla(0, 0%, 90%, 0.6);
 	--overlay-higlight: hsla(0, 0%, 100%);
 	--help-backdrop-bg: hsla(216, 28%, 27.45%, 0.7);
-	--font-color: hsl(0, 0%, 20%);
-	--shadow: 0px 5px 8px rgba(0, 0, 0, 0.2);
+	--font-color: #1b1b20;
+	--shadow: 0 1px 3px rgb(15 15 24 / 6%), 0 6px 16px -6px rgb(15 15 24 / 14%);
 	--shadow-strong: 0px 5px 8px rgba(0, 0, 0, 0.4);
-	--frame-base: hsl(0, 0%, 15%);
-	--frame-bg: color-mix(in srgb, var(--frame-base) 70%, var(--cover-bg-color, var(--frame-base)));
-	--frame-text: hsl(0, 0%, 90%);
 	--scale-factor: 1.2;
 	accent-color: auto;
 	/* change to your highlight color when needed */
@@ -25,25 +24,43 @@ dialog:focus {
 	outline: none;
 }
 
-/* Keep the page edges and both bars in sync. */
-html,
-body,
-header,
-footer {
-	background-color: var(--frame-bg);
+/* Interpolate the colors inside the gradients, including fades to and from neutral. */
+@property --cover-base {
+	syntax: "<color>";
+	inherits: false;
+	initial-value: transparent;
+}
+
+@property --cover-accent {
+	syntax: "<color>";
+	inherits: false;
+	initial-value: transparent;
+}
+
+@property --record-label {
+	syntax: "<color>";
+	inherits: false;
+	initial-value: oklch(72% 0 0);
 }
 
 @media (prefers-reduced-motion: no-preference) {
-	html,
-	body,
-	header,
-	footer,
-	.game-area {
-		transition: background-color 0.5s;
+	body {
+		--color-fade: 650ms ease-in-out;
+		transition: --cover-base var(--color-fade), --cover-accent var(--color-fade);
+	}
+
+	h1::before {
+		transition: --record-label var(--color-fade);
+	}
+
+	.button,
+	#helpDialog button {
+		transition: background-color 0.3s, box-shadow 0.2s, transform 0.15s;
 	}
 }
 
 html {
+	background-color: var(--bg-color);
 	/* Removes tap highlight on touch devices */
 	-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
 	margin: 0;
@@ -53,6 +70,9 @@ html {
 }
 
 body {
+	--groove-color: rgb(27 27 32 / 10%);
+	position: relative;
+	isolation: isolate;
 	/* Disables selecting text (useful for PWAs to prevent unwanted text selection during interactions) */
 	user-select: none;
 	-webkit-user-select: none;
@@ -66,20 +86,25 @@ body {
 	min-height: 100dvh;
 	/* Old mobile viewport bug fix - no longer needed */
 	/* min-height: -webkit-fill-available; */
-	font-family: "Oswald", sans-serif;
-	font-optical-sizing: auto;
-	font-weight: 400;
-	font-style: normal;
+	font-family: system-ui, sans-serif;
+	background-image:
+		radial-gradient(ellipse 75% 72% at 0% 12%, var(--cover-base), transparent),
+		radial-gradient(ellipse 65% 68% at 100% 52%, var(--cover-accent), transparent),
+		radial-gradient(ellipse 80% 56% at 32% 112%, var(--cover-base), transparent);
 	display: flex;
 	flex-direction: column;
 	align-items: center;
 }
 
+body.has-cover-bg-color {
+	--cover-base: oklch(var(--wash-lightness) var(--cover-bg-tone) / var(--wash-opacity));
+	--cover-accent: oklch(var(--wash-lightness) var(--cover-accent-tone) / calc(var(--wash-opacity) / 2));
+}
+
 .game-area {
-	--cover-bg-neutral: #d9d9d9;
-	--cover-bg-weight: 45%;
-	--cover-accent-weight: 16%;
-	background-color: var(--bg-color);
+	--cover-size: min(30dvh, 60vw);
+	--button-size: min(5dvh, 11vw);
+	isolation: isolate;
 	display: flex;
 	flex: 1 0 auto;
 	flex-direction: column;
@@ -89,26 +114,28 @@ body {
 	padding-top: 1dvh;
 }
 
-body.has-cover-accent-color .game-area {
-	background-image:
-		linear-gradient(
-			115deg,
-			color-mix(in srgb, var(--cover-accent-color) var(--cover-accent-weight), transparent),
-			transparent 34%
-		),
-		linear-gradient(
-		295deg,
-		color-mix(in srgb, var(--cover-accent-color) var(--cover-accent-weight), transparent),
-		transparent 34%
-	);
+/* Vinyl grooves stay at the edges, behind the scrollable timeline. */
+body::before,
+body::after {
+	--radius: min(36vw, 44dvh);
+	content: "";
+	position: absolute;
+	top: 0;
+	z-index: -1;
+	pointer-events: none;
+	width: var(--radius);
+	height: 100%;
+	background: repeating-radial-gradient(circle at -5vw 20%, transparent, var(--groove-color) 1px, transparent 2px 10px);
+	mask-image: radial-gradient(circle var(--radius) at -5vw 20%, transparent 24%, #000 40%, transparent 98%);
 }
 
-body.has-cover-bg-color .game-area {
-	background-color: color-mix(
-		in srgb,
-		var(--cover-bg-color) var(--cover-bg-weight),
-		var(--cover-bg-neutral)
-	);
+body::before {
+	left: 0;
+}
+
+body::after {
+	right: 0;
+	transform: rotate(180deg);
 }
 
 :is(h1, h2, h3, h4, h5, h6) {
@@ -120,28 +147,29 @@ p {
 	margin: 1dvh 0 0 0;
 }
 
+.button,
+#helpDialog button {
+	color: var(--font-color);
+	background-color: var(--overlay-bg);
+	border: none;
+	box-shadow: var(--shadow);
+	cursor: pointer;
+}
+
 .button {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	width: 5dvh;
-	height: 5dvh;
-	font-size: 5dvh;
+	width: var(--button-size);
+	height: var(--button-size);
+	font: inherit;
 	padding: 2dvh;
-	background-color: var(--overlay-bg);
 	border-radius: 50%;
-	box-shadow: var(--shadow);
 }
 
-.button:hover {
-	background-color: var(--overlay-higlight);
-	cursor: pointer;
-}
-
-.button:active,
+.button:not(.inactive):active,
 #helpDialog button:active {
-	transform: scale(1.1);
-	box-shadow: var(--shadow-strong);
+	transform: scale(0.94);
 }
 
 /*
@@ -150,22 +178,28 @@ Header
 -------------------------------------------------------------------
 */
 
-header {
-	width: 100vw;
-	color: var(--frame-text);
+h1 {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.42em;
+	font-size: clamp(1.25rem, 3dvh, 1.75rem);
+	letter-spacing: -0.055em;
+	font-weight: 750;
+	margin: 0;
+	padding: 1rem 2vw;
 }
 
-h1 {
-	font-size: 3.5dvh;
-	text-align: center;
-	margin: 0;
-	padding: 1rem;
-	text-transform: uppercase;
-	font-family: "Sixtyfour", sans-serif;
-	font-optical-sizing: auto;
-	font-weight: 400;
-	font-style: normal;
-	font-variation-settings: "BLED" 0, "SCAN" 0;
+h1::before {
+	--record-label: oklch(72% var(--cover-accent-tone, 0 0));
+	content: "";
+	width: 1.15em;
+	aspect-ratio: 1;
+	border-radius: 50%;
+	background:
+		radial-gradient(circle closest-side, currentColor 9%, var(--record-label) 11% 40%, transparent 42%),
+		conic-gradient(from 18deg, currentColor, transparent 12%, currentColor 24% 50%, transparent 62%, currentColor 74%),
+		#888;
 }
 
 /*
@@ -175,8 +209,7 @@ Main
 */
 
 main {
-	--timeline-start-spacer: max(0px, calc(50vw - 20dvh - 8vmin));
-	--timeline-end-spacer: max(0px, calc(50vw - 20dvh - 8vmin));
+	--timeline-spacer: max(0px, 50vw - var(--cover-size) / 2 - var(--button-size) - 8vmin);
 	display: flex;
 	justify-content: flex-start;
 	align-items: flex-start;
@@ -191,18 +224,13 @@ main {
 }
 
 main.game-over {
-	--timeline-start-spacer: max(0px, calc(50vw - 15dvh - 4vmin));
-	--timeline-end-spacer: max(0px, calc(50vw - 15dvh - 4vmin));
+	--timeline-spacer: max(0px, 50vw - var(--cover-size) / 2 - 4vmin);
 }
 
 main::before,
 main::after {
 	content: "";
-	flex: 0 0 var(--timeline-start-spacer);
-}
-
-main::after {
-	flex-basis: var(--timeline-end-spacer);
+	flex: 0 0 var(--timeline-spacer);
 }
 
 main::-webkit-scrollbar {
@@ -217,27 +245,34 @@ main::-webkit-scrollbar-thumb {
 
 .song {
 	--scale-factor: 1.1;
+	flex: 0 0 var(--cover-size);
+	text-align: center;
 	scroll-snap-align: center;
 	animation: bounceScale 0.5s ease-out;
 	margin: 3dvh 0;
 }
 
 .song img {
-	width: 30dvh;
-	height: 30dvh;
-	border-radius: 10px;
+	display: block;
+	width: var(--cover-size);
+	height: var(--cover-size);
+	border-radius: 14px;
 	box-shadow: var(--shadow);
-	margin-bottom: 1dvh;
+	margin-bottom: 1.65dvh;
 	transition: box-shadow 0.3s ease-in-out;
 }
 
 .song.active img {
-	box-shadow: var(--shadow-strong);
+	box-shadow: 0 1.5dvh 3dvh -1dvh rgb(0 0 0 / 25%), 0 2px 5px rgb(0 0 0 / 8%);
 }
 
 .add {
-	font-size: 5dvh;
-	margin-top: 15dvh;
+	flex-shrink: 0;
+	font-size: clamp(1.25rem, 3.5dvh, 2.75rem);
+	font-weight: 350;
+	line-height: 1;
+	padding: 0 0 0.08em;
+	margin-top: calc(3dvh + (var(--cover-size) - var(--button-size)) / 2);
 }
 
 .add.inactive {
@@ -246,20 +281,44 @@ main::-webkit-scrollbar-thumb {
 }
 
 .song :where(.title, .artist) {
-	max-width: 30dvh;
+	max-width: var(--cover-size);
 	overflow: hidden;
 	text-overflow: ellipsis;
 	white-space: nowrap;
 }
 
 .title {
-	font-weight: 600;
+	font-size: 1.0625rem;
+	font-weight: 650;
+	letter-spacing: -0.025em;
+}
+
+.artist {
+	font-size: 0.9375rem;
+	margin-top: 0.15rem;
+	opacity: 0.7;
 }
 
 .year {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.65rem;
 	font-size: 2rem;
-	font-weight: 800;
-	max-width: 30dvh;
+	font-weight: 700;
+	letter-spacing: -0.055em;
+	font-variant-numeric: tabular-nums;
+	line-height: 1.3;
+	margin-top: 0.5dvh;
+}
+
+.year::before,
+.year::after {
+	content: "";
+	height: 1px;
+	width: 12%;
+	background: currentColor;
+	opacity: 0.22;
 }
 
 /*
@@ -269,11 +328,23 @@ Control Panel
 */
 
 #control-panel {
+	position: relative;
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	gap: 2dvh;
-	margin-bottom: 2dvh;
+	gap: min(2dvh, 3vw);
+	margin-bottom: 3dvh;
+}
+
+#control-panel::before {
+	content: "";
+	position: absolute;
+	inset: max(-1.25dvh, -2.5vw);
+	z-index: -1;
+	background: rgb(255 255 255 / 44%);
+	border: 1px solid rgb(255 255 255 / 72%);
+	border-radius: calc(14px + 1.25dvh);
+	box-shadow: 0 12px 40px -12px rgb(0 0 0 / 10%);
 }
 
 #strikes,
@@ -288,7 +359,18 @@ Control Panel
 
 #strikes,
 #panel-right {
-	width: 5dvh;
+	width: var(--button-size);
+}
+
+#panel-right {
+	min-height: var(--cover-size);
+	justify-content: space-evenly;
+}
+
+#panel-right p {
+	margin-top: 0.25rem;
+	font-size: 0.875rem;
+	font-weight: 600;
 }
 
 #strikes {
@@ -296,9 +378,9 @@ Control Panel
 }
 
 #strikes img {
-	width: 3dvh;
-	height: 3dvh;
-	opacity: 0.4;
+	width: 2.5dvh;
+	height: 2.5dvh;
+	opacity: 0.27;
 }
 
 #strikes img.active {
@@ -330,29 +412,30 @@ Control Panel
 	opacity: 0.7;
 }
 
-#shuffle .inactive img {
-	opacity: 0.2;
+#shuffle .inactive {
+	opacity: 0.35;
+	box-shadow: none;
+	cursor: default;
 }
 
 hr {
-	width: 100%;
+	width: 70%;
+	opacity: 0.14;
 	border: none;
 	border-top: 1px solid var(--font-color);
-	margin-bottom: 2dvh;
+	margin: 0;
 }
 
 #score img {
-	width: 4dvh;
-	height: 4dvh;
+	width: 3.25dvh;
+	height: 3.25dvh;
+	display: block;
 	opacity: 0.6;
 }
 
 #help {
-	border: 0;
-	color: var(--font-color);
-	font-family: inherit;
-	font-size: 3dvh;
-	font-weight: 600;
+	font-size: clamp(1rem, 2.5dvh, 1.5rem);
+	font-weight: 500;
 }
 
 #deezer-player {
@@ -360,9 +443,9 @@ hr {
 	justify-content: center;
 	align-items: center;
 	flex-direction: column;
-	width: 30dvh;
-	height: 30dvh;
-	border-radius: 10px;
+	width: var(--cover-size);
+	height: var(--cover-size);
+	border-radius: 14px;
 	background-color: var(--overlay-darker);
 	box-shadow: var(--shadow);
 }
@@ -378,12 +461,11 @@ main.game-over + #control-panel #deezer-player {
 	margin: 0;
 }
 
+#deezer-player button,
 #deezer-player #restart {
 	margin-top: 3dvh;
 	padding: 1dvh 2dvh;
-	background-color: var(--overlay-bg);
 	border-radius: 25px;
-	box-shadow: var(--shadow);
 	width: initial;
 	height: initial;
 	font-size: inherit;
@@ -391,7 +473,7 @@ main.game-over + #control-panel #deezer-player {
 }
 
 #deezer-player iframe {
-	border-radius: 10px;
+	border-radius: inherit;
 	width: 100%;
 	height: 100%;
 }
@@ -404,6 +486,7 @@ Aside
 
 aside {
 	position: absolute;
+	z-index: 1;
 	top: 0;
 	transform: translateY(calc(-100% - 12px));
 	max-width: 90vw;
@@ -488,13 +571,11 @@ HELP DIALOG
 
 #helpDialog button {
 	padding: 0.5rem 1rem;
-	border: 0;
 	border-radius: 25px;
 	background-color: var(--overlay-darker);
-	color: inherit;
+	box-shadow: none;
 	font: inherit;
 	font-weight: 600;
-	cursor: pointer;
 }
 
 /*
@@ -509,8 +590,12 @@ footer {
 	justify-content: space-between;
 	width: 100%;
 	padding: 0.5rem 1rem;
-	color: var(--frame-text);
-	font-size: 0.9rem;
+	font-size: 0.8125rem;
+	font-weight: 500;
+}
+
+footer span {
+	opacity: 0.65;
 }
 
 @media (display-mode: standalone) {
@@ -531,8 +616,7 @@ footer .social a {
 
 footer .social img {
 	display: block;
-	filter: invert(0.85);
-	opacity: 0.8;
+	opacity: 0.6;
 }
 
 footer .social a:active img {
@@ -547,6 +631,10 @@ MEDIA QUERIES
 */
 
 @media (hover: hover) {
+	.button:not(.inactive):hover {
+		background-color: var(--overlay-higlight);
+	}
+
 	#helpDialog button:hover:not(:active) {
 		box-shadow: var(--shadow);
 	}
@@ -556,23 +644,84 @@ MEDIA QUERIES
 	}
 }
 
+@media (max-width: 32rem) {
+	body::before,
+	body::after {
+		opacity: 0.55;
+	}
+}
+
+@media (max-height: 44rem) {
+	h1 {
+		padding-block: 0.5rem;
+	}
+
+	.title {
+		font-size: 1rem;
+	}
+
+	.song :where(.title, .artist) {
+		line-height: 1.3;
+	}
+
+	.year {
+		font-size: 1.625rem;
+	}
+}
+
+@media (prefers-color-scheme: light) {
+	body::before,
+	body::after {
+		background: repeating-radial-gradient(circle at -5vw 20%,
+			transparent, var(--groove-color) 1px, transparent 2px 6px,
+			var(--groove-color) 7px, transparent 8px 18px);
+	}
+
+	.button {
+		box-shadow: 0 1px 3px rgb(27 27 32 / 12%), 0 5px 12px -4px rgb(27 27 32 / 18%);
+	}
+
+	#control-panel::before {
+		box-shadow: 0 1px 3px rgb(27 27 32 / 6%), 0 12px 32px -10px rgb(27 27 32 / 22%);
+	}
+
+	#deezer-player {
+		box-shadow: 0 0 0 1px rgb(27 27 32 / 9%), var(--shadow);
+	}
+
+	main.game-over + #control-panel #deezer-player {
+		background-color: rgb(255 255 255 / 65%);
+	}
+}
+
 @media (prefers-color-scheme: dark) {
 	:root {
 		color-scheme: dark light;
-		--bg-color: hsl(0, 0%, 30%);
-		--overlay-bg: hsla(0, 0%, 0%, 0.30);
+		--bg-color: #121316;
+		--overlay-bg: rgb(255 255 255 / 10%);
+		--wash-lightness: 38%;
+		--wash-opacity: 46%;
 		--overlay-darker: hsla(0, 0%, 40%, 0.30);
-		--overlay-higlight: hsla(0, 0%, 20%);
-		--font-color: hsl(0, 0%, 90%);
+		--overlay-higlight: #38393e;
+		--font-color: #f5f5f7;
 	}
 
-	.game-area {
-		--cover-bg-neutral: #262626;
-		--cover-bg-weight: 50%;
-		--cover-accent-weight: 18%;
+	body {
+		--groove-color: rgb(255 255 255 / 7%);
 	}
 
-	#control-panel img {
+	h1::before {
+		color: #0c0c10;
+		box-shadow: 0 0 0 1px rgb(255 255 255 / 48%), 0 0 10px rgb(255 255 255 / 10%);
+	}
+
+	#control-panel::before {
+		background: rgb(255 255 255 / 5%);
+		border-color: rgb(255 255 255 / 9%);
+	}
+
+	#control-panel img,
+	footer .social img {
 		filter: invert(1);
 	}
 }

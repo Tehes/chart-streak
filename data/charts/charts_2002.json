@@ -3,600 +3,836 @@
     "rank": 1,
     "artist": "Las Ketchup",
     "title": "The Ketchup Song (Aserejé)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5263"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5263",
+    "releaseYear": 2002,
+    "isrc": "ES5110204241",
+    "alternativeIsrcs": [
+      "ES5110204224"
+    ]
   },
   {
     "rank": 2,
     "artist": "Shakira",
     "title": "Whenever Wherever",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5014"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5014",
+    "releaseYear": 2001,
+    "isrc": "NLB630100324"
   },
   {
     "rank": 3,
     "artist": "Herbert Grönemeyer",
     "title": "Mensch",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5267"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5267",
+    "releaseYear": 2002,
+    "isrc": "DEA340200786",
+    "alternativeIsrcs": [
+      "GBLAZ1600798"
+    ]
   },
   {
     "rank": 4,
     "artist": "Eminem",
     "title": "Without Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5179"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5179",
+    "releaseYear": 2002,
+    "isrc": "USIR10211038"
   },
   {
     "rank": 5,
     "artist": "Die Gerd Show",
     "title": "Der Steuersong (Las Kanzlern)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5410"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5410",
+    "releaseYear": 2002,
+    "isrc": "DEH590200349"
   },
   {
     "rank": 6,
     "artist": "Ben feat. Gim",
     "title": "Engel",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5085"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5085",
+    "releaseYear": 2001,
+    "isrc": "DER490100001"
   },
   {
     "rank": 7,
     "artist": "Tiziano Ferro",
     "title": "Perdono",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-26052"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-26052",
+    "releaseYear": 2001,
+    "isrc": "ITB920100024",
+    "alternativeIsrcs": [
+      "ITB920100002"
+    ]
   },
   {
     "rank": 8,
     "artist": "Shakira",
     "title": "Underneath Your Clothes",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5205"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5205",
+    "releaseYear": 2001,
+    "isrc": "NLB630100361"
   },
   {
     "rank": 9,
     "artist": "B3",
     "title": "I.O.I.O.",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5231"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5231",
+    "releaseYear": 2002,
+    "isrc": "DEC730200118"
   },
   {
     "rank": 10,
     "artist": "Wonderwall",
     "title": "Just More",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5152"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5152",
+    "releaseYear": 2002,
+    "isrc": "DEA620200016"
   },
   {
     "rank": 11,
     "artist": "No Angels",
     "title": "Something About Us",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5164"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5164",
+    "releaseYear": 2002,
+    "isrc": "DEN120204610"
   },
   {
     "rank": 12,
     "artist": "Bro'Sis",
     "title": "I Believe",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4993"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4993",
+    "releaseYear": 2001,
+    "isrc": "DEN120110228"
   },
   {
     "rank": 13,
     "artist": "Nickelback",
     "title": "How You Remind Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5004"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5004",
+    "releaseYear": 2001,
+    "isrc": "NLA321393034"
   },
   {
     "rank": 14,
     "artist": "Ozzy Osbourne",
     "title": "Dreamer",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5350"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5350",
+    "releaseYear": 2001,
+    "isrc": "USSM10110213"
   },
   {
     "rank": 15,
     "artist": "Nelly feat. Kelly Rowland",
     "title": "Dilemma",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5345"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5345",
+    "releaseYear": 2002,
+    "isrc": "USUR10200370"
   },
   {
     "rank": 16,
     "artist": "P!nk",
     "title": "Get The Party Started",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5016"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5016",
+    "releaseYear": 2001,
+    "isrc": "USAR10100717"
   },
   {
     "rank": 17,
     "artist": "Mad'House",
     "title": "Like A Prayer",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5109"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5109",
+    "releaseYear": 2002,
+    "isrc": "DEN060200545",
+    "alternativeIsrcs": [
+      "FRO060202390"
+    ]
   },
   {
     "rank": 18,
     "artist": "Scooter",
     "title": "Nessaja",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5131"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5131",
+    "releaseYear": 2002,
+    "isrc": "DEN061302558"
   },
   {
     "rank": 19,
     "artist": "Groove Coverage",
     "title": "Moonlight Shadow",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5251"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5251",
+    "releaseYear": 2002,
+    "isrc": "DEN120205157",
+    "alternativeIsrcs": [
+      "DEF910200049"
+    ]
   },
   {
     "rank": 20,
     "artist": "Robbie Williams & Nicole Kidman",
     "title": "Somethin' Stupid",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4983"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4983",
+    "releaseYear": 2001,
+    "isrc": "GBAYK0100176"
   },
   {
     "rank": 21,
     "artist": "Avril Lavigne",
     "title": "Complicated",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5281"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5281",
+    "releaseYear": 2002,
+    "isrc": "USAR10200223"
   },
   {
     "rank": 22,
     "artist": "Céline Dion",
     "title": "I'm Alive",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5277"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5277",
+    "releaseYear": 2002,
+    "isrc": "CAC220200007"
   },
   {
     "rank": 23,
     "artist": "Sarah Connor",
     "title": "From Sarah With Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4943"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4943",
+    "releaseYear": 2001,
+    "isrc": "DEE860100928",
+    "alternativeIsrcs": [
+      "DEE860100930"
+    ]
   },
   {
     "rank": 24,
     "artist": "Marilyn Manson",
     "title": "Tainted Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5104"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5104",
+    "releaseYear": 2001,
+    "isrc": "USIR10120378"
   },
   {
     "rank": 25,
     "artist": "No Angels",
     "title": "Still In Love With You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5280"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5280",
+    "releaseYear": 2002,
+    "isrc": "DEN120205511"
   },
   {
     "rank": 26,
     "artist": "Anastacia",
     "title": "Paid My Dues",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4951"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4951",
+    "releaseYear": 2001,
+    "isrc": "USSM10111241"
   },
   {
     "rank": 27,
     "artist": "Xavier Naidoo",
     "title": "Wo willst du hin?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5064"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5064",
+    "releaseYear": 2001,
+    "isrc": "DES811200118"
   },
   {
     "rank": 28,
     "artist": "Mark 'Oh",
     "title": "Let This Party Never End",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5286"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5286",
+    "releaseYear": 2002,
+    "isrc": "DEE860200632",
+    "alternativeIsrcs": [
+      "DEA310903998"
+    ]
   },
   {
     "rank": 29,
     "artist": "Xavier Naidoo",
     "title": "Bevor du gehst",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5199"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5199",
+    "releaseYear": 2002,
+    "isrc": "DES811200119"
   },
   {
     "rank": 30,
     "artist": "Elvis Presley vs. JXL",
     "title": "A Little Less Conversation",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5208"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5208",
+    "releaseYear": 2002,
+    "isrc": "USRC10200288"
   },
   {
     "rank": 31,
     "artist": "Massive Töne",
     "title": "Cruisen",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5264"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5264",
+    "releaseYear": 2002,
+    "isrc": "DEA610200332"
   },
   {
     "rank": 32,
     "artist": "Ronan Keating",
     "title": "If Tomorrow Never Comes",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5151"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5151",
+    "releaseYear": 2002,
+    "isrc": "GBAKW0201024"
   },
   {
     "rank": 33,
     "artist": "Bro'Sis",
     "title": "Do You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5075"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5075",
+    "releaseYear": 2002,
+    "isrc": "DEN120203168"
   },
   {
     "rank": 34,
     "artist": "Jan Wayne",
     "title": "Because The Night",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8894"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8894",
+    "releaseYear": 2002,
+    "isrc": "DEN060200548"
   },
   {
     "rank": 35,
     "artist": "Kate Winslet",
     "title": "What If",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4968"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4968",
+    "releaseYear": 2001,
+    "isrc": "GBELZ0100006"
   },
   {
     "rank": 36,
     "artist": "Stefan Raab",
     "title": "Wir kiffen!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4970"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4970",
+    "releaseYear": 2001,
+    "isrc": "DEQ980100144"
   },
   {
     "rank": 37,
     "artist": "Enya",
     "title": "May It Be",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5017"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5017",
+    "releaseYear": 2001,
+    "isrc": "GBAHT0108643"
   },
   {
     "rank": 38,
     "artist": "Jeanette",
     "title": "Rock My Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5351"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5351",
+    "releaseYear": 2002,
+    "isrc": "DEN120206302",
+    "alternativeIsrcs": [
+      "DEX811900001"
+    ]
   },
   {
     "rank": 39,
     "artist": "Nelly",
     "title": "Hot In Herre",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5219"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5219",
+    "releaseYear": 2002,
+    "isrc": "USUR10200371"
   },
   {
     "rank": 40,
     "artist": "Enrique Iglesias",
     "title": "Escape",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5082"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5082",
+    "releaseYear": 2001,
+    "isrc": "USIR10120228"
   },
   {
     "rank": 41,
     "artist": "Will Smith intr. Tra-Knox",
     "title": "Black Suits Comin' (Nod Ya Head)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5230"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5230",
+    "releaseYear": 2002,
+    "isrc": "USSM10205167"
   },
   {
     "rank": 42,
     "artist": "Marlon + Freunde",
     "title": "Lieber Gott",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5317"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5317",
+    "releaseYear": 2002,
+    "isrc": "DEE860201006"
   },
   {
     "rank": 43,
     "artist": "Christina Aguilera feat. Redman",
     "title": "Dirrty",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5344"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5344",
+    "releaseYear": 2002,
+    "isrc": "USRC10200845"
   },
   {
     "rank": 44,
     "artist": "Melanie Thornton",
     "title": "Wonderful Dream (Holidays Are Coming)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4969"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4969",
+    "releaseYear": 2001,
+    "isrc": "DEE860100979"
   },
   {
     "rank": 45,
     "artist": "Scooter",
     "title": "Ramp! (The Logical Song)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4998"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4998",
+    "releaseYear": 2001,
+    "isrc": "DEN270200123"
   },
   {
     "rank": 46,
     "artist": "Böhse Onkelz",
     "title": "Keine Amnestie für MTV",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5066"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5066",
+    "releaseYear": 2002,
+    "isrc": "DEN490200001"
   },
   {
     "rank": 47,
     "artist": "P. Diddy feat. Usher & Loon",
     "title": "I Need A Girl (Part One)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5206"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5206",
+    "releaseYear": 2001,
+    "isrc": "USBB40580385"
   },
   {
     "rank": 48,
     "artist": "R. Kelly",
     "title": "The World's Greatest",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5032"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5032",
+    "releaseYear": 2001,
+    "isrc": "USJI10100577"
   },
   {
     "rank": 49,
     "artist": "Céline Dion",
     "title": "A New Day Has Come",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5093"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5093",
+    "releaseYear": 2002,
+    "isrc": "CAC220200030"
   },
   {
     "rank": 50,
     "artist": "Chad Kroeger feat. Josey Scott",
     "title": "Hero",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5176"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5176",
+    "releaseYear": 2002,
+    "isrc": "NLA320219756"
   },
   {
     "rank": 51,
     "artist": "DJ Tomekk feat. Lil' Kim & Trooper Da Don",
     "title": "Kimnotyze",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5338"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5338",
+    "releaseYear": 2002,
+    "isrc": "DEA810200751",
+    "alternativeIsrcs": [
+      "DEQU31200001"
+    ]
   },
   {
     "rank": 52,
     "artist": "Lenny Kravitz",
     "title": "Believe In Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5196"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5196",
+    "releaseYear": 2001,
+    "isrc": "USVI20100525"
   },
   {
     "rank": 53,
     "artist": "Enrique Iglesias",
     "title": "Hero",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4913"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4913",
+    "releaseYear": 2001,
+    "isrc": "USIR10120049",
+    "alternativeIsrcs": [
+      "USIR10120047"
+    ]
   },
   {
     "rank": 54,
     "artist": "Atomic Kitten",
     "title": "The Tide Is High (Get The Feeling)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5308"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5308",
+    "releaseYear": 2002,
+    "isrc": "GBAAA0200509"
   },
   {
     "rank": 55,
     "artist": "Eminem",
     "title": "Cleanin' Out My Closet",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5319"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5319",
+    "releaseYear": 2002,
+    "isrc": "USIR10211054"
   },
   {
     "rank": 56,
     "artist": "P.O.D.",
     "title": "Youth Of The Nation",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5170"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5170",
+    "releaseYear": 2001,
+    "isrc": "USAT20621526"
   },
   {
     "rank": 57,
     "artist": "P!nk",
     "title": "Just Like A Pill",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5325"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5325",
+    "releaseYear": 2001,
+    "isrc": "USAR10100716"
   },
   {
     "rank": 58,
     "artist": "Jennifer Lopez",
     "title": "I'm Gonna Be Alright",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5228"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5228",
+    "releaseYear": 2001,
+    "isrc": "USSM10203144"
   },
   {
     "rank": 59,
     "artist": "Jeanette",
     "title": "No More Tears",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5096"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5096",
+    "releaseYear": 2002,
+    "isrc": "DEN120203551"
   },
   {
     "rank": 60,
     "artist": "Loona",
     "title": "Rhythm Of The Night",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5253"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5253",
+    "releaseYear": 2002,
+    "isrc": "DEPI82115631"
   },
   {
     "rank": 61,
     "artist": "Vanessa Carlton",
     "title": "A Thousand Miles",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5192"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5192",
+    "releaseYear": 2002,
+    "isrc": "USIR10210955"
   },
   {
     "rank": 62,
     "artist": "Christina Milian",
     "title": "When You Look At Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5188"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5188",
+    "releaseYear": 2001,
+    "isrc": "USIR20110361"
   },
   {
     "rank": 63,
     "artist": "Shaham & Brandon",
     "title": "Bodyrock",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5091"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5091",
+    "releaseYear": 2002,
+    "isrc": "DEH840100471"
   },
   {
     "rank": 64,
     "artist": "Truth Hurts feat. Rakim",
     "title": "Addictive",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5300"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5300",
+    "releaseYear": 2002,
+    "isrc": "USIR10210881"
   },
   {
     "rank": 65,
     "artist": "P!nk",
     "title": "Don't Let Me Get Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5171"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5171",
+    "releaseYear": 2001,
+    "isrc": "USAR10100715"
   },
   {
     "rank": 66,
     "artist": "Right Said Fred",
     "title": "Stand Up (For The Champions)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5274"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5274",
+    "releaseYear": 2002,
+    "isrc": "DEPI82021247"
   },
   {
     "rank": 67,
     "artist": "Aquagen",
     "title": "Hard To Say I'm Sorry",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5078"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5078",
+    "releaseYear": 2002,
+    "isrc": "DEG360200004"
   },
   {
     "rank": 68,
     "artist": "Westlife",
     "title": "World Of Our Own",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5057"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5057",
+    "releaseYear": 2001,
+    "isrc": "GBARL0100292"
   },
   {
     "rank": 69,
     "artist": "Sophie Ellis-Bextor",
     "title": "Murder On The Dancefloor",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5140"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5140",
+    "releaseYear": 2001,
+    "isrc": "GBAKW0100229"
   },
   {
     "rank": 70,
     "artist": "Master P",
     "title": "Ooohhhwee",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5174"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5174",
+    "releaseYear": 2001,
+    "isrc": "USNL80200014"
   },
   {
     "rank": 71,
     "artist": "Britney Spears",
     "title": "I'm Not A Girl, Not Yet A Woman",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5065"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5065",
+    "releaseYear": 2001,
+    "isrc": "USJI10100424"
   },
   {
     "rank": 72,
     "artist": "Jan Wayne meets Lena",
     "title": "Total Eclipse Of The Heart",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-11495"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-11495",
+    "releaseYear": 2001,
+    "isrc": "DEN060100425"
   },
   {
     "rank": 73,
     "artist": "'N Sync feat. Nelly",
     "title": "Girlfriend (Remix)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5119"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5119",
+    "releaseYear": 2002,
+    "isrc": "USJI10200036"
   },
   {
     "rank": 74,
     "artist": "Starsplash",
     "title": "Free",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5127"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5127",
+    "releaseYear": 2001,
+    "isrc": "DEN060200505"
   },
   {
     "rank": 75,
     "artist": "Bryan Adams",
     "title": "Here I Am",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5220"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5220",
+    "releaseYear": 2002,
+    "isrc": "USAM10200173"
   },
   {
     "rank": 76,
     "artist": "Mark 'Oh Meets Digital Rockers",
     "title": "Because I Love You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5342"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5342",
+    "releaseYear": 2002,
+    "isrc": "DEE860200653"
   },
   {
     "rank": 77,
     "artist": "Vanessa Amorosi",
     "title": "Every Time I Close My Eyes",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5007"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5007",
+    "releaseYear": 2000,
+    "isrc": "AUV401421326"
   },
   {
     "rank": 78,
     "artist": "Die Toten Hosen",
     "title": "Nur zu Besuch",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6819"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6819",
+    "releaseYear": 2002,
+    "isrc": "DEF240712333"
   },
   {
     "rank": 79,
     "artist": "No Angels & Donovan",
     "title": "Atlantis / When The Angels Sing",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4962"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4962",
+    "releaseYear": 2001,
+    "isrc": "DEN120103658",
+    "alternativeIsrcs": [
+      "DEN120110200"
+    ]
   },
   {
     "rank": 80,
     "artist": "Atomic Kitten",
     "title": "It's OK!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5209"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5209",
+    "releaseYear": 2002,
+    "isrc": "GBAAA0200349"
   },
   {
     "rank": 81,
     "artist": "DJ Sammy & Yanou feat. Do",
     "title": "Heaven",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5026"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5026",
+    "releaseYear": 2001,
+    "isrc": "USRE50200157"
   },
   {
     "rank": 82,
     "artist": "Novaspace",
     "title": "Time After Time",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5184"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5184",
+    "releaseYear": 2002,
+    "isrc": "DES230200140"
   },
   {
     "rank": 83,
     "artist": "Ben",
     "title": "Herz aus Glas",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5257"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5257",
+    "releaseYear": 2002,
+    "isrc": "DER490200001"
   },
   {
     "rank": 84,
     "artist": "Sarah Connor feat. Wyclef Jean",
     "title": "One Nite Stand (Of Wolves And Sheep)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5295"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5295",
+    "releaseYear": 2002,
+    "isrc": "DEE860200949"
   },
   {
     "rank": 85,
     "artist": "Rocco",
     "title": "Everybody",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5092"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5092",
+    "releaseYear": 2001,
+    "isrc": "DEN120203068",
+    "alternativeIsrcs": [
+      "DEMA61400782"
+    ]
   },
   {
     "rank": 86,
     "artist": "Alizée",
     "title": "Moi... Lolita",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4377"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-4377",
+    "releaseYear": 2000,
+    "isrc": "FR50T0080020"
   },
   {
     "rank": 87,
     "artist": "The Flames",
     "title": "Everytime",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5337"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5337",
+    "releaseYear": 2002,
+    "isrc": "DEH840500658"
   },
   {
     "rank": 88,
     "artist": "Nelly",
     "title": "#1",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5029"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5029",
+    "releaseYear": 2001,
+    "isrc": "USUR10200366"
   },
   {
     "rank": 89,
     "artist": "Holly Valance",
     "title": "Kiss Kiss",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5215"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5215",
+    "releaseYear": 2002,
+    "isrc": "GBAAP0200049"
   },
   {
     "rank": 90,
     "artist": "Laith Al-Deen",
     "title": "Dein Lied",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-19941"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-19941",
+    "releaseYear": 2002,
+    "isrc": "DEE860200172"
   },
   {
     "rank": 91,
     "artist": "Modern Talking",
     "title": "Ready For The Victory",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5073"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5073",
+    "releaseYear": 2002,
+    "isrc": "DEC730200048"
   },
   {
     "rank": 92,
     "artist": "Right Said Fred",
     "title": "Lovesong",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5010"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5010",
+    "releaseYear": 2001,
+    "isrc": "GBCKK0966707"
   },
   {
     "rank": 93,
     "artist": "Bomfunk MCs feat. Jessica Folcker",
     "title": "(Crack It) Something Going On",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5414"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5414",
+    "releaseYear": 2002,
+    "isrc": "FISME0200002"
   },
   {
     "rank": 94,
     "artist": "Natural",
     "title": "Put Your Arms Around Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5124"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5124",
+    "releaseYear": 2001,
+    "isrc": "DEA810100871"
   },
   {
     "rank": 95,
     "artist": "Fat Joe feat. Ashanti",
     "title": "What's Luv?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5183"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5183",
+    "releaseYear": 2002,
+    "isrc": "USAT20110293"
   },
   {
     "rank": 96,
     "artist": "Britney Spears",
     "title": "I Love Rock 'n' Roll",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5191"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5191",
+    "releaseYear": 2001,
+    "isrc": "USJI10100427"
   },
   {
     "rank": 97,
     "artist": "Kosheen",
     "title": "Catch",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-12603"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-12603",
+    "releaseYear": 2000,
+    "isrc": "GBAZG0010082"
   },
   {
     "rank": 98,
     "artist": "Bro'Sis",
     "title": "Hot Temptation",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5362"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5362",
+    "releaseYear": 2002,
+    "isrc": "DEN120206730"
   },
   {
     "rank": 99,
     "artist": "Anastacia",
     "title": "One Day In Your Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5074"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5074",
+    "releaseYear": 2001,
+    "isrc": "USSM10113038"
   },
   {
     "rank": 100,
     "artist": "Brooklyn Bounce",
     "title": "Loud & Proud",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5224"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-5224",
+    "releaseYear": 2002,
+    "isrc": "DEE860200667"
   }
 ]

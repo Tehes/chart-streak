@@ -3,450 +3,603 @@
     "rank": 1,
     "artist": "Goombay Dance Band",
     "title": "Sun Of Jamaica",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-627"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-627",
+    "releaseYear": 1979,
+    "isrc": "GBLGL1274871"
   },
   {
     "rank": 2,
     "artist": "Pink Floyd",
     "title": "Another Brick In The Wall (Part II)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-622"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-622",
+    "releaseYear": 1979,
+    "isrc": "GBN9Y1100099"
   },
   {
     "rank": 3,
     "artist": "Ottawan",
     "title": "D.I.S.C.O.",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-631"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-631",
+    "releaseYear": 1979,
+    "isrc": "FR58F7900100"
   },
   {
     "rank": 4,
     "artist": "Peter Kent",
     "title": "It's A Real Good Feeling",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-642"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-642",
+    "releaseYear": 1979,
+    "isrc": "DEA347900551",
+    "alternativeIsrcs": [
+      "USA371073024"
+    ]
   },
   {
     "rank": 5,
     "artist": "Styx",
     "title": "Boat On The River",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-641"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-641",
+    "releaseYear": 1979,
+    "isrc": "USAM17902302"
   },
   {
     "rank": 6,
     "artist": "Frank Zappa",
     "title": "Bobby Brown",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-663"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-663",
+    "releaseYear": 1979,
+    "isrc": "USZPE1640007"
   },
   {
     "rank": 7,
     "artist": "Marti Webb",
     "title": "Take That Look Off Your Face",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-658"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-658",
+    "releaseYear": 1979,
+    "isrc": "GBF068890021"
   },
   {
     "rank": 8,
     "artist": "Earth & Fire",
     "title": "Weekend",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-633"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-633",
+    "releaseYear": 1979,
+    "isrc": "NLC287900009"
   },
   {
     "rank": 9,
     "artist": "Garland Jeffreys",
     "title": "Matador",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-662"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-662",
+    "releaseYear": 1979,
+    "isrc": "USAM17900388"
   },
   {
     "rank": 10,
     "artist": "Mike Krüger",
     "title": "Der Nippel",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-661"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-661",
+    "releaseYear": 1980,
+    "isrc": "DEEG22198931"
   },
   {
     "rank": 11,
     "artist": "Sugarhill Gang",
     "title": "Rapper's Delight",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-624"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-624",
+    "releaseYear": 1979,
+    "isrc": "GBAJE7900032"
   },
   {
     "rank": 12,
     "artist": "Marianne Faithfull",
     "title": "The Ballad Of Lucy Jordan",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-635"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-635",
+    "releaseYear": 1979,
+    "isrc": "GBAAN7900009"
   },
   {
     "rank": 13,
     "artist": "Lipps, Inc.",
     "title": "Funkytown",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-652"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-652",
+    "releaseYear": 1979,
+    "isrc": "USPR37902457"
   },
   {
     "rank": 14,
     "artist": "Secret Service",
     "title": "Oh Susie",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7502"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7502",
+    "releaseYear": 1979,
+    "isrc": "SEBFO9710014"
   },
   {
     "rank": 15,
     "artist": "Gibson Brothers",
     "title": "Que sera mi vida (If You Should Go)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-632"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-632",
+    "releaseYear": 1979,
+    "isrc": "FR58F7900160"
   },
   {
     "rank": 16,
     "artist": "Olivia Newton-John & Electric Light Orchestra",
     "title": "Xanadu",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-666"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-666",
+    "releaseYear": 1980,
+    "isrc": "USSM19801023"
   },
   {
     "rank": 17,
     "artist": "Saragossa Band",
     "title": "Zabadak",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14838"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14838",
+    "releaseYear": 1979,
+    "isrc": "DEA310804060"
   },
   {
     "rank": 18,
     "artist": "Dr. Hook",
     "title": "Sexy Eyes",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-653"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-653",
+    "releaseYear": 1979,
+    "isrc": "USCA28900176"
   },
   {
     "rank": 19,
     "artist": "ABBA",
     "title": "I Have A Dream",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-617"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-617",
+    "releaseYear": 1979,
+    "isrc": "SEAYD7901030"
   },
   {
     "rank": 20,
     "artist": "Matchbox",
     "title": "Midnite Dynamos",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-678"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-678",
+    "releaseYear": 1980,
+    "isrc": "GBAHS0500649"
   },
   {
     "rank": 21,
     "artist": "Hot Chocolate",
     "title": "No Doubt About It",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-669"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-669",
+    "releaseYear": 1980,
+    "isrc": "GBAYE8000032"
   },
   {
     "rank": 22,
     "artist": "Oliver Onions",
     "title": "Santa Maria",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-674"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-674",
+    "releaseYear": 1980,
+    "isrc": "DEA370801193"
   },
   {
     "rank": 23,
     "artist": "Johnny Logan",
     "title": "What's Another Year",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-647"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-647",
+    "releaseYear": 1980,
+    "isrc": "GBBBM8700009"
   },
   {
     "rank": 24,
     "artist": "Eruption",
     "title": "Go Johnnie Go (Keep On Walking, John B.)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-660"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-660",
+    "releaseYear": 1980,
+    "isrc": "DED169400111"
   },
   {
     "rank": 25,
     "artist": "Boney M.",
     "title": "I See A Boat On The River",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-649"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-649",
+    "releaseYear": 1980,
+    "isrc": "DED169300002"
   },
   {
     "rank": 26,
     "artist": "Secret Service",
     "title": "Ten O'Clock Postman",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7503"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7503",
+    "releaseYear": 1979,
+    "isrc": "SEBFO7910021"
   },
   {
     "rank": 27,
     "artist": "Orlando Riva Sound",
     "title": "Indian Reservation",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14851"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14851",
+    "releaseYear": 1979,
+    "isrc": "DEA817900016"
   },
   {
     "rank": 28,
     "artist": "Dschinghis Khan",
     "title": "Rom",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7042"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7042",
+    "releaseYear": 1980,
+    "isrc": "DEC718000035"
   },
   {
     "rank": 29,
     "artist": "AC/DC",
     "title": "Highway To Hell",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-12289"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-12289",
+    "releaseYear": 1979,
+    "isrc": "AUAP07900028"
   },
   {
     "rank": 30,
     "artist": "Electric Light Orchestra",
     "title": "Confusion",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6540"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6540",
+    "releaseYear": 1979,
+    "isrc": "USSM10015750"
   },
   {
     "rank": 31,
     "artist": "ABBA",
     "title": "The Winner Takes It All",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-668"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-668",
+    "releaseYear": 1980,
+    "isrc": "SEAYD8001020"
   },
   {
     "rank": 32,
     "artist": "Thom Pace",
     "title": "Maybe",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-611"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-611",
+    "releaseYear": 1977,
+    "isrc": "NLF057990051"
   },
   {
     "rank": 33,
     "artist": "The Alan Parsons Project",
     "title": "Lucifer",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7016"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7016",
+    "releaseYear": 1979,
+    "isrc": "USAR19700011"
   },
   {
     "rank": 34,
     "artist": "Spargo",
     "title": "You And Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16538"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16538",
+    "releaseYear": 1980,
+    "isrc": "NLC288000122"
   },
   {
     "rank": 35,
     "artist": "Gitte",
     "title": "Freu' dich bloß nicht zu früh",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17497"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17497",
+    "releaseYear": 1980,
+    "isrc": "DEC718000017"
   },
   {
     "rank": 36,
     "artist": "Chilly",
     "title": "We Are The Popkings",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16543"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16543",
+    "releaseYear": 1980,
+    "isrc": "DEUM71102309"
   },
   {
     "rank": 37,
     "artist": "Howard Carpendale",
     "title": "Wie frei willst du sein?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-636"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-636",
+    "releaseYear": 1979,
+    "isrc": "DEA340501230"
   },
   {
     "rank": 38,
     "artist": "Tony Holiday",
     "title": "Nie mehr allein sein",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17498"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17498",
+    "releaseYear": 1979,
+    "isrc": "DEF067904240"
   },
   {
     "rank": 39,
     "artist": "Orlando Riva Sound",
     "title": "Fire On The Water",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-126837"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-126837",
+    "releaseYear": 1979,
+    "isrc": null
   },
   {
     "rank": 40,
     "artist": "Goombay Dance Band",
     "title": "Aloha-Oe, Until We Meet Again",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-18062"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-18062",
+    "releaseYear": 1980,
+    "isrc": "DEK898000020"
   },
   {
     "rank": 41,
     "artist": "Roland Kaiser",
     "title": "Santa Maria",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-692"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-692",
+    "releaseYear": 1980,
+    "isrc": "DEC738000001"
   },
   {
     "rank": 42,
     "artist": "Blondie",
     "title": "Call Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-650"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-650",
+    "releaseYear": 1980,
+    "isrc": "USCH38900008"
   },
   {
     "rank": 43,
     "artist": "Buggles",
     "title": "Video Killed The Radio Star",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-610"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-610",
+    "releaseYear": 1979,
+    "isrc": "GBAAN7900013"
   },
   {
     "rank": 44,
     "artist": "Diana Ross",
     "title": "Upside Down",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-672"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-672",
+    "releaseYear": 1980,
+    "isrc": "USMO18000379"
   },
   {
     "rank": 45,
     "artist": "AC/DC",
     "title": "Touch Too Much",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-31816"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-31816",
+    "releaseYear": 1979,
+    "isrc": "AUAP07900040"
   },
   {
     "rank": 46,
     "artist": "Truck Stop",
     "title": "Der wilde wilde Westen",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-659"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-659",
+    "releaseYear": 1980,
+    "isrc": "DEF088000270"
   },
   {
     "rank": 47,
     "artist": "Fleetwood Mac",
     "title": "Tusk",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-27103"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-27103",
+    "releaseYear": 1979,
+    "isrc": "USWB19900206"
   },
   {
     "rank": 48,
     "artist": "B.A. Robertson",
     "title": "Bang Bang",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14847"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14847",
+    "releaseYear": 1979,
+    "isrc": "GBAHT0200731"
   },
   {
     "rank": 49,
     "artist": "Matchbox",
     "title": "Rockabilly Rebel",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-644"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-644",
+    "releaseYear": 1979,
+    "isrc": "GBAHS0300605"
   },
   {
     "rank": 50,
     "artist": "Ottawan",
     "title": "You're O.K.",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16063"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16063",
+    "releaseYear": 1980,
+    "isrc": "FR58F8000130"
   },
   {
     "rank": 51,
     "artist": "Sheila & B. Devotion",
     "title": "Spacer",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17419"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17419",
+    "releaseYear": 1979,
+    "isrc": "FRZ167900170"
   },
   {
     "rank": 52,
     "artist": "Gottlieb Wendehals",
     "title": "Herbert",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14853"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14853",
+    "releaseYear": 1979,
+    "isrc": "DEE537900308"
   },
   {
     "rank": 53,
     "artist": "Gibson Brothers",
     "title": "Mariana",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-675"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-675",
+    "releaseYear": 1980,
+    "isrc": "FR6V81957035"
   },
   {
     "rank": 54,
     "artist": "ABBA",
     "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-606"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-606",
+    "releaseYear": 1979,
+    "isrc": "SEAYD7901120"
   },
   {
     "rank": 55,
     "artist": "Dschinghis Khan",
     "title": "Hadschi Halef Omar",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7246"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7246",
+    "releaseYear": 1979,
+    "isrc": "DEC717900083"
   },
   {
     "rank": 56,
     "artist": "Queen",
     "title": "Crazy Little Thing Called Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-621"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-621",
+    "releaseYear": 1979,
+    "isrc": "GBUM71029612"
   },
   {
     "rank": 57,
     "artist": "Spinners",
     "title": "Working My Way Back To You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-657"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-657",
+    "releaseYear": 1979,
+    "isrc": "USAT20100914"
   },
   {
     "rank": 58,
     "artist": "Katja Ebstein",
     "title": "Abschied ist ein bißchen wie sterben",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-638"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-638",
+    "releaseYear": 1979,
+    "isrc": "DEA818000022"
   },
   {
     "rank": 59,
     "artist": "Boney M.",
     "title": "I'm Born Again",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-618"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-618",
+    "releaseYear": 1979,
+    "isrc": "DED167900015"
   },
   {
     "rank": 60,
     "artist": "Joe Bataan",
     "title": "Rap-O Clap-O",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-22165"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-22165",
+    "releaseYear": 1979,
+    "isrc": "USSA40658914"
   },
   {
     "rank": 61,
     "artist": "Bob Marley & The Wailers",
     "title": "Could You Be Loved",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-677"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-677",
+    "releaseYear": 1980,
+    "isrc": "USIR28000016"
   },
   {
     "rank": 62,
     "artist": "Blondie",
     "title": "Dreaming",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-23419"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-23419",
+    "releaseYear": 1979,
+    "isrc": "USCH38700006"
   },
   {
     "rank": 63,
     "artist": "Howard Carpendale",
     "title": "Nachts, wenn alles schläft",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14843"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14843",
+    "releaseYear": 1979,
+    "isrc": "DEA340501201"
   },
   {
     "rank": 64,
     "artist": "Paul McCartney",
     "title": "Coming Up",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-57788"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-57788",
+    "releaseYear": 1980,
+    "isrc": "GBCCS1000191"
   },
   {
     "rank": 65,
     "artist": "Gianna Nannini",
     "title": "America",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15372"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15372",
+    "releaseYear": 1979,
+    "isrc": "ITB007970578"
   },
   {
     "rank": 66,
     "artist": "Tony Christie",
     "title": "Sweet September",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-629"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-629",
+    "releaseYear": 1979,
+    "isrc": "DEC719100039"
   },
   {
     "rank": 67,
     "artist": "Barbara Dickson",
     "title": "January - February",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-24983"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-24983",
+    "releaseYear": 1980,
+    "isrc": "GBBBM8000010"
   },
   {
     "rank": 68,
     "artist": "Kelly Family",
     "title": "David's Song (Who'll Come With Me)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15546"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15546",
+    "releaseYear": 1979,
+    "isrc": "DEF067902540"
   },
   {
     "rank": 69,
     "artist": "Robert Palmer",
     "title": "What's It Take?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-33387"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-33387",
+    "releaseYear": 1979,
+    "isrc": "GBAAN7990002"
   },
   {
     "rank": 70,
     "artist": "Howard Carpendale",
     "title": "Es geht um mehr",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8640"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8640",
+    "releaseYear": 1980,
+    "isrc": "DEA340501222"
   },
   {
     "rank": 71,
     "artist": "Racey",
     "title": "Such A Night",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-106965"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-106965",
+    "releaseYear": 1979,
+    "isrc": "GBAYE7900064"
   },
   {
     "rank": 72,
     "artist": "Alan Sorrenti",
     "title": "Tu sei l'unica donna per me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-592"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-592",
+    "releaseYear": 1979,
+    "isrc": "ITD000500059"
   },
   {
     "rank": 73,
     "artist": "Sky",
     "title": "Toccata",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-125336"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-125336",
+    "releaseYear": 1980,
+    "isrc": "GBBLY1404163"
   },
   {
     "rank": 74,
     "artist": "Peter Kent",
     "title": "You're All I Need",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15946"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15946",
+    "releaseYear": 1980,
+    "isrc": "DEA310802983"
   },
   {
     "rank": 75,
     "artist": "Alan Sorrenti",
     "title": "Non so che darei",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-645"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-645",
+    "releaseYear": 1980,
+    "isrc": "ITA619702374"
   }
 ]

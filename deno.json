@@ -17,8 +17,8 @@
 		"start": "deno run -A xxx.js",
 		"scrape": "deno run -A tools/scrape-charts.js",
 		"enrich": "deno run -A tools/enrich-charts.js",
-		"merge": "deno run -A tools/merge-charts.js",
-		"colors": "deno run -A tools/analyze-cover-colors.js",
-		"check": "deno run --allow-read --allow-net tools/check-deezer-readable.js"
+		"merge": "deno run --allow-read --allow-run=git --allow-write=data/merged-charts.json tools/merge-charts.js",
+		"check": "deno run --allow-read --allow-run=git tools/merge-charts.js --check",
+		"api": "deno run --allow-net=127.0.0.1:8787,api.deezer.com api/dev.js"
 	}
 }

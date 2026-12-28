@@ -3,600 +3,827 @@
     "rank": 1,
     "artist": "Vangelis",
     "title": "Conquest Of Paradise",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2938"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2938",
+    "releaseYear": 1992,
+    "isrc": "GBAHS0200210"
   },
   {
     "rank": 2,
     "artist": "Coolio feat. L.V.",
     "title": "Gangsta's Paradise",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3110"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3110",
+    "releaseYear": 1995,
+    "isrc": "USTB10400128"
   },
   {
     "rank": 3,
     "artist": "Rednex",
     "title": "Wish You Were Here",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3018"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3018",
+    "releaseYear": 1995,
+    "isrc": "GBAHK9500015"
   },
   {
     "rank": 4,
     "artist": "The Cranberries",
     "title": "Zombie",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2936"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2936",
+    "releaseYear": 1994,
+    "isrc": "USIR29400443"
   },
   {
     "rank": 5,
     "artist": "Scatman John",
     "title": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2984"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2984",
+    "releaseYear": 1994,
+    "isrc": "DKELA9610005"
   },
   {
     "rank": 6,
     "artist": "Bryan Adams",
     "title": "Have You Ever Really Loved A Woman?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2996"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2996",
+    "releaseYear": 1995,
+    "isrc": "USAM19500599"
   },
   {
     "rank": 7,
     "artist": "Take That",
     "title": "Back For Good",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2991"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2991",
+    "releaseYear": 1995,
+    "isrc": "GBARL9500020"
   },
   {
     "rank": 8,
     "artist": "Mark 'Oh",
     "title": "Tears Don't Lie",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2923"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2923",
+    "releaseYear": 1994,
+    "isrc": "DEA310903996"
   },
   {
     "rank": 9,
     "artist": "La Bouche",
     "title": "Be My Lover",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2987"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2987",
+    "releaseYear": 1995,
+    "isrc": "DED160200012"
   },
   {
     "rank": 10,
     "artist": "Gompie",
     "title": "Alice, Who The X Is Alice?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3030"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3030",
+    "releaseYear": 1995,
+    "isrc": "NLS241200136"
   },
   {
     "rank": 11,
     "artist": "Scatman John",
     "title": "Scatman's World",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3038"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3038",
+    "releaseYear": 1995,
+    "isrc": "DKELA9610002"
   },
   {
     "rank": 12,
     "artist": "The Outhere Brothers",
     "title": "Boom Boom Boom",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3060"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3060",
+    "releaseYear": 1995,
+    "isrc": "CAU110914593",
+    "alternativeIsrcs": [
+      "DEB559513161"
+    ]
   },
   {
     "rank": 13,
     "artist": "Rednex",
     "title": "Cotton Eye Joe",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2886"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2886",
+    "releaseYear": 1994,
+    "isrc": "DEA319600881"
   },
   {
     "rank": 14,
     "artist": "Edwyn Collins",
     "title": "A Girl Like You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3055"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3055",
+    "releaseYear": 1994,
+    "isrc": "GB72T1100001"
   },
   {
     "rank": 15,
     "artist": "Die Fantastischen Vier",
     "title": "Sie ist weg",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3088"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3088",
+    "releaseYear": 1995,
+    "isrc": "DEE869500515"
   },
   {
     "rank": 16,
     "artist": "Rednex",
     "title": "Old Pop In An Oak",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2922"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2922",
+    "releaseYear": 1994,
+    "isrc": "GBAHK9500008"
   },
   {
     "rank": 17,
     "artist": "Das Modul",
     "title": "Computerliebe",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3015"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3015",
+    "releaseYear": 1995,
+    "isrc": "DED579405000",
+    "alternativeIsrcs": [
+      "DEZC62375113"
+    ]
   },
   {
     "rank": 18,
     "artist": "Offspring",
     "title": "Self Esteem",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6608"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6608",
+    "releaseYear": 1994,
+    "isrc": "USEP40710208"
   },
   {
     "rank": 19,
     "artist": "Technohead",
     "title": "I Wanna Be A Hippy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3071"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3071",
+    "releaseYear": 1994,
+    "isrc": "NLA329505840"
   },
   {
     "rank": 20,
     "artist": "Adiemus",
     "title": "Adiemus",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2974"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2974",
+    "releaseYear": 1995,
+    "isrc": "GBAAA9500006"
   },
   {
     "rank": 21,
     "artist": "Sin With Sebastian",
     "title": "Shut Up (And Sleep With Me)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3065"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3065",
+    "releaseYear": 1995,
+    "isrc": "DED149400149",
+    "alternativeIsrcs": [
+      "USX9P1318548"
+    ]
   },
   {
     "rank": 22,
     "artist": "Dolls United feat. Jim Knopf & Lukas der Lokomotivführer",
     "title": "Eine Insel mit zwei Bergen",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3131"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3131",
+    "releaseYear": 1995,
+    "isrc": "DEA619562320"
   },
   {
     "rank": 23,
     "artist": "The Connells",
     "title": "'74-'75",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2966"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2966",
+    "releaseYear": 1993,
+    "isrc": "USRZ51010979"
   },
   {
     "rank": 24,
     "artist": "20 Fingers feat. Gillette",
     "title": "Short Dick Man",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15895"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15895",
+    "releaseYear": 1994,
+    "isrc": "CAU119405470"
   },
   {
     "rank": 25,
     "artist": "Dune",
     "title": "Hardcore Vibes",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3003"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3003",
+    "releaseYear": 1994,
+    "isrc": "DED579504450"
   },
   {
     "rank": 26,
     "artist": "Shaggy",
     "title": "Boombastic",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3090"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3090",
+    "releaseYear": 1995,
+    "isrc": "GBAAA9500003"
   },
   {
     "rank": 27,
     "artist": "Andru Donalds",
     "title": "Mishale",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2977"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2977",
+    "releaseYear": 1994,
+    "isrc": "USBN29400135"
   },
   {
     "rank": 28,
     "artist": "Die Doofen",
     "title": "Mief! (Nimm mich jetzt, auch wenn ich stinke!)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3047"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3047",
+    "releaseYear": 1995,
+    "isrc": "DED149500016"
   },
   {
     "rank": 29,
     "artist": "Ini Kamoze",
     "title": "Here Comes The Hotstepper",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2939"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2939",
+    "releaseYear": 1994,
+    "isrc": "USSM19402084"
   },
   {
     "rank": 30,
     "artist": "Michael Jackson",
     "title": "You Are Not Alone",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3073"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3073",
+    "releaseYear": 1995,
+    "isrc": "USSM19500002"
   },
   {
     "rank": 31,
     "artist": "Diana King",
     "title": "Shy Guy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3056"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3056",
+    "releaseYear": 1994,
+    "isrc": "USSM19702470"
   },
   {
     "rank": 32,
     "artist": "East 17",
     "title": "Stay Another Day",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2915"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2915",
+    "releaseYear": 1994,
+    "isrc": "GBANR9400084",
+    "alternativeIsrcs": [
+      "GBAAP9400300"
+    ]
   },
   {
     "rank": 33,
     "artist": "Sparks",
     "title": "When Do I Get To Sing \"My Way\"",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2988"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2988",
+    "releaseYear": 1994,
+    "isrc": "DEC689400705",
+    "alternativeIsrcs": [
+      "GB5KW1902028"
+    ]
   },
   {
     "rank": 34,
     "artist": "Snap! feat. Summer",
     "title": "The First The Last Eternity",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2976"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2976",
+    "releaseYear": 1994,
+    "isrc": "DEC229400707"
   },
   {
     "rank": 35,
     "artist": "Charly Lownoise & Mental Theo",
     "title": "Wonderfull Days",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3075"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3075",
+    "releaseYear": 1994,
+    "isrc": "NLS241502799"
   },
   {
     "rank": 36,
     "artist": "E-Rotic",
     "title": "Fred Come To Bed",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3001"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3001",
+    "releaseYear": 1995,
+    "isrc": "DEQ090200002"
   },
   {
     "rank": 37,
     "artist": "Nightcrawlers",
     "title": "Push The Feeling On",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3002"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3002",
+    "releaseYear": 1992,
+    "isrc": "GBANY9500081"
   },
   {
     "rank": 38,
     "artist": "TLC",
     "title": "Waterfalls",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3077"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3077",
+    "releaseYear": 1994,
+    "isrc": "USLF20400001"
   },
   {
     "rank": 39,
     "artist": "Caught In The Act",
     "title": "Love Is Everywhere",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2972"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2972",
+    "releaseYear": 1994,
+    "isrc": "DEA319600884"
   },
   {
     "rank": 40,
     "artist": "Green Day",
     "title": "Basket Case",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-9771"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-9771",
+    "releaseYear": 1994,
+    "isrc": "USRE19900151"
   },
   {
     "rank": 41,
     "artist": "Mark 'Oh",
     "title": "Droste, hörst du mich?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3012"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3012",
+    "releaseYear": 1995,
+    "isrc": "DEA310904001"
   },
   {
     "rank": 42,
     "artist": "Die Ärzte",
     "title": "Ein Song namens Schunder",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3081"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3081",
+    "releaseYear": 1995,
+    "isrc": "DEF089503190",
+    "alternativeIsrcs": [
+      "DEF089503340"
+    ]
   },
   {
     "rank": 43,
     "artist": "The Kelly Family",
     "title": "An Angel",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2914"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2914",
+    "releaseYear": 1994,
+    "isrc": "DEC649500267"
   },
   {
     "rank": 44,
     "artist": "Luniz",
     "title": "I Got 5 On It",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3120"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3120",
+    "releaseYear": 1995,
+    "isrc": "USVI29500015"
   },
   {
     "rank": 45,
     "artist": "Das Modul",
     "title": "Kleine Maus",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3053"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3053",
+    "releaseYear": 1995,
+    "isrc": "DED579503600",
+    "alternativeIsrcs": [
+      "DEZC62375118"
+    ]
   },
   {
     "rank": 46,
     "artist": "20 Fingers feat. Roula",
     "title": "Lick It",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3008"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3008",
+    "releaseYear": 1994,
+    "isrc": "CAU119605484"
   },
   {
     "rank": 47,
     "artist": "Die Prinzen",
     "title": "Du musst ein Schwein sein",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3005"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3005",
+    "releaseYear": 1995,
+    "isrc": "DEC739500180"
   },
   {
     "rank": 48,
     "artist": "Michael Jackson",
     "title": "Earth Song",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3114"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3114",
+    "releaseYear": 1995,
+    "isrc": "USSM19500010"
   },
   {
     "rank": 49,
     "artist": "XXL feat. Peter 'Cool Man' Steiner",
     "title": "It's Cool Man",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2925"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2925",
+    "releaseYear": 1994,
+    "isrc": "DEB170003906"
   },
   {
     "rank": 50,
     "artist": "Fun Factory",
     "title": "I Wanna B With U",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-11058"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-11058",
+    "releaseYear": 1995,
+    "isrc": "DEN061600646"
   },
   {
     "rank": 51,
     "artist": "N-Trance feat. Ricardo Da Force",
     "title": "Stayin' Alive",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3100"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3100",
+    "releaseYear": 1995,
+    "isrc": "GBCFZ9500000"
   },
   {
     "rank": 52,
     "artist": "U2",
     "title": "Hold Me, Thrill Me, Kiss Me, Kill Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3037"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3037",
+    "releaseYear": 1995,
+    "isrc": "GBAAN0201228"
   },
   {
     "rank": 53,
     "artist": "E-Rotic",
     "title": "Max Don't Have Sex With Your Ex",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2942"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2942",
+    "releaseYear": 1994,
+    "isrc": "DEQ090200001"
   },
   {
     "rank": 54,
     "artist": "Simply Red",
     "title": "Fairground",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3101"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3101",
+    "releaseYear": 1995,
+    "isrc": "GBCRL0800624"
   },
   {
     "rank": 55,
     "artist": "Scooter",
     "title": "Friends",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3032"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3032",
+    "releaseYear": 1995,
+    "isrc": "DEN061302564"
   },
   {
     "rank": 56,
     "artist": "Scooter",
     "title": "Move Your Ass!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2949"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2949",
+    "releaseYear": 1995,
+    "isrc": "DEN270200144"
   },
   {
     "rank": 57,
     "artist": "La Bouche",
     "title": "Fallin' In Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3042"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3042",
+    "releaseYear": 1995,
+    "isrc": "DED169500060",
+    "alternativeIsrcs": [
+      "DED169500048"
+    ]
   },
   {
     "rank": 58,
     "artist": "Star Wash",
     "title": "Disco Fans",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16033"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16033",
+    "releaseYear": 1995,
+    "isrc": "USBRC1001204"
   },
   {
     "rank": 59,
     "artist": "Pur",
     "title": "Ich lieb' dich (egal wie das klingt)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-9286"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-9286",
+    "releaseYear": 1995,
+    "isrc": "DEA340201617"
   },
   {
     "rank": 60,
     "artist": "DJ BoBo",
     "title": "Freedom",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3093"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3093",
+    "releaseYear": 1994,
+    "isrc": "DEMI69500027"
   },
   {
     "rank": 61,
     "artist": "Interactive",
     "title": "Forever Young",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2935"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2935",
+    "releaseYear": 1994,
+    "isrc": "DEP999400097"
   },
   {
     "rank": 62,
     "artist": "Céline Dion",
     "title": "Think Twice",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2985"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2985",
+    "releaseYear": 1993,
+    "isrc": "CAC229900138"
   },
   {
     "rank": 63,
     "artist": "Charly Lownoise & Mental Theo",
     "title": "Stars",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3087"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3087",
+    "releaseYear": 1995,
+    "isrc": "NLS241600371"
   },
   {
     "rank": 64,
     "artist": "Die Schlümpfe",
     "title": "Schlumpfen Cowboy Joe",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-21288"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-21288",
+    "releaseYear": 1995,
+    "isrc": "FRX201778187"
   },
   {
     "rank": 65,
     "artist": "Janet Jackson",
     "title": "Whoops Now",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2997"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2997",
+    "releaseYear": 1993,
+    "isrc": "GBAAA9301398"
   },
   {
     "rank": 66,
     "artist": "Seal",
     "title": "Kiss From A Rose",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3089"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3089",
+    "releaseYear": 1994,
+    "isrc": "USWB19900917"
   },
   {
     "rank": 67,
     "artist": "The Kelly Family",
     "title": "Roses Of Red",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3048"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3048",
+    "releaseYear": 1994,
+    "isrc": "DEC649500277"
   },
   {
     "rank": 68,
     "artist": "Kenny \"Dope\" pres. The Bucketheads",
     "title": "The Bomb! (These Sounds Fall Into My Mind)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3014"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3014",
+    "releaseYear": 1995,
+    "isrc": "USRK31100015"
   },
   {
     "rank": 69,
     "artist": "Smokie",
     "title": "Who The F... Is Alice?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-18377"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-18377",
+    "releaseYear": 1995,
+    "isrc": "DENC32100052"
   },
   {
     "rank": 70,
     "artist": "Scooter",
     "title": "Endless Summer",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3074"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3074",
+    "releaseYear": 1995,
+    "isrc": "DEN061302576"
   },
   {
     "rank": 71,
     "artist": "DJ BoBo",
     "title": "There Is A Party",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3031"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3031",
+    "releaseYear": 1995,
+    "isrc": "DEMI60600008"
   },
   {
     "rank": 72,
     "artist": "The Bates",
     "title": "Billie Jean",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3066"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3066",
+    "releaseYear": 1995,
+    "isrc": "DEG129500021"
   },
   {
     "rank": 73,
     "artist": "Madonna",
     "title": "Take A Bow",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2945"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2945",
+    "releaseYear": 1994,
+    "isrc": "USWB19400272"
   },
   {
     "rank": 74,
     "artist": "Take That",
     "title": "Never Forget",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3064"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3064",
+    "releaseYear": 1995,
+    "isrc": "GBARL9500200"
   },
   {
     "rank": 75,
     "artist": "Just Friends",
     "title": "Ever And Ever",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3107"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3107",
+    "releaseYear": 1995,
+    "isrc": null
   },
   {
     "rank": 76,
     "artist": "E-Rotic",
     "title": "Sex On The Phone",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3057"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3057",
+    "releaseYear": 1995,
+    "isrc": "DEQ090300003"
   },
   {
     "rank": 77,
     "artist": "Bon Jovi",
     "title": "This Ain't A Love Song",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3021"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3021",
+    "releaseYear": 1995,
+    "isrc": "USMR19505102"
   },
   {
     "rank": 78,
     "artist": "Interactive",
     "title": "Living Without Your Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3004"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3004",
+    "releaseYear": 1995,
+    "isrc": "DEP999500106"
   },
   {
     "rank": 79,
     "artist": "Elton John",
     "title": "Circle Of Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2904"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2904",
+    "releaseYear": 1994,
+    "isrc": "USWD10110145"
   },
   {
     "rank": 80,
     "artist": "Schwester S.",
     "title": "Ja klar",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8962"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8962",
+    "releaseYear": 1995,
+    "isrc": "DEP950401172"
   },
   {
     "rank": 81,
     "artist": "Marusha",
     "title": "Deep",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3045"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3045",
+    "releaseYear": 1995,
+    "isrc": "DEE199500130"
   },
   {
     "rank": 82,
     "artist": "Dr. Dre",
     "title": "Keep Their Heads Ringin'",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3121"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3121",
+    "releaseYear": 1995,
+    "isrc": "USPO19550012"
   },
   {
     "rank": 83,
     "artist": "Moby",
     "title": "Feeling So Real",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2965"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2965",
+    "releaseYear": 1994,
+    "isrc": "GBAJH0300287"
   },
   {
     "rank": 84,
     "artist": "Caught In The Act",
     "title": "My Arms Keep Missing You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3016"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3016",
+    "releaseYear": 1995,
+    "isrc": "DEA310903167"
   },
   {
     "rank": 85,
     "artist": "RMB",
     "title": "Experience (Follow Me)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7543"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7543",
+    "releaseYear": 1995,
+    "isrc": "DED579504760",
+    "alternativeIsrcs": [
+      "DEZ650510817"
+    ]
   },
   {
     "rank": 86,
     "artist": "Fun Factory",
     "title": "Celebration",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-9774"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-9774",
+    "releaseYear": 1995,
+    "isrc": "DEN061600644"
   },
   {
     "rank": 87,
     "artist": "Bon Jovi",
     "title": "Always",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2866"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2866",
+    "releaseYear": 1994,
+    "isrc": "USPR39412221"
   },
   {
     "rank": 88,
     "artist": "Sandmann's Dummies feat. Pitty Platsch & Schnatte Rienchen",
     "title": "Ach du meine Nase",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8566"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8566",
+    "releaseYear": 1994,
+    "isrc": "DEC739400769"
   },
   {
     "rank": 89,
     "artist": "DJ BoBo",
     "title": "Love Is All Around",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2948"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2948",
+    "releaseYear": 1994,
+    "isrc": "DEMI69400010"
   },
   {
     "rank": 90,
     "artist": "Celvin Rotane",
     "title": "I Believe (uuh!)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3067"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3067",
+    "releaseYear": 1994,
+    "isrc": "DEG840400460"
   },
   {
     "rank": 91,
     "artist": "Culture Beat",
     "title": "Inside Out",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3116"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3116",
+    "releaseYear": 1995,
+    "isrc": "DEPT99500100"
   },
   {
     "rank": 92,
     "artist": "Captain Hollywood Project",
     "title": "Flying High",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2933"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2933",
+    "releaseYear": 1994,
+    "isrc": "DEMI60900107"
   },
   {
     "rank": 93,
     "artist": "Freak Power",
     "title": "Turn On, Tune In, Cop Out",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3034"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3034",
+    "releaseYear": 1993,
+    "isrc": "GBANY9300027"
   },
   {
     "rank": 94,
     "artist": "Whigfield",
     "title": "Another Day",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2924"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2924",
+    "releaseYear": 1994,
+    "isrc": "IT00D9400101"
   },
   {
     "rank": 95,
     "artist": "Michael Jackson & Janet Jackson",
     "title": "Scream",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3026"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3026",
+    "releaseYear": 1995,
+    "isrc": "USSM19500006"
   },
   {
     "rank": 96,
     "artist": "Dune",
     "title": "Are You Ready To Fly",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3059"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3059",
+    "releaseYear": 1995,
+    "isrc": "DED579504190"
   },
   {
     "rank": 97,
     "artist": "Fettes Brot",
     "title": "Nordisch By Nature",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10761"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10761",
+    "releaseYear": 1995,
+    "isrc": "DEAH91600031"
   },
   {
     "rank": 98,
     "artist": "Mike & The Mechanics",
     "title": "Over My Shoulder",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2994"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2994",
+    "releaseYear": 1994,
+    "isrc": "GBUM71305553"
   },
   {
     "rank": 99,
     "artist": "Alex Party",
     "title": "Don't Give Me Your Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3020"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-3020",
+    "releaseYear": 1994,
+    "isrc": "ITC899400015"
   },
   {
     "rank": 100,
     "artist": "Jam & Spoon's Hands On Yello",
     "title": "You Gotta Say Yes To Another Excess",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-216927"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-216927",
+    "releaseYear": 1995,
+    "isrc": "DED579404820"
   }
 ]

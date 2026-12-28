@@ -3,600 +3,803 @@
     "rank": 1,
     "artist": "Matthias Reim",
     "title": "Verdammt - ich lieb' dich",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2127"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2127",
+    "releaseYear": 1990,
+    "isrc": "DEF069002600",
+    "alternativeIsrcs": [
+      "DEA651000005"
+    ]
   },
   {
     "rank": 2,
     "artist": "Sinéad O'Connor",
     "title": "Nothing Compares 2 U",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2075"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2075",
+    "releaseYear": 1990,
+    "isrc": "GBAYK9000017"
   },
   {
     "rank": 3,
     "artist": "Phil Collins",
     "title": "Another Day In Paradise",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2046"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2046",
+    "releaseYear": 1989,
+    "isrc": "USRH11602150"
   },
   {
     "rank": 4,
     "artist": "Snap!",
     "title": "The Power",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2094"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2094",
+    "releaseYear": 1990,
+    "isrc": "DEC229000107"
   },
   {
     "rank": 5,
     "artist": "Snap!",
     "title": "Ooops Up",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2130"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2130",
+    "releaseYear": 1990,
+    "isrc": "DEC229000207"
   },
   {
     "rank": 6,
     "artist": "DNA feat. Suzanne Vega",
     "title": "Tom's Diner",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2157"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2157",
+    "releaseYear": 1990,
+    "isrc": "USAM19104302"
   },
   {
     "rank": 7,
     "artist": "Nick Kamen",
     "title": "I Promised Myself",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2107"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2107",
+    "releaseYear": 1990,
+    "isrc": "GBAHT1400334"
   },
   {
     "rank": 8,
     "artist": "UB40",
     "title": "Kingston Town",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2161"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2161",
+    "releaseYear": 1989,
+    "isrc": "GBAAA8900032"
   },
   {
     "rank": 9,
     "artist": "Guru Josh",
     "title": "Infinity (1990's... Time For The Guru)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2118"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2118",
+    "releaseYear": 1989,
+    "isrc": "GBARL9000068"
   },
   {
     "rank": 10,
     "artist": "Depeche Mode",
     "title": "Enjoy The Silence",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2078"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2078",
+    "releaseYear": 1990,
+    "isrc": "GBAJH9800146"
   },
   {
     "rank": 11,
     "artist": "Alannah Myles",
     "title": "Black Velvet",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2109"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2109",
+    "releaseYear": 1989,
+    "isrc": "USAT20103053"
   },
   {
     "rank": 12,
     "artist": "Twenty 4 Seven feat. Capt. Hollywood",
     "title": "I Can't Stand It!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2115"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2115",
+    "releaseYear": 1990,
+    "isrc": "ATR981161132"
   },
   {
     "rank": 13,
     "artist": "Lisa Stansfield",
     "title": "All Around The World",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2048"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2048",
+    "releaseYear": 1989,
+    "isrc": "GBARK8900003"
   },
   {
     "rank": 14,
     "artist": "Dusty Springfield",
     "title": "In Private",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17656"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17656",
+    "releaseYear": 1989,
+    "isrc": "GBAYE8900059"
   },
   {
     "rank": 15,
     "artist": "Roxette",
     "title": "It Must Have Been Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2131"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2131",
+    "releaseYear": 1990,
+    "isrc": "SEAMA8777131"
   },
   {
     "rank": 16,
     "artist": "Die Wildecker Herzbuben",
     "title": "Herzilein",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16165"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16165",
+    "releaseYear": 1989,
+    "isrc": "DEC738900002"
   },
   {
     "rank": 17,
     "artist": "MC Hammer",
     "title": "U Can't Touch This",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2141"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2141",
+    "releaseYear": 1990,
+    "isrc": "USCA29000294"
   },
   {
     "rank": 18,
     "artist": "Matthias Reim",
     "title": "Ich hab' geträumt von dir",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2171"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2171",
+    "releaseYear": 1990,
+    "isrc": "DEA651000010"
   },
   {
     "rank": 19,
     "artist": "Madonna",
     "title": "Vogue",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2101"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2101",
+    "releaseYear": 1990,
+    "isrc": "USWB19902795"
   },
   {
     "rank": 20,
     "artist": "P.M. Sampson & Double Key",
     "title": "We Love To Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17670"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17670",
+    "releaseYear": 1990,
+    "isrc": "DEE869000013"
   },
   {
     "rank": 21,
     "artist": "Adamski",
     "title": "Killer",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2146"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2146",
+    "releaseYear": 1990,
+    "isrc": "GBBBY0300048"
   },
   {
     "rank": 22,
     "artist": "Londonbeat",
     "title": "I've Been Thinking About You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2183"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2183",
+    "releaseYear": 1990,
+    "isrc": "GBARL9000091"
   },
   {
     "rank": 23,
     "artist": "Edoardo Bennato & Gianna Nannini",
     "title": "Un'estate italiana",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2070"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2070",
+    "releaseYear": 1989,
+    "isrc": "ITZ040000602"
   },
   {
     "rank": 24,
     "artist": "Gerard Joling",
     "title": "No More Bolero's",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15000"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15000",
+    "releaseYear": 1989,
+    "isrc": "NLW2R1704297"
   },
   {
     "rank": 25,
     "artist": "Milli Vanilli",
     "title": "Girl I'm Gonna Miss You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2032"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2032",
+    "releaseYear": 1988,
+    "isrc": "DEC732300008"
   },
   {
     "rank": 26,
     "artist": "Kaoma",
     "title": "Lambada",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1995"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-1995",
+    "releaseYear": 1989,
+    "isrc": "FR6V89602629"
   },
   {
     "rank": 27,
     "artist": "Laid Back",
     "title": "Bakerman",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2092"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2092",
+    "releaseYear": 1989,
+    "isrc": "DKFN70700201"
   },
   {
     "rank": 28,
     "artist": "Ice MC",
     "title": "Easy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2055"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2055",
+    "releaseYear": 1989,
+    "isrc": "IT00C8900201"
   },
   {
     "rank": 29,
     "artist": "Maxi Priest",
     "title": "Close To You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2167"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2167",
+    "releaseYear": 1990,
+    "isrc": "GBAPX9000001"
   },
   {
     "rank": 30,
     "artist": "Sydney Youngblood",
     "title": "Sit And Wait",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2059"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2059",
+    "releaseYear": 1989,
+    "isrc": "GBAAA8900038"
   },
   {
     "rank": 31,
     "artist": "Billy Joel",
     "title": "We Didn't Start The Fire",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-11806"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-11806",
+    "releaseYear": 1989,
+    "isrc": "USSM10312345"
   },
   {
     "rank": 32,
     "artist": "Werner",
     "title": "Pump ab das Bier",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2087"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2087",
+    "releaseYear": 1989,
+    "isrc": "DEEG22583192"
   },
   {
     "rank": 33,
     "artist": "Sandra",
     "title": "Hiroshima",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2076"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2076",
+    "releaseYear": 1990,
+    "isrc": "DEG129201114"
   },
   {
     "rank": 34,
     "artist": "Technotronic",
     "title": "Get Up! (Before The Night Is Over)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2069"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2069",
+    "releaseYear": 1989,
+    "isrc": "BED019001477"
   },
   {
     "rank": 35,
     "artist": "F.P.I. Project",
     "title": "Rich In Paradise \"Going Back To My Roots\"",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2085"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2085",
+    "releaseYear": 1989,
+    "isrc": "ITDW01200046"
   },
   {
     "rank": 36,
     "artist": "Technotronic feat. Felly",
     "title": "Pump Up The Jam",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2026"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2026",
+    "releaseYear": 1989,
+    "isrc": "BED018901375"
   },
   {
     "rank": 37,
     "artist": "Rob'n'Raz feat. Leila K.",
     "title": "Got To Get",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2071"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2071",
+    "releaseYear": 1989,
+    "isrc": "SEPQA0005100"
   },
   {
     "rank": 38,
     "artist": "Beats International",
     "title": "Dub Be Good To Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2099"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2099",
+    "releaseYear": 1990,
+    "isrc": "GBUM70604693"
   },
   {
     "rank": 39,
     "artist": "Erste Allgemeine Verunsicherung",
     "title": "Ding Dong",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2106"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2106",
+    "releaseYear": 1990,
+    "isrc": "ATB792030303"
   },
   {
     "rank": 40,
     "artist": "Arthur Baker and The Backbeat Disciples feat. Al Green",
     "title": "The Message Is Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10261"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10261",
+    "releaseYear": 1989,
+    "isrc": "USAM18900011"
   },
   {
     "rank": 41,
     "artist": "Stefan Waggershausen & Viktor Lazlo",
     "title": "Das erste Mal tat's noch weh",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2128"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2128",
+    "releaseYear": 1990,
+    "isrc": "DEM590300207"
   },
   {
     "rank": 42,
     "artist": "Enigma",
     "title": "Sadeness Part I",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2194"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2194",
+    "releaseYear": 1990,
+    "isrc": "DEG129000013"
   },
   {
     "rank": 43,
     "artist": "New Kids On The Block",
     "title": "Step By Step",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2133"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2133",
+    "releaseYear": 1990,
+    "isrc": "USSM19917887"
   },
   {
     "rank": 44,
     "artist": "Frank Zander",
     "title": "Hier kommt Kurt",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2119"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2119",
+    "releaseYear": 1989,
+    "isrc": "DEC489900054"
   },
   {
     "rank": 45,
     "artist": "Roxette",
     "title": "Listen To Your Heart",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2039"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2039",
+    "releaseYear": 1988,
+    "isrc": "SEAME8878130"
   },
   {
     "rank": 46,
     "artist": "M.C. Sar & The Real McCoy",
     "title": "It's On You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2153"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2153",
+    "releaseYear": 1990,
+    "isrc": "NLP439000058"
   },
   {
     "rank": 47,
     "artist": "Eros Ramazzotti",
     "title": "Se bastasse una canzone",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2105"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2105",
+    "releaseYear": 1990,
+    "isrc": "ITB009700365"
   },
   {
     "rank": 48,
     "artist": "Phil Collins",
     "title": "I Wish It Would Rain Down",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2072"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2072",
+    "releaseYear": 1989,
+    "isrc": "USRH11602149"
   },
   {
     "rank": 49,
     "artist": "David A. Stewart feat. Candy Dulfer",
     "title": "Lily Was Here",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2081"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2081",
+    "releaseYear": 1989,
+    "isrc": "GBARL8900064"
   },
   {
     "rank": 50,
     "artist": "Roxette",
     "title": "Dangerous",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2086"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2086",
+    "releaseYear": 1988,
+    "isrc": "SEAME8878080"
   },
   {
     "rank": 51,
     "artist": "Bizz Nizz",
     "title": "Don't Miss The Partyline",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7212"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7212",
+    "releaseYear": 1989,
+    "isrc": "BEAA19100001"
   },
   {
     "rank": 52,
     "artist": "Black Box",
     "title": "Ride On Time",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2031"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2031",
+    "releaseYear": 1989,
+    "isrc": "GBCMX0509001"
   },
   {
     "rank": 53,
     "artist": "Snap!",
     "title": "Cult Of Snap",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2174"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2174",
+    "releaseYear": 1990,
+    "isrc": "DET189000300"
   },
   {
     "rank": 54,
     "artist": "Wilson Phillips",
     "title": "Hold On",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2129"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2129",
+    "releaseYear": 1990,
+    "isrc": "USCA29001689"
   },
   {
     "rank": 55,
     "artist": "Vaya Con Dios",
     "title": "What's A Woman?",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2114"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2114",
+    "releaseYear": 1990,
+    "isrc": "BEF019920001"
   },
   {
     "rank": 56,
     "artist": "Sydney Youngblood",
     "title": "If Only I Could",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2038"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2038",
+    "releaseYear": 1989,
+    "isrc": "GBAAA8900024"
   },
   {
     "rank": 57,
     "artist": "Norbert und die Feiglinge",
     "title": "Manta",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-18757"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-18757",
+    "releaseYear": 1990,
+    "isrc": "DEYX82611011"
   },
   {
     "rank": 58,
     "artist": "Toto Cutugno",
     "title": "Insieme: 1992",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2121"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2121",
+    "releaseYear": 1990,
+    "isrc": "ITB261002520"
   },
   {
     "rank": 59,
     "artist": "Culture Beat feat. Jo van Nelsen",
     "title": "Der Erdbeermund",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7200"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7200",
+    "releaseYear": 1989,
+    "isrc": "DEPT99100117"
   },
   {
     "rank": 60,
     "artist": "Soul II Soul",
     "title": "Get A Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2057"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2057",
+    "releaseYear": 1989,
+    "isrc": "GBAAA8900056"
   },
   {
     "rank": 61,
     "artist": "Technotronic",
     "title": "Megamix",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2150"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2150",
+    "releaseYear": 1990,
+    "isrc": "BED019000494"
   },
   {
     "rank": 62,
     "artist": "49ers",
     "title": "Touch Me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2079"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2079",
+    "releaseYear": 1989,
+    "isrc": "DEA310904822"
   },
   {
     "rank": 63,
     "artist": "Depeche Mode",
     "title": "Policy Of Truth",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2122"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2122",
+    "releaseYear": 1990,
+    "isrc": "GBAJH0600293"
   },
   {
     "rank": 64,
     "artist": "Stevie B.",
     "title": "The Stevie B. Megamix",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-129962"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-129962",
+    "releaseYear": 1990,
+    "isrc": "BXTNN1700069"
   },
   {
     "rank": 65,
     "artist": "Erste Allgemeine Verunsicherung",
     "title": "Samurai",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2152"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2152",
+    "releaseYear": 1990,
+    "isrc": "ATB792030311"
   },
   {
     "rank": 66,
     "artist": "Billy Joel",
     "title": "Leningrad",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7049"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7049",
+    "releaseYear": 1989,
+    "isrc": "USSM18900260"
   },
   {
     "rank": 67,
     "artist": "Was (Not Was)",
     "title": "Papa Was A Rolling Stone",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2138"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2138",
+    "releaseYear": 1990,
+    "isrc": "DEN120401899"
   },
   {
     "rank": 68,
     "artist": "Double Trouble & Rebel MC",
     "title": "Street Tuff",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2044"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2044",
+    "releaseYear": 1989,
+    "isrc": "NLML68000312"
   },
   {
     "rank": 69,
     "artist": "Black Box",
     "title": "I Don't Know Anybody Else",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2083"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2083",
+    "releaseYear": 1990,
+    "isrc": "GBCMX0609004"
   },
   {
     "rank": 70,
     "artist": "Jive Bunny And The Mastermixers",
     "title": "That's What I Like",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2033"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2033",
+    "releaseYear": 1989,
+    "isrc": "GBCMJ9904098"
   },
   {
     "rank": 71,
     "artist": "Elton John",
     "title": "Sacrifice",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2054"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2054",
+    "releaseYear": 1989,
+    "isrc": "GBALX8900001"
   },
   {
     "rank": 72,
     "artist": "Nena",
     "title": "Wunder gescheh'n",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8855"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8855",
+    "releaseYear": 1989,
+    "isrc": "DEE868900020"
   },
   {
     "rank": 73,
     "artist": "Herbert Grönemeyer",
     "title": "Deine Liebe klebt",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-31892"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-31892",
+    "releaseYear": 1990,
+    "isrc": "DEC610800617"
   },
   {
     "rank": 74,
     "artist": "Guru Josh",
     "title": "Whose Law (Is It Anyway)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2142"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2142",
+    "releaseYear": 1990,
+    "isrc": "GBARL9000071"
   },
   {
     "rank": 75,
     "artist": "Pet Shop Boys",
     "title": "So Hard",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2176"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2176",
+    "releaseYear": 1990,
+    "isrc": "GBCEW9000001"
   },
   {
     "rank": 76,
     "artist": "Innocence",
     "title": "Natural Thing",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17665"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17665",
+    "releaseYear": 1990,
+    "isrc": "GBAYK9400133"
   },
   {
     "rank": 77,
     "artist": "Partners In Kryme",
     "title": "Turtle Power!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2162"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2162",
+    "releaseYear": 1990,
+    "isrc": "USSB29000010"
   },
   {
     "rank": 78,
     "artist": "Westernhagen",
     "title": "Weil ich dich liebe",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-22609"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-22609",
+    "releaseYear": 1989,
+    "isrc": "DEA620000973"
   },
   {
     "rank": 79,
     "artist": "The Atmosphere introducing Mae B",
     "title": "Atm-Oz-Fear",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-21006"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-21006",
+    "releaseYear": 1989,
+    "isrc": null
   },
   {
     "rank": 80,
     "artist": "Adventures Of Stevie V",
     "title": "Dirty Cash (Money Talks)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2137"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2137",
+    "releaseYear": 1989,
+    "isrc": "GBDGN0900048"
   },
   {
     "rank": 81,
     "artist": "Gary Moore",
     "title": "Still Got The Blues (For You)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8152"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8152",
+    "releaseYear": 1990,
+    "isrc": "GBAAA9000090"
   },
   {
     "rank": 82,
     "artist": "Belinda Carlisle",
     "title": "La luna",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2073"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2073",
+    "releaseYear": 1989,
+    "isrc": "GBBLG8900372"
   },
   {
     "rank": 83,
     "artist": "Paula Abdul",
     "title": "Opposites Attract",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2088"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2088",
+    "releaseYear": 1988,
+    "isrc": "USVI28800019"
   },
   {
     "rank": 84,
     "artist": "New Kids On The Block",
     "title": "You Got It (The Right Stuff)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-57751"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-57751",
+    "releaseYear": 1988,
+    "isrc": "USSM18700355"
   },
   {
     "rank": 85,
     "artist": "Erasure",
     "title": "Blue Savannah",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10432"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10432",
+    "releaseYear": 1989,
+    "isrc": "GBAJH0000239"
   },
   {
     "rank": 86,
     "artist": "a-ha",
     "title": "Crying In The Rain",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2192"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2192",
+    "releaseYear": 1990,
+    "isrc": "USWB10107606"
   },
   {
     "rank": 87,
     "artist": "Jon Bon Jovi",
     "title": "Blaze Of Glory",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2149"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2149",
+    "releaseYear": 1990,
+    "isrc": "USPG19090003"
   },
   {
     "rank": 88,
     "artist": "David Hanselmann",
     "title": "Go Get The Cup",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17668"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17668",
+    "releaseYear": 1990,
+    "isrc": "DEE840692170"
   },
   {
     "rank": 89,
     "artist": "Belinda Carlisle",
     "title": "Leave A Light On",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2040"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2040",
+    "releaseYear": 1989,
+    "isrc": "GBAAA8900043"
   },
   {
     "rank": 90,
     "artist": "Charles D. Lewis",
     "title": "Soca Dance",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17672"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17672",
+    "releaseYear": 1990,
+    "isrc": "DEL329000002"
   },
   {
     "rank": 91,
     "artist": "Michael Bolton",
     "title": "How Am I Supposed To Live Without You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-12176"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-12176",
+    "releaseYear": 1989,
+    "isrc": "USSM18900016"
   },
   {
     "rank": 92,
     "artist": "Heart",
     "title": "All I Wanna Do Is Make Love To You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2116"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2116",
+    "releaseYear": 1990,
+    "isrc": "USCA29000284"
   },
   {
     "rank": 93,
     "artist": "Tol & Tol",
     "title": "Eleni",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17673"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17673",
+    "releaseYear": 1989,
+    "isrc": "NLA249700225"
   },
   {
     "rank": 94,
     "artist": "Madonna",
     "title": "Dear Jessie",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2064"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2064",
+    "releaseYear": 1989,
+    "isrc": "USWB10002781"
   },
   {
     "rank": 95,
     "artist": "Chocolate",
     "title": "Ritmo de la noche",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10909"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10909",
+    "releaseYear": 1990,
+    "isrc": "DEPI82020250"
   },
   {
     "rank": 96,
     "artist": "Dance With A Stranger",
     "title": "The Invisible Man",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-21048"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-21048",
+    "releaseYear": 1989,
+    "isrc": "NOLWA9402110"
   },
   {
     "rank": 97,
     "artist": "Kim Wilde",
     "title": "It's Here",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2108"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2108",
+    "releaseYear": 1990,
+    "isrc": "GBBBY9000001"
   },
   {
     "rank": 98,
     "artist": "M.C. Sar & The Real McCoy",
-    "title": "Pump Up The Jam Rap",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17655"
+    "title": "Pump Up The Jam",
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17655",
+    "releaseYear": 1989,
+    "isrc": "NLP438900024"
   },
   {
     "rank": 99,
     "artist": "Technotronic feat. MC Eric",
     "title": "This Beat Is Technotronic",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2098"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2098",
+    "releaseYear": 1989,
+    "isrc": "BED019000480"
   },
   {
     "rank": 100,
     "artist": "The KLF",
     "title": "What Time Is Love? (Live At Trancentral)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2189"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2189",
+    "releaseYear": 1989,
+    "isrc": "GBCEL2000614"
   }
 ]

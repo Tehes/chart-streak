@@ -3,600 +3,803 @@
     "rank": 1,
     "artist": "Scorpions",
     "title": "Wind Of Change",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2226"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2226",
+    "releaseYear": 1990,
+    "isrc": "USPG19090037"
   },
   {
     "rank": 2,
     "artist": "Bryan Adams",
     "title": "(Everything I Do) I Do It For You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2283"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2283",
+    "releaseYear": 1991,
+    "isrc": "USAM19190012"
   },
   {
     "rank": 3,
     "artist": "Enigma",
     "title": "Sadeness Part I",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2194"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2194",
+    "releaseYear": 1990,
+    "isrc": "DEG129000013"
   },
   {
     "rank": 4,
     "artist": "Roxette",
     "title": "Joyride",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2234"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2234",
+    "releaseYear": 1991,
+    "isrc": "SEAMA9079011"
   },
   {
     "rank": 5,
     "artist": "Kate Yanai",
     "title": "Bacardi Feeling (Summer Dreamin')",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2309"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2309",
+    "releaseYear": 1991,
+    "isrc": "DEA629261420"
   },
   {
     "rank": 6,
     "artist": "Torfrock",
     "title": "Beinhart",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2227"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2227",
+    "releaseYear": 1990,
+    "isrc": "DEZ650603481"
   },
   {
     "rank": 7,
     "artist": "Vanilla Ice",
     "title": "Ice Ice Baby",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2187"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2187",
+    "releaseYear": 1990,
+    "isrc": "USA560845821"
   },
   {
     "rank": 8,
     "artist": "Cher",
     "title": "The Shoop Shoop Song (It's In His Kiss)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2280"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2280",
+    "releaseYear": 1990,
+    "isrc": "USGF19031001"
   },
   {
     "rank": 9,
     "artist": "Zucchero & Paul Young",
     "title": "Senza una donna (Without A Woman)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2273"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2273",
+    "releaseYear": 1990,
+    "isrc": "IT9000400012"
   },
   {
     "rank": 10,
     "artist": "Diether Krebs",
     "title": "Ich bin der Martin, ne...?! (Martin My Love)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-77254"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-77254",
+    "releaseYear": 1991,
+    "isrc": "DEC769100125",
+    "alternativeIsrcs": [
+      "DEG419900676"
+    ]
   },
   {
     "rank": 11,
     "artist": "C & C Music Factory feat. Freedom Williams",
     "title": "Gonna Make You Sweat (Everybody Dance Now)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2218"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2218",
+    "releaseYear": 1990,
+    "isrc": "USSM19000533"
   },
   {
     "rank": 12,
     "artist": "Bee Gees",
     "title": "Secret Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2257"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2257",
+    "releaseYear": 1991,
+    "isrc": "USWB10104657"
   },
   {
     "rank": 13,
     "artist": "Seal",
     "title": "Crazy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2229"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2229",
+    "releaseYear": 1990,
+    "isrc": "USWB19000051"
   },
   {
     "rank": 14,
     "artist": "Crystal Waters",
     "title": "Gypsy Woman (La Da Dee La Da Da)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2278"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2278",
+    "releaseYear": 1991,
+    "isrc": "USPR39102713"
   },
   {
     "rank": 15,
     "artist": "Dr. Alban feat. Leila K.",
     "title": "Hello Afrika",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2232"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2232",
+    "releaseYear": 1990,
+    "isrc": "DEA819000294"
   },
   {
     "rank": 16,
     "artist": "Rod Stewart",
     "title": "Rhythm Of My Heart",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2245"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2245",
+    "releaseYear": 1991,
+    "isrc": "USWB10806982"
   },
   {
     "rank": 17,
     "artist": "Jesus Loves You",
     "title": "Bow Down Mister",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2284"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2284",
+    "releaseYear": 1990,
+    "isrc": "GBAAA9100147"
   },
   {
     "rank": 18,
     "artist": "OMD (Orchestral Manoeuvres In The Dark)",
     "title": "Sailing On The Seven Seas",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6541"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6541",
+    "releaseYear": 1991,
+    "isrc": "GBAAA9100038"
   },
   {
     "rank": 19,
     "artist": "Londonbeat",
     "title": "I've Been Thinking About You",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2183"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2183",
+    "releaseYear": 1990,
+    "isrc": "GBARL9000091"
   },
   {
     "rank": 20,
     "artist": "The KLF",
     "title": "3 A.M. Eternal",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2231"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2231",
+    "releaseYear": 1989,
+    "isrc": "GBCEL2000615"
   },
   {
     "rank": 21,
     "artist": "Milli Vanilli",
     "title": "Keep On Running",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2198"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2198",
+    "releaseYear": 1990,
+    "isrc": "DED169400198"
   },
   {
     "rank": 22,
     "artist": "Dr. Alban",
     "title": "No Coke",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2242"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2242",
+    "releaseYear": 1990,
+    "isrc": "DED419000004"
   },
   {
     "rank": 23,
     "artist": "Color Me Badd",
     "title": "I Wanna Sex You Up",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2285"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2285",
+    "releaseYear": 1991,
+    "isrc": "USGI10000095"
   },
   {
     "rank": 24,
     "artist": "Roxette",
     "title": "Fading Like A Flower (Every Time You Leave)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2266"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2266",
+    "releaseYear": 1991,
+    "isrc": "SEAMA9079030"
   },
   {
     "rank": 25,
     "artist": "The Rembrandts",
     "title": "Just The Way It Is, Baby",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15077"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-15077",
+    "releaseYear": 1990,
+    "isrc": "USEW29000012"
   },
   {
     "rank": 26,
     "artist": "The Farm",
     "title": "All Together Now",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2237"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2237",
+    "releaseYear": 1990,
+    "isrc": "GBBLG9100021"
   },
   {
     "rank": 27,
     "artist": "Guns N' Roses",
     "title": "You Could Be Mine",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2291"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2291",
+    "releaseYear": 1991,
+    "isrc": "USGF19142012"
   },
   {
     "rank": 28,
     "artist": "The KLF",
     "title": "Last Train To Trancentral",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2276"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2276",
+    "releaseYear": 1991,
+    "isrc": "GBCEL2000616"
   },
   {
     "rank": 29,
     "artist": "Heavy D & The Boyz",
     "title": "Now That We Found Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2299"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2299",
+    "releaseYear": 1991,
+    "isrc": "USMC19135589"
   },
   {
     "rank": 30,
     "artist": "Stevie B.",
     "title": "Because I Love You (The Postman Song)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2216"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2216",
+    "releaseYear": 1990,
+    "isrc": "GBF069100010"
   },
   {
     "rank": 31,
     "artist": "The Clash",
     "title": "Should I Stay Or Should I Go",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2243"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2243",
+    "releaseYear": 1982,
+    "isrc": "GBARL1200670"
   },
   {
     "rank": 32,
     "artist": "Kim Appleby",
     "title": "Don't Worry",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2203"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2203",
+    "releaseYear": 1990,
+    "isrc": "GBAYE9000092"
   },
   {
     "rank": 33,
     "artist": "Achim Reichel",
     "title": "Aloha heja he",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-13055"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-13055",
+    "releaseYear": 1991,
+    "isrc": "DEAQ91901201"
   },
   {
     "rank": 34,
     "artist": "Chesney Hawkes",
     "title": "The One And Only",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2262"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2262",
+    "releaseYear": 1990,
+    "isrc": "GBAYK9100001"
   },
   {
     "rank": 35,
     "artist": "Snap!",
     "title": "Mary Had A Little Boy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2206"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2206",
+    "releaseYear": 1990,
+    "isrc": "DEC229000707"
   },
   {
     "rank": 36,
     "artist": "Joey B. Ellis & Tynetta Hare",
     "title": "Go For It! (Heart And Fire)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2222"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2222",
+    "releaseYear": 1990,
+    "isrc": "US1BR0519143"
   },
   {
     "rank": 37,
     "artist": "R.E.M.",
     "title": "Shiny Happy People",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-85889"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-85889",
+    "releaseYear": 1991,
+    "isrc": "USC4R1605377"
   },
   {
     "rank": 38,
     "artist": "Jimmy Somerville",
     "title": "To Love Somebody",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2219"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2219",
+    "releaseYear": 1990,
+    "isrc": "GBAAP0000537"
   },
   {
     "rank": 39,
     "artist": "Chris Isaak",
     "title": "Wicked Game",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10922"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10922",
+    "releaseYear": 1989,
+    "isrc": "USRE10601455"
   },
   {
     "rank": 40,
     "artist": "Timmy T",
     "title": "One More Try",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2250"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2250",
+    "releaseYear": 1990,
+    "isrc": "USWR31500339"
   },
   {
     "rank": 41,
     "artist": "De La Soul",
     "title": "Ring Ring Ring (Ha Ha Hey)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2267"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2267",
+    "releaseYear": 1991,
+    "isrc": "QMMEH2200094"
   },
   {
     "rank": 42,
     "artist": "The Simpsons",
     "title": "Do The Bartman",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2258"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2258",
+    "releaseYear": 1990,
+    "isrc": "USIR10110129"
   },
   {
     "rank": 43,
     "artist": "EMF",
     "title": "Unbelievable",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2208"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2208",
+    "releaseYear": 1990,
+    "isrc": "GBAYE9000089"
   },
   {
     "rank": 44,
     "artist": "Extreme",
     "title": "More Than Words",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2292"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2292",
+    "releaseYear": 1990,
+    "isrc": "USUM71409289"
   },
   {
     "rank": 45,
     "artist": "Amy Grant",
     "title": "Baby Baby",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2297"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2297",
+    "releaseYear": 1991,
+    "isrc": "USSP30765178"
   },
   {
     "rank": 46,
     "artist": "Paula Abdul",
     "title": "Rush Rush",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14747"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-14747",
+    "releaseYear": 1991,
+    "isrc": "USVI29100002"
   },
   {
     "rank": 47,
     "artist": "The Righteous Brothers",
     "title": "Unchained Melody",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2207"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2207",
+    "releaseYear": 1965,
+    "isrc": "USPG16590023"
   },
   {
     "rank": 48,
     "artist": "Robert Palmer and UB40",
     "title": "I'll Be Your Baby Tonight",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2199"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2199",
+    "releaseYear": 1990,
+    "isrc": "GB01A9000031"
   },
   {
     "rank": 49,
     "artist": "AC/DC",
     "title": "Thunderstruck",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2184"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2184",
+    "releaseYear": 1990,
+    "isrc": "AUAP09000014"
   },
   {
     "rank": 50,
     "artist": "Salt-N-Pepa",
     "title": "Let's Talk About Sex!",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2332"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2332",
+    "releaseYear": 1990,
+    "isrc": "USIR20180412"
   },
   {
     "rank": 51,
     "artist": "Vaya Con Dios",
     "title": "Nah Neh Nah",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2166"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2166",
+    "releaseYear": 1990,
+    "isrc": "BEF019920015"
   },
   {
     "rank": 52,
     "artist": "Time To Time",
     "title": "10 kleine Negerlein",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7219"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7219",
+    "releaseYear": 1991,
+    "isrc": null
   },
   {
     "rank": 53,
     "artist": "David Hasselhoff",
     "title": "Do The Limbo Dance",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2318"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2318",
+    "releaseYear": 1991,
+    "isrc": "DEZ040600690"
   },
   {
     "rank": 54,
     "artist": "Steve Miller Band",
     "title": "The Joker",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2178"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2178",
+    "releaseYear": 1973,
+    "isrc": "USCA28500252"
   },
   {
     "rank": 55,
     "artist": "MC Hammer",
     "title": "Pray",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2196"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2196",
+    "releaseYear": 1990,
+    "isrc": "USCA29000293"
   },
   {
     "rank": 56,
     "artist": "Londonbeat",
     "title": "A Better Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2213"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2213",
+    "releaseYear": 1990,
+    "isrc": "GBARL9000084"
   },
   {
     "rank": 57,
     "artist": "Pet Shop Boys",
     "title": "Where The Streets Have No Name (I Can't Take My Eyes Off You)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2246"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2246",
+    "releaseYear": 1991,
+    "isrc": "GBCEW9100001"
   },
   {
     "rank": 58,
     "artist": "Dimples D",
     "title": "Sucker DJ (A Witch For Love)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17689"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17689",
+    "releaseYear": 1990,
+    "isrc": "USWR38303601"
   },
   {
     "rank": 59,
     "artist": "Rick Astley",
     "title": "Cry For Help",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10170"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10170",
+    "releaseYear": 1991,
+    "isrc": "GBARL9100126"
   },
   {
     "rank": 60,
     "artist": "Queen",
     "title": "Innuendo",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2223"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2223",
+    "releaseYear": 1991,
+    "isrc": "GBUM71029626"
   },
   {
     "rank": 61,
     "artist": "Karl Keaton",
     "title": "Love's Burn",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2302"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2302",
+    "releaseYear": 1991,
+    "isrc": "DEA650000089"
   },
   {
     "rank": 62,
     "artist": "Black Box",
     "title": "Fantasy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2214"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2214",
+    "releaseYear": 1990,
+    "isrc": "GBCMX0509002"
   },
   {
     "rank": 63,
     "artist": "Bette Midler",
     "title": "From A Distance",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-9311"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-9311",
+    "releaseYear": 1990,
+    "isrc": "USAT20706111"
   },
   {
     "rank": 64,
     "artist": "PM Dawn",
     "title": "Set Adrift On Memory Bliss",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2321"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2321",
+    "releaseYear": 1991,
+    "isrc": "USGS20500008"
   },
   {
     "rank": 65,
     "artist": "Chris Rea",
     "title": "Auberge",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7953"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-7953",
+    "releaseYear": 1991,
+    "isrc": "GBAHS0104588"
   },
   {
     "rank": 66,
     "artist": "Madonna",
     "title": "Justify My Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2212"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2212",
+    "releaseYear": 1990,
+    "isrc": "USWB19900799"
   },
   {
     "rank": 67,
     "artist": "OMD (Orchestral Manoeuvres In The Dark)",
     "title": "Pandora's Box",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6542"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6542",
+    "releaseYear": 1991,
+    "isrc": "GBAAA9100039"
   },
   {
     "rank": 68,
     "artist": "Matthias Reim",
     "title": "Ich hab' mich so auf dich gefreut",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2317"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2317",
+    "releaseYear": 1991,
+    "isrc": "DEA811600090"
   },
   {
     "rank": 69,
     "artist": "Enigma",
     "title": "Mea Culpa Part II",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2240"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2240",
+    "releaseYear": 1990,
+    "isrc": "DEG129100012"
   },
   {
     "rank": 70,
     "artist": "Udo Lindenberg",
     "title": "Ein Herz kann man nicht reparieren",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-99667"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-99667",
+    "releaseYear": 1991,
+    "isrc": "DEF069015020"
   },
   {
     "rank": 71,
     "artist": "Nomad feat. MC Mikee Freedom",
     "title": "(I Wanna Give You) Devotion",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2251"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2251",
+    "releaseYear": 1990,
+    "isrc": "GBBKW9000001"
   },
   {
     "rank": 72,
     "artist": "Whitney Houston",
     "title": "I'm Your Baby Tonight",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2185"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2185",
+    "releaseYear": 1990,
+    "isrc": "USAR19000129"
   },
   {
     "rank": 73,
     "artist": "Gipsy Kings",
     "title": "Baila me",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2366"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2366",
+    "releaseYear": 1991,
+    "isrc": "GBARL0700383"
   },
   {
     "rank": 74,
     "artist": "Scorpions",
     "title": "Send Me An Angel",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2343"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2343",
+    "releaseYear": 1990,
+    "isrc": "USPG19090044"
   },
   {
     "rank": 75,
     "artist": "Pe Werner",
     "title": "Kribbeln im Bauch",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-11230"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-11230",
+    "releaseYear": 1991,
+    "isrc": "DEA340400269"
   },
   {
     "rank": 76,
     "artist": "Seal",
     "title": "Future Love Paradise",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2264"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2264",
+    "releaseYear": 1990,
+    "isrc": "USWB10102625"
   },
   {
     "rank": 77,
     "artist": "Metallica",
     "title": "Enter Sandman",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2304"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2304",
+    "releaseYear": 1991,
+    "isrc": "QMKHM1900001"
   },
   {
     "rank": 78,
     "artist": "Dire Straits",
     "title": "Calling Elvis",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2303"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2303",
+    "releaseYear": 1991,
+    "isrc": "GBF089601051"
   },
   {
     "rank": 79,
     "artist": "Hape Kerkeling",
     "title": "Das ganze Leben ist ein Quiz",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16801"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-16801",
+    "releaseYear": 1991,
+    "isrc": "DEA811300984"
   },
   {
     "rank": 80,
     "artist": "Sting",
     "title": "All This Time",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2220"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2220",
+    "releaseYear": 1990,
+    "isrc": "USAM19100286"
   },
   {
     "rank": 81,
     "artist": "Simple Minds",
     "title": "Let There Be Love",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2247"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2247",
+    "releaseYear": 1991,
+    "isrc": "GBAAA9100373"
   },
   {
     "rank": 82,
     "artist": "Cher",
     "title": "Love And Understanding",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6752"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-6752",
+    "releaseYear": 1991,
+    "isrc": "USGF19136903"
   },
   {
     "rank": 83,
     "artist": "Massive Attack",
     "title": "Unfinished Sympathy",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2268"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2268",
+    "releaseYear": 1991,
+    "isrc": "GBAAA9100059"
   },
   {
     "rank": 84,
     "artist": "DJ Jazzy Jeff & The Fresh Prince",
     "title": "Summertime",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2306"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2306",
+    "releaseYear": 1991,
+    "isrc": "USJI19100002"
   },
   {
     "rank": 85,
     "artist": "Monie Love feat. True Image",
     "title": "It's A Shame (My Sister)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2195"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2195",
+    "releaseYear": 1990,
+    "isrc": "GBAYK9000063"
   },
   {
     "rank": 86,
     "artist": "Marc Cohn",
     "title": "Walking In Memphis",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17704"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17704",
+    "releaseYear": 1991,
+    "isrc": "USAT29900737"
   },
   {
     "rank": 87,
     "artist": "Banderas",
     "title": "This Is Your Life",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2263"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2263",
+    "releaseYear": 1991,
+    "isrc": "GBAHT2100205"
   },
   {
     "rank": 88,
     "artist": "P.M. Sampson",
     "title": "How I Miss You So",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17677"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-17677",
+    "releaseYear": 1990,
+    "isrc": "DEG410500964"
   },
   {
     "rank": 89,
     "artist": "Stefan Waggershausen & Viktor Lazlo",
     "title": "Jesse (Douce et innocente)",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-96866"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-96866",
+    "releaseYear": 1990,
+    "isrc": "DEM590300209"
   },
   {
     "rank": 90,
     "artist": "Rod Stewart with The Temptations",
     "title": "The Motown Song",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-18008"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-18008",
+    "releaseYear": 1991,
+    "isrc": "USWB10806985"
   },
   {
     "rank": 91,
     "artist": "Pet Shop Boys",
     "title": "Being Boring",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2205"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2205",
+    "releaseYear": 1990,
+    "isrc": "GBCEW9000002"
   },
   {
     "rank": 92,
     "artist": "Incognito feat. Jocelyn Brown",
     "title": "Always There",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2323"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2323",
+    "releaseYear": 1991,
+    "isrc": "GBF080201412"
   },
   {
     "rank": 93,
     "artist": "Chris Isaak",
     "title": "Blue Hotel",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10924"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-10924",
+    "releaseYear": 1987,
+    "isrc": "USRE10601469"
   },
   {
     "rank": 94,
     "artist": "Kim Appleby",
     "title": "G.L.A.D.",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2233"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2233",
+    "releaseYear": 1990,
+    "isrc": "GBAYE9000184"
   },
   {
     "rank": 95,
     "artist": "Mike & The Mechanics",
     "title": "Word Of Mouth",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8586"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-8586",
+    "releaseYear": 1991,
+    "isrc": "USAT21404650"
   },
   {
     "rank": 96,
     "artist": "Roxette",
     "title": "The Big L.",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2314"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2314",
+    "releaseYear": 1991,
+    "isrc": "SEAMA9079080"
   },
   {
     "rank": 97,
     "artist": "Maria McKee",
     "title": "Show Me Heaven",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2190"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2190",
+    "releaseYear": 1990,
+    "isrc": "USIR10000625"
   },
   {
     "rank": 98,
     "artist": "Dream Warriors",
     "title": "My Definition Of A Boombastic Jazz Style",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2260"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2260",
+    "releaseYear": 1990,
+    "isrc": "GBANY9000032"
   },
   {
     "rank": 99,
     "artist": "Westernhagen",
     "title": "Freiheit [Live]",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-246381"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-246381",
+    "releaseYear": 1990,
+    "isrc": "DEA620000913"
   },
   {
     "rank": 100,
     "artist": "Prince And The New Power Generation",
     "title": "Gett Off",
-    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2310"
+    "detailUrl": "https://www.offiziellecharts.de/charts/titel-details-2310",
+    "releaseYear": 1991,
+    "isrc": "GBAYE1329601"
   }
 ]

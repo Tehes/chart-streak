@@ -33,7 +33,6 @@
 	<header>
 		<h1>Chart Streak</h1>
 	</header>
-	<aside></aside>
 	<div class="game-area">
 		<main>
 		</main>
@@ -47,7 +46,7 @@
 			</div>
 			<div id="panel-right">
 				<div id="shuffle">
-					<div class="button"><img src="svg/shuffle.svg" alt=""></div>
+					<button class="button" type="button"><img src="svg/shuffle.svg" alt=""></button>
 					<p>3
 					</p>
 				</div>
@@ -102,21 +101,28 @@
 		</section>
 	</dialog>
 	<script type="module" src="./js/app.js"></script>
+	<template id="strike-template">
+		<div class="strike">
+			<img alt="">
+			<div class="year"></div>
+			<button class="button" type="button">Weiter</button>
+		</div>
+	</template>
 	<template id="game-over-template">
 		<h3>Das Spiel ist vorbei</h3>
 		<p class="score-summary"></p>
 		<p class="no-songs" hidden>Kein weiterer Song verfügbar</p>
-		<div id="restart" class="button">Neu starten</div>
+		<button id="restart" class="button" type="button">Neu starten</button>
 	</template>
 	<template id="timeline-template">
-		<div class="add button">+</div>
+		<button class="add button" type="button">+</button>
 		<div class="song" data-year="">
 			<img src="" alt="">
 			<div class="title"></div>
 			<div class="artist"></div>
 			<div class="year"></div>
 		</div>
-		<div class="add button">+</div>
+		<button class="add button" type="button">+</button>
 	</template>
 </body>
 

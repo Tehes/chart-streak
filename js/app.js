@@ -38,6 +38,8 @@ const highscoreKey = "chart-streak-highscore";
 let highscore = 0;
 
 const main = document.querySelector("main");
+const player = document.querySelector("#deezer-player");
+const strikeTemplate = document.querySelector("#strike-template");
 const shuffleButton = document.querySelector("#shuffle .button");
 let shuffleCounter;
 const shuffleCounterElement = document.querySelector("#shuffle p");
@@ -103,7 +105,6 @@ async function loadNextCurrentSong(start = false, shuffle = false) {
 	isSongLoading = true;
 	currentSong = null;
 	// Keep the previous colors until the next cover is ready to fade in.
-	const player = document.querySelector("#deezer-player");
 	player.replaceChildren();
 	try {
 		if (start) {
@@ -124,10 +125,10 @@ async function loadNextCurrentSong(start = false, shuffle = false) {
 		if (shuffle) {
 			shuffleCounter--;
 			shuffleCounterElement.textContent = shuffleCounter;
-			if (shuffleCounter === 0) {
-				shuffleButton.removeEventListener("click", clickShuffleButton, false);
-				shuffleButton.classList.add("inactive");
-			}
+		}
+		shuffleButton.disabled = shuffleCounter === 0;
+		for (const button of main.querySelectorAll(".add:disabled")) {
+			button.disabled = false;
 		}
 		return true;
 	} catch (error) {
@@ -146,16 +147,14 @@ async function loadNextCurrentSong(start = false, shuffle = false) {
 
 function embedDeezerTrack(randomSong) {
 	const deezerID = randomSong.playbackId;
-	const iframeContainer = document.querySelector("#deezer-player");
 	const iframe = document.createElement("iframe");
-	iframeContainer.innerHTML = "";
 	iframe.title = "deezer-widget";
 	iframe.src = `https://widget.deezer.com/widget/auto/track/${deezerID}?tracklist=false`;
 	iframe.frameBorder = "0";
 	iframe.allowTransparency = "true";
 	iframe.allow = "encrypted-media; clipboard-write"; // Add permissions for media playback and clipboard access
 
-	document.querySelector("#deezer-player").appendChild(iframe);
+	player.appendChild(iframe);
 }
 
 async function applyCoverColors(song) {
@@ -273,24 +272,11 @@ async function insertSong(referenceElement = null, song = null) {
 }
 
 async function clickButton(event) {
-	if (strikes === 3) {
-		showMessage("Du hast alle Strikes aufgebraucht. Das Spiel ist vorbei.");
-		return;
-	}
-
 	if (isAddLocked || isSongLoading || !currentSong) {
 		return;
 	}
 
-	isAddLocked = true;
 	const button = event.currentTarget;
-	button.classList.add("inactive");
-
-	setTimeout(() => {
-		isAddLocked = false;
-		button.classList.remove("inactive");
-	}, addLockDurationMs);
-
 	const previousSong = button.previousElementSibling?.classList.contains("song")
 		? button.previousElementSibling
 		: null;
@@ -299,15 +285,21 @@ async function clickButton(event) {
 		: null;
 
 	// Check if there's a previous or next song that violates the correct chronological order.
-	// If the previous song is from a later year or the next song is from an earlier year, show a message
-	// and replace the current song with a new one.
 	if (
 		(previousSong && parseInt(previousSong.dataset.year) >= parseInt(currentSong.year)) ||
 		(nextSong && parseInt(nextSong.dataset.year) <= parseInt(currentSong.year))
 	) {
-		await applyStrike();
+		applyStrike();
+		if (event.detail === 0) {
+			player.querySelector("button").focus();
+		}
 		return;
 	}
+
+	isAddLocked = true;
+	setTimeout(() => {
+		isAddLocked = false;
+	}, addLockDurationMs);
 
 	// Count the placement before loading the next song can end the game.
 	score++;
@@ -315,14 +307,6 @@ async function clickButton(event) {
 }
 
 async function clickShuffleButton() {
-	if (shuffleCounter === 0) {
-		showMessage("Du hast alle Shuffle-Versuche aufgebraucht.");
-		return;
-	}
-	if (strikes === 3) {
-		showMessage("Du hast alle Strikes aufgebraucht. Das Spiel ist vorbei.");
-		return;
-	}
 	if (isSongLoading || !currentSong) {
 		return;
 	}
@@ -362,18 +346,24 @@ function handleScrollEvent() {
 	}, 150); // Set a delay of 150 ms
 }
 
-async function applyStrike() {
-	// apply strike
+function applyStrike() {
 	strikesElement[strikes].classList.add("active");
 	strikesElement[strikes].src = "svg/cross.svg";
 	strikes++;
-	showMessage(
-		`Strike ${strikes}: Richtiges Jahr: ${currentSong.year}.`,
-	);
-	// get new song if strikes < 3
+
+	const strike = strikeTemplate.content.firstElementChild.cloneNode(true);
+	strike.querySelector("img").src = currentSong.cover;
+	strike.querySelector(".year").textContent = currentSong.year;
+	player.replaceChildren(strike);
+	shuffleButton.disabled = true;
 	if (strikes < 3) {
+		for (const button of main.querySelectorAll(".add")) {
+			button.disabled = true;
+		}
 		randomChartEntries.push(currentSong);
-		await loadNextCurrentSong();
+		strike.querySelector("button").addEventListener("click", () => {
+			loadNextCurrentSong();
+		}, { once: true });
 	} else {
 		showGameOver();
 		centerTimelineSong(
@@ -405,26 +395,23 @@ function syncHighscore(finalScore = null) {
 
 function showGameOver(noSongAvailable = false) {
 	currentSong = null;
+	shuffleButton.disabled = true;
 	syncHighscore(score);
 
-	const iframeContainer = document.querySelector("#deezer-player");
 	const template = document.querySelector("#game-over-template");
 	const clone = template.content.cloneNode(true);
 	clone.querySelector(".score-summary").textContent = `Score: ${score} · Highscore: ${highscore}`;
 	clone.querySelector(".no-songs").hidden = !noSongAvailable;
-	clone.querySelector("#restart").addEventListener("click", resetGame);
-	iframeContainer.replaceChildren(clone);
+	clone.querySelector("#restart").addEventListener("click", resetGame, { once: true });
+	if (noSongAvailable) {
+		player.replaceChildren(clone);
+	} else {
+		player.querySelector(".strike button").replaceWith(clone);
+	}
 
 	const plusButtons = document.querySelectorAll(".add");
 	plusButtons.forEach((button) => button.remove());
 	main.classList.add("game-over");
-}
-
-function showMessage(text) {
-	const message = document.querySelector("aside");
-	message.textContent = text;
-	message.classList.add("visible");
-	setTimeout(() => message.classList.remove("visible"), 4300);
 }
 
 function centerSong(ev) {
@@ -464,10 +451,6 @@ async function resetGame() {
 	main.innerHTML = "";
 	await loadNextCurrentSong(true);
 	handleScrollEvent();
-	if (shuffleButton.classList.contains("inactive")) {
-		shuffleButton.addEventListener("click", clickShuffleButton, false);
-		shuffleButton.classList.remove("inactive");
-	}
 }
 
 async function init() {
